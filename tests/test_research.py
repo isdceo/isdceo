@@ -38,6 +38,21 @@ class Research(unittest.TestCase):
         self.assertEqual(dict(R.yahoo_rows(body(t_close, end))).get("2026-11-06"), 189900.0)
         self.assertIsNone(dict(R.yahoo_rows(body(t_close - 3600, end))).get("2026-11-06"))  # 장중 값은 쓰지 않음
 
+    def test_yahoo_rows_meta_fallback_next_morning(self):
+        """다음 날 07시: 일봉에 전날 행이 없고 currentTradingPeriod는 오늘(개장 전). 전날 마감 meta 값은 써야 한다."""
+        def body(meta_time, start, end):
+            return json.dumps({"chart": {"result": [{"meta": {"gmtoffset": 32400, "regularMarketTime": meta_time, "regularMarketPrice": 4711.21,
+                                                               "currentTradingPeriod": {"regular": {"start": start, "end": end}}},
+                                                      "timestamp": [int(datetime(2026, 11, 25, 0, 0, tzinfo=timezone.utc).timestamp())],
+                                                      "indicators": {"quote": [{"close": [4697.51]}]}}]}}).encode()
+        t_prev = int(datetime(2026, 11, 26, 6, 30, tzinfo=timezone.utc).timestamp())          # 11/26 15:30 KST
+        start = int(datetime(2026, 11, 27, 0, 0, tzinfo=timezone.utc).timestamp())            # 11/27 09:00 KST
+        end = int(datetime(2026, 11, 27, 6, 30, tzinfo=timezone.utc).timestamp())
+        self.assertEqual(dict(R.yahoo_rows(body(t_prev, start, end))).get("2026-11-26"), 4711.21)
+        # 오늘 장중 값(시작 뒤·마감 전)은 여전히 쓰지 않는다
+        t_mid = int(datetime(2026, 11, 27, 3, 0, tzinfo=timezone.utc).timestamp())
+        self.assertIsNone(dict(R.yahoo_rows(body(t_mid, start, end))).get("2026-11-27"))
+
     def test_check_csv_warnings(self):
         d = Path(tempfile.mkdtemp())
         log = d / "log.jsonl"

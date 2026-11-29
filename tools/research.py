@@ -95,7 +95,11 @@ def yahoo_rows(raw: bytes) -> list[tuple[str, float]]:
         md_ = datetime.fromtimestamp(int(mt) + off, timezone.utc)
         cp = meta.get("currentTradingPeriod") or {}
         end = ((cp.get("regular") or {}).get("end"))
-        if md_.date().isoformat() not in {d_ for d_, _ in out} and (end is None or int(mt) >= int(end)):
+        start = ((cp.get("regular") or {}).get("start"))
+        # 다음 날 아침에는 currentTradingPeriod가 '오늘' 정규장을 가리킨다(아직 개장 전). 그때 meta 값이
+        # 그보다 앞선 날짜면 지난 거래일의 마감 값이다(2026-11-24~27 KOSPI 기준 행 누락 사례).
+        prev_day = start is not None and md_.date() < datetime.fromtimestamp(int(start) + off, timezone.utc).date()
+        if md_.date().isoformat() not in {d_ for d_, _ in out} and (end is None or int(mt) >= int(end) or prev_day):
             out.append((md_.date().isoformat(), round(float(mp), 4)))
     return out
 
