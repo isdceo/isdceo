@@ -52,6 +52,33 @@ class Research(unittest.TestCase):
         # 오늘 장중 값(시작 뒤·마감 전)은 여전히 쓰지 않는다
         t_mid = int(datetime(2026, 11, 27, 3, 0, tzinfo=timezone.utc).timestamp())
         self.assertIsNone(dict(R.yahoo_rows(body(t_mid, start, end))).get("2026-11-27"))
+        # (a) 전날 장중에 멈춘 값(14:50 KST)은 다음 날 아침에도 쓰지 않는다
+        t_stuck = int(datetime(2026, 11, 26, 5, 50, tzinfo=timezone.utc).timestamp())
+        self.assertIsNone(dict(R.yahoo_rows(body(t_stuck, start, end))).get("2026-11-26"))
+        # (b) 주말 공백: 금요일 마감 뒤 값, 월요일 정규장 구간 → 금요일 날짜로
+        t_fri = int(datetime(2026, 11, 27, 11, 5, tzinfo=timezone.utc).timestamp())            # 금 20:05 KST
+        mon_s = int(datetime(2026, 11, 30, 0, 0, tzinfo=timezone.utc).timestamp())
+        mon_e = int(datetime(2026, 11, 30, 6, 0, tzinfo=timezone.utc).timestamp())
+        self.assertEqual(dict(R.yahoo_rows(body(t_fri, mon_s, mon_e))).get("2026-11-27"), 4711.21)
+        # (d) 일봉에 같은 날짜 행이 이미 있으면 덮어쓰거나 중복하지 않는다
+        t_25 = int(datetime(2026, 11, 25, 11, 0, tzinfo=timezone.utc).timestamp())
+        rows = R.yahoo_rows(body(t_25, start, end))
+        self.assertEqual([v for d_, v in rows if d_ == "2026-11-25"], [4697.51])
+        # (e) end가 없으면 마감 여부를 알 수 없어 쓰지 않는다
+        self.assertIsNone(dict(R.yahoo_rows(body(t_prev, start, None))).get("2026-11-26"))
+
+    def test_yahoo_rows_meta_fallback_us_negative_offset(self):
+        """미국(gmtoffset 음수): 전날 16:00 ET 마감 값은 전날 날짜로, 다음 날 프리마켓 시각 값은 쓰지 않는다."""
+        def body(meta_time, start, end):
+            return json.dumps({"chart": {"result": [{"meta": {"gmtoffset": -18000, "regularMarketTime": meta_time, "regularMarketPrice": 600.5,
+                                                               "currentTradingPeriod": {"regular": {"start": start, "end": end}}},
+                                                      "timestamp": [], "indicators": {"quote": [{"close": []}]}}]}}).encode()
+        t_close = int(datetime(2026, 11, 24, 21, 0, tzinfo=timezone.utc).timestamp())          # 11/24 16:00 ET
+        start = int(datetime(2026, 11, 25, 14, 30, tzinfo=timezone.utc).timestamp())          # 11/25 09:30 ET
+        end = int(datetime(2026, 11, 25, 21, 0, tzinfo=timezone.utc).timestamp())
+        self.assertEqual(dict(R.yahoo_rows(body(t_close, start, end))).get("2026-11-24"), 600.5)
+        t_pre = int(datetime(2026, 11, 25, 13, 0, tzinfo=timezone.utc).timestamp())           # 11/25 08:00 ET
+        self.assertIsNone(dict(R.yahoo_rows(body(t_pre, start, end))).get("2026-11-25"))
 
     def test_check_csv_warnings(self):
         d = Path(tempfile.mkdtemp())

@@ -7,7 +7,8 @@
   python3 tools/research.py check-csv league/imports/claude/2026-11-09.csv [--log 파일]
 
 - 기준 종가는 **그 라운드의 기준 세션 행만** 돌려준다(한국·미국 모두 Yahoo 일봉, 한국은 .KS/.KQ). 행이 없으면
-  "기준일 행 없음"과 가장 최근 행 날짜를 알려 주고 다른 날 값으로 메우지 않는다.
+  "기준일 행 없음"과 가장 최근 행 날짜를 알려 주고 다른 날 값으로 메우지 않는다. 일봉에 그날 행이 아직 없으면
+  정규장 값(meta)을 그 날짜 값으로 쓰되, 마감 시각 뒤 값만 받는다(다음 날 아침의 지난 거래일 마감 값 포함).
 - 받은 자료는 모두 기록 파일에 남는다. 에이전트는 --agent <id>로 자기 파일(league/rounds/<라운드>/claude/research-<id>.jsonl)만 쓴다
   (1단계 독립 분석 중 서로의 후보를 보지 않게). 연습은 --dir league/sandbox.
   **이 파일에는 검토한 종목이 들어 있으므로 마감(08:30) 전에는 커밋하지 않는다** (rounds/<날짜>/claude 폴더와 같은 규칙).
@@ -89,17 +90,25 @@ def yahoo_rows(raw: bytes) -> list[tuple[str, float]]:
         if c is not None:
             out.append((datetime.fromtimestamp(t + off, timezone.utc).date().isoformat(), round(float(c), 4)))
     meta = r.get("meta") or {}
-    # 장 마감 직후 일봉 행이 아직 없을 때: 정규장 종가(meta)를 그날 값으로 (장 상태가 끝난 뒤의 값만)
+    # 일봉 행이 아직 없을 때 정규장 값(meta)을 그 날짜 값으로 쓴다. 마감 뒤 값만 받는다:
+    #  (1) 같은 날: meta 시각 >= 정규장 마감(end)
+    #  (2) 다음 날 아침: currentTradingPeriod가 이미 '오늘'(개장 전)을 가리키면, 그보다 앞선 날의 값 중
+    #      하루 안 시각이 마감 시각 이후인 것만(지난 거래일 마감 값. 11/24~27 KOSPI 기준 행 누락 사례).
+    #  end가 없으면 마감 여부를 알 수 없으므로 쓰지 않는다.
     mt, mp = meta.get("regularMarketTime"), meta.get("regularMarketPrice")
     if mt and mp is not None:
         md_ = datetime.fromtimestamp(int(mt) + off, timezone.utc)
         cp = meta.get("currentTradingPeriod") or {}
         end = ((cp.get("regular") or {}).get("end"))
         start = ((cp.get("regular") or {}).get("start"))
-        # 다음 날 아침에는 currentTradingPeriod가 '오늘' 정규장을 가리킨다(아직 개장 전). 그때 meta 값이
-        # 그보다 앞선 날짜면 지난 거래일의 마감 값이다(2026-11-24~27 KOSPI 기준 행 누락 사례).
-        prev_day = start is not None and md_.date() < datetime.fromtimestamp(int(start) + off, timezone.utc).date()
-        if md_.date().isoformat() not in {d_ for d_, _ in out} and (end is None or int(mt) >= int(end) or prev_day):
+        ok = False
+        if end is not None:
+            end_l = datetime.fromtimestamp(int(end) + off, timezone.utc)
+            ok = int(mt) >= int(end)
+            if not ok and start is not None:
+                start_l = datetime.fromtimestamp(int(start) + off, timezone.utc)
+                ok = md_.date() < start_l.date() and md_.time() >= end_l.time()
+        if md_.date().isoformat() not in {d_ for d_, _ in out} and ok:
             out.append((md_.date().isoformat(), round(float(mp), 4)))
     return out
 
