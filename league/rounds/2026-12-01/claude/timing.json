@@ -35,7 +35,7 @@
   {
    "name": "원본 공개",
    "start": "2026-12-01T08:30:19+09:00",
-   "end": null,
+   "end": "2026-12-01T08:30:37+09:00",
    "note": "sha256 일치 확인 뒤 바로 push"
   }
  ],
@@ -49,5 +49,10 @@
   "WATCH 2건(buffett US, wood KR), 주간 허용 범위 안",
   "한국·미국 일정은 확인 못함(새 검색 안 함)"
  ],
- "reveal_receipt": null
+ "reveal_receipt": {
+  "status": "accepted",
+  "pushed_at": "2026-12-01T08:30:37+09:00",
+  "commit": "7ff8f999386163f401c09a825149c08e73defc10",
+  "checked_at": "2026-12-01T08:31:12+09:00"
+ }
 }
