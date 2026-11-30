@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T08:36:35+09:00",
+ "generated_at": "2026-11-30T09:21:29+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -9508,7 +9508,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "GM의 낮은 이익 대비 주가만으로 오늘 강세를 기대하긴 어렵다. 새 회사별 재료가 없어 관망한다.",
    "watch": true
   },
   {
@@ -9526,7 +9526,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "오늘부터 자사주를 살 수 있지만 보상용이고 집행은 미확인이다. 낮은 확신으로 선택한다.",
    "watch": false
   },
   {
@@ -9544,7 +9544,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "비자의 배당 충당력은 충분하지만 높은 주가 수준을 뒷받침할 당일 재료가 없어 관망한다.",
    "watch": true
   },
   {
@@ -9562,7 +9562,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "분기 영업이익은 늘었지만 누적 현금은 줄었다. 당일 매입 집행도 확인되지 않아 관망한다.",
    "watch": true
   },
   {
@@ -9580,7 +9580,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "비계열 수주잔고는 늘었지만 수주의 현금 전환이나 당일 재평가 신호가 확인되지 않아 관망한다.",
    "watch": true
   },
   {
@@ -9598,7 +9598,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "자사주 매입 가능 첫날이지만 의미 있는 매수 규모를 뒷받침할 근거가 없어 관망으로 바꿨다.",
    "watch": true
   },
   {
@@ -9616,7 +9616,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "이미 알려진 할인 일정은 새 이익 정보가 아니다. 판매 성과와 할인 후 수익성이 확인될 때까지 관망한다.",
    "watch": true
   },
   {
@@ -9634,7 +9634,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "순이자이익 개선과 금리 민감도를 근거로 낮은 확신을 유지한다. 조달·신용 부담이 반론이다.",
    "watch": false
   },
   {
@@ -9652,7 +9652,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "테스는 지수보다 강했지만 거래량이 뒷받침되지 않았다. 취득 신탁의 실제 집행도 미확인이라 관망한다.",
    "watch": true
   },
   {
@@ -9670,7 +9670,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "두 소매주가 지수보다 강했지만 조기장 거래량은 정규장과 직접 비교하기 어렵다. 새 재료가 없어 관망한다.",
    "watch": true
   },
   {
