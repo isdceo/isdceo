@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T08:39:10+09:00",
+ "generated_at": "2026-12-01T09:01:39+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -9956,7 +9956,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "코파트의 장전 실적은 리그 마감 뒤다. 기존 사업의 현금 회복과 인수 후 가용 유동성이 미확인이라 관망한다.",
    "watch": true
   },
   {
@@ -9974,7 +9974,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "기아의 분기 영업이익은 늘었지만 누적 투자 차감 후 현금은 줄었다. 해외 판매와 마진 개선이 미확인이라 관망한다.",
    "watch": true
   },
   {
@@ -9992,7 +9992,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "어도비의 낮은 이익 대비 주가와 CEO 취임만으로 부족하다. AI 유료 전환과 마진 개선이 미확인이라 관망한다.",
    "watch": true
   },
   {
@@ -10010,7 +10010,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "기아는 분기 이익과 달리 누적 영업현금이 줄었다. 현대차 모베드 인도도 주문 규모를 입증하지 않아 관망한다.",
    "watch": true
   },
   {
@@ -10028,7 +10028,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "전력기기 수주에도 현금 전환이 약하다. 외부 신규 주문이나 기존 납품의 수금이 확인되기 전에는 관망한다.",
    "watch": true
   },
   {
@@ -10046,7 +10046,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "카카오 직원 보상과 삼성SDI의 기취득 주식 소각은 장내 신규 수요가 아니다. 실적 개선 근거가 더 필요해 관망한다.",
    "watch": true
   },
   {
@@ -10064,7 +10064,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "코파트는 매출이 늘어도 매출총이익이 줄었다. 장전 실적은 사후 복기에만 쓰고, 이익률 반등을 전제하지 않는다.",
    "watch": true
   },
   {
@@ -10082,7 +10082,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "전국 제조업 지표만으로 캐터필러 수주를 판단할 수 없다. 새 발전 계약과 원가 전가 근거가 없어 관망한다.",
    "watch": true
   },
   {
@@ -10100,7 +10100,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "급등일을 빼면 하이닉스가 지수에 뒤졌다. 정상장에서 상대강도와 거래량이 함께 재현될 때까지 관망한다.",
    "watch": true
   },
   {
@@ -10118,7 +10118,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "엔비디아의 상대강도는 하루 급등에 의존했다. 지속 우위나 확정 신규 수주가 확인되지 않아 관망한다.",
    "watch": true
   },
   {
