@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T08:38:30+09:00",
+ "generated_at": "2026-12-02T08:51:26+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -10404,7 +10404,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "홈디포 대담에서 새 수요 전망은 확인되지 않았다. 기존점 거래와 마진 개선 근거를 기다린다.",
    "watch": true
   },
   {
@@ -10422,7 +10422,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "포스코홀딩스의 자사주 매입 가능일이지만 당일 주문은 확인되지 않았다. 첫날 매수를 가정하지 않는다.",
    "watch": true
   },
   {
@@ -10440,7 +10440,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "코스트코는 재고 효과를 빼도 현금이 개선됐다. 비자는 인수 완료 뒤 통합과 수익성이 아직 확인되지 않았다.",
    "watch": true
   },
   {
@@ -10458,7 +10458,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "기아의 해외 도매 판매는 늘었지만 소비자 판매와 딜러 재고를 구분할 수 없어 관망한다.",
    "watch": true
   },
   {
@@ -10476,7 +10476,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "삼성중공업의 LNG선 수주는 확인됐다. 동급 선박 대비 단가와 수주잔고 순증은 미확인이다.",
    "watch": true
   },
   {
@@ -10494,7 +10494,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "포스코홀딩스의 하루 주문 한도는 실제 주문이 아니다. 초반 매입 규모와 일정을 확인할 때까지 관망한다.",
    "watch": true
   },
   {
@@ -10512,7 +10512,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "마벨의 새 전망은 높아졌지만 확정 물량과 매출 인식 시기, 주식 발행 부담을 구분하기 어려워 관망한다.",
    "watch": true
   },
   {
@@ -10530,7 +10530,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "캐터필러의 발전 매출은 늘었지만 새 확정 주문과 납품 일정은 확인되지 않았다. 고용 지표는 사후에 본다.",
    "watch": true
   },
   {
@@ -10548,7 +10548,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "하이닉스 강세는 하루만의 현상은 아니지만 거래량이 줄었다. 기업 고유의 납품이나 계약 이행을 기다린다.",
    "watch": true
   },
   {
@@ -10566,7 +10566,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "AMD는 최근 급등일을 빼면 지수에 뒤졌고 급등일 거래량도 낮았다. 확정 수주나 전망 상향을 기다린다.",
    "watch": true
   },
   {
