@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-02",
+ "mode": "official",
+ "team": "claude",
+ "trigger_fired_at": "2026-12-02T07:06:02+09:00",
+ "stages": [
+  {
+   "name": "준비",
+   "start": "2026-12-02T07:06:17+09:00",
+   "end": "2026-12-02T07:07:08+09:00"
+  },
+  {
+   "name": "독립 분석",
+   "start": "2026-12-02T07:07:08+09:00",
+   "end": "2026-12-02T07:17:14+09:00"
+  },
+  {
+   "name": "반론 1회",
+   "start": "2026-12-02T07:17:40+09:00",
+   "end": "2026-12-02T07:20:26+09:00"
+  },
+  {
+   "name": "확정·CSV·검증",
+   "start": "2026-12-02T07:20:26+09:00",
+   "end": "2026-12-02T07:21:19+09:00"
+  },
+  {
+   "name": "지문 push",
+   "start": "2026-12-02T07:21:19+09:00",
+   "end": "2026-12-02T07:21:21+09:00",
+   "receipt": "committed",
+   "receipt_checked_at": "2026-12-02T07:21:55+09:00",
+   "commit": "b5dcffd9f016969fc857f34447c9c81cedf7ee1e"
+  },
+  {
+   "name": "원본 공개",
+   "start": "2026-12-02T08:30:19+09:00",
+   "end": null,
+   "note": "sha256 일치 확인 뒤 바로 push"
+  }
+ ],
+ "notes": [
+  "규칙 v2.2, 원본 공개 마감 08:55",
+  "DART not_configured; disclosures ok 162건",
+  "Yahoo 429: dalio 기준 종가 확인 못함, wood SPY 거시값 못 얻음, momentum ^KS11 11/30까지만",
+  "형식 수정(에이전트가 직접): lynch 지어낸 URL 제거·retrieved_at 재측정, wood MRVL 가격 표현 수정",
+  "첫 dry-run에서 final.json agent_version 문자열 오류 → 진행자가 정수로 수정",
+  "check-csv 경고 없음",
+  "R2 종목 변경 없음; dalio S-Oil 0.54→0.52, momentum 셀트리온 0.50→0.47",
+  "WATCH 2건(wood US, burry US), 허용 조건 충족",
+  "캘린더: 새 검색 없음, 확인 못함"
+ ],
+ "reveal_receipt": null
+}
