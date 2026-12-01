@@ -35,7 +35,7 @@
   {
    "name": "원본 공개",
    "start": "2026-12-02T08:30:19+09:00",
-   "end": null,
+   "end": "2026-12-02T08:30:35+09:00",
    "note": "sha256 일치 확인 뒤 바로 push"
   }
  ],
@@ -50,5 +50,10 @@
   "WATCH 2건(wood US, burry US), 허용 조건 충족",
   "캘린더: 새 검색 없음, 확인 못함"
  ],
- "reveal_receipt": null
+ "reveal_receipt": {
+  "status": "accepted",
+  "pushed_at": "2026-12-02T08:30:35+09:00",
+  "commit": "e1677add8268f9fda61e8f2d95db98df6e4b875f",
+  "checked_at": "2026-12-02T08:31:08+09:00"
+ }
 }
