@@ -35,7 +35,7 @@
   {
    "name": "원본 공개",
    "start": "2026-12-03T08:30:38+09:00",
-   "end": null,
+   "end": "2026-12-03T08:30:50+09:00",
    "note": "sha256 일치 확인 뒤 바로 push"
   }
  ],
@@ -48,5 +48,10 @@
   "WATCH 3건(buffett US, wood KR, burry US) — 남은 개장일 조건 충족",
   "일정표: 새 검색 없음, 확인 못함 항목 그대로"
  ],
- "reveal_receipt": null
+ "reveal_receipt": {
+  "status": "accepted",
+  "pushed_at": "2026-12-03T08:30:50+09:00",
+  "commit": "6135fbeaa1b952f85e24119535b1c5696b157edb",
+  "checked_at": "2026-12-03T08:31:10+09:00"
+ }
 }
