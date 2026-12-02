@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T08:38:08+09:00",
+ "generated_at": "2026-12-03T08:51:40+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -10852,7 +10852,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "싸다고 단정하진 않지만, 보험과 여러 사업에서 쌓은 유동성이 오늘의 방패가 될 수 있어.",
    "watch": false
   },
   {
@@ -10870,7 +10870,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "메모리 실적은 빛나지만 오늘 확인된 새 주문은 없어, 이번엔 관망할게.",
    "watch": true
   },
   {
@@ -10888,7 +10888,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "마벨의 마진은 좋아졌지만 현금에 매입채무 효과도 있어, 개선을 전부 실력으로 보진 않아.",
    "watch": false
   },
   {
@@ -10906,7 +10906,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "수출 성장에 영업현금 개선이 따라온 걸 확인했지만 신규 주문까지 확인된 건 아니야.",
    "watch": false
   },
   {
@@ -10924,7 +10924,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "기존 공장 생산과 위탁 계약은 확인했으니, 인증 배치를 양산으로 앞당겨 세지는 않을게.",
    "watch": false
   },
   {
@@ -10942,7 +10942,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "적자에서 흑자로 돌아선 건 눈여겨봤지만, 설비투자까지 빼면 아직 현금은 나가고 있어.",
    "watch": false
   },
   {
@@ -10960,7 +10960,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "타깃은 가격 인상에만 기댄 게 아니라 매장 방문도 늘어서 골랐어.",
    "watch": false
   },
   {
@@ -10978,7 +10978,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "고용과 금리의 방향만으로 은행이나 주택주의 우위를 확인하기 어려워, 이번엔 관망이야.",
    "watch": true
   },
   {
@@ -10996,7 +10996,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "하이닉스가 지수와 삼성전자를 앞섰지만 거래량 확인까지 나와야 돌파라 부를 수 있어.",
    "watch": false
   },
   {
@@ -11014,7 +11014,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "오라클은 비교 종목보다 덜 밀렸지만 지수는 못 이겼으니, 추세가 돌아섰다고 보진 않아.",
    "watch": false
   },
   {
