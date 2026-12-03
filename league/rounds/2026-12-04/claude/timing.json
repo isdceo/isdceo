@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-04",
+ "mode": "official",
+ "team": "claude",
+ "trigger_fired_at": "2026-12-04T07:05:35+09:00",
+ "stages": [
+  {
+   "name": "준비",
+   "start": "2026-12-04T07:05:44+09:00",
+   "end": "2026-12-04T07:06:43+09:00"
+  },
+  {
+   "name": "독립 분석",
+   "start": "2026-12-04T07:06:43+09:00",
+   "end": "2026-12-04T07:11:51+09:00"
+  },
+  {
+   "name": "반론 1회",
+   "start": "2026-12-04T07:12:11+09:00",
+   "end": "2026-12-04T07:16:06+09:00"
+  },
+  {
+   "name": "확정·CSV·검증",
+   "start": "2026-12-04T07:16:06+09:00",
+   "end": "2026-12-04T07:16:19+09:00"
+  },
+  {
+   "name": "지문 push",
+   "start": "2026-12-04T07:16:19+09:00",
+   "end": "2026-12-04T07:16:21+09:00",
+   "receipt": "committed",
+   "receipt_checked_at": "2026-12-04T07:16:55+09:00",
+   "commit": "ada181180ff49e89f7ed55ec52e34fc7fb3202b4"
+  },
+  {
+   "name": "원본 공개",
+   "start": "2026-12-04T08:30:19+09:00",
+   "end": null,
+   "note": "sha256 일치 확인 뒤 바로 push"
+  }
+ ],
+ "notes": [
+  "규칙 v2.2, 원본 공개 마감 08:55",
+  "공통 자료 snapshot 공시 ok 160건, DART not_configured",
+  "Yahoo 429 지속: wood KOSPI 기준 종가, dalio 삼성전자 기준 종가·SPY, momentum SK하이닉스 기준 종가·KOSPI 거시 조회 확인 못함",
+  "check-csv 경고 없음",
+  "반론 변경: dalio KR 대한항공→삼성전자, momentum KR 메리츠금융지주→SK하이닉스, wood KR 확률 0.47→0.44, momentum US MCK 확률 0.52→0.51",
+  "관망 2건(wood KR·US) v2.2 조건 충족; burry US는 관망 불가라 CMCSA 선택",
+  "일정표: 새 검색 없음"
+ ],
+ "reveal_receipt": null
+}
