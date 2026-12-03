@@ -35,7 +35,7 @@
   {
    "name": "원본 공개",
    "start": "2026-12-04T08:30:19+09:00",
-   "end": null,
+   "end": "2026-12-04T08:30:36+09:00",
    "note": "sha256 일치 확인 뒤 바로 push"
   }
  ],
@@ -48,5 +48,10 @@
   "관망 2건(wood KR·US) v2.2 조건 충족; burry US는 관망 불가라 CMCSA 선택",
   "일정표: 새 검색 없음"
  ],
- "reveal_receipt": null
+ "reveal_receipt": {
+  "status": "accepted",
+  "pushed_at": "2026-12-04T08:30:36+09:00",
+  "commit": "f81dc556a1a79d4e162322cecf29cfd850c77a99",
+  "checked_at": "2026-12-04T08:31:08+09:00"
+ }
 }
