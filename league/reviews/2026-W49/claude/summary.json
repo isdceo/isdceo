@@ -1,0 +1,222 @@
+{
+  "week": "2026-W49",
+  "team": "claude",
+  "rounds": "11/30~12/04 실전",
+  "proposal": false,
+  "pr": null,
+  "note": "eligible 4명(뚝심이·삐딱이·큰그림·발굴왕) 모두 지난 제안(PR #2·#3)이 승인 대기라 이번 주 추가안은 복기 문서에만 기록. 파도타기(미국 1위)·미래광(한국 1위)은 동결.",
+  "calibration": {
+    "picks": 40,
+    "beat": 13,
+    "brier": 0.256,
+    "baseline": 0.25,
+    "note": "관망 제외 실제 종목 기준"
+  },
+  "audit": {
+    "ok": 14,
+    "wrong": 3,
+    "unverifiable": 3,
+    "note": "틀린 3건은 수치·추세 표현 착오. 확인 불가는 원장에 비교 시점 종가가 없거나 실시간 값이 기준 종가로 들어간 경우"
+  },
+  "common": [
+    {
+      "summary": "직전 복기 '바꿀 점'의 적용 여부를 다음 카드에 표기하지 않음(4주째)",
+      "agents": [
+        "buffett",
+        "burry",
+        "dalio",
+        "momentum",
+        "wood"
+      ]
+    },
+    {
+      "summary": "같은 종목을 새 근거 없이 연속 제출",
+      "agents": [
+        "burry",
+        "momentum",
+        "buffett",
+        "wood",
+        "lynch"
+      ]
+    },
+    {
+      "summary": "하루 초과를 베타×지수 방향과 종목 고유 근거로 나눠 적지 않음",
+      "agents": [
+        "dalio",
+        "burry",
+        "momentum",
+        "wood"
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "momentum",
+      "status": "frozen",
+      "scored": 10,
+      "avg": 0.77,
+      "excess": 0.09,
+      "beat": 3,
+      "one_line": "미국 1위는 원인을 확인하지 못한 PANW 한 건에서 나왔다. 한국은 반등장에 저베타 셀트리온을 4일 연속 내 0/5였다.",
+      "signals": [
+        {
+          "summary": "반등 국면에 저베타·방어형 상대강도를 반복 제출(대기 중 v2가 다룸)",
+          "n": 6
+        },
+        {
+          "summary": "같은 종목을 새 근거 없이 4일 연속 제출",
+          "n": 4
+        },
+        {
+          "summary": "직전 복기 '바꿀 점' 미적용",
+          "n": 4
+        }
+      ],
+      "audit": {
+        "ok": 2,
+        "wrong": 1,
+        "unverifiable": 0
+      }
+    },
+    {
+      "agent_id": "wood",
+      "status": "frozen",
+      "scored": 10,
+      "avg": 0.45,
+      "excess": -0.23,
+      "beat": 3,
+      "one_line": "한국 1위는 관망 원점수 덕이라 실력의 증거로 읽지 않는다. 손실은 새 사건 없이 연속 제출한 SHOP과 11/30 삼성에스디에스에서 나왔다.",
+      "signals": [
+        {
+          "summary": "직전 손실 복기 체크리스트를 근거에 적지 않음(4주째)",
+          "n": 5
+        },
+        {
+          "summary": "한국 관망·저베타 카드에서 지수 방향 가정을 따로 적지 않음",
+          "n": 4
+        },
+        {
+          "summary": "같은 종목을 새 사건 없이 연속 제출",
+          "n": 2
+        }
+      ],
+      "audit": {
+        "ok": 2,
+        "wrong": 1,
+        "unverifiable": 1
+      }
+    },
+    {
+      "agent_id": "buffett",
+      "status": "eligible",
+      "scored": 5,
+      "avg": 1.53,
+      "excess": 1.53,
+      "beat": 2,
+      "one_line": "5건 평균 +1.53%로 미국 2위지만 대부분 GOOGL 한 건 덕이다. 이익 추정치 하향을 '일시적 악재'로 본 오류가 INTU에 이어 CPRT에서 반복됐다.",
+      "signals": [
+        {
+          "summary": "실적 직후 이익 추정치 하향을 '일시적 악재'로 분류",
+          "n": 4
+        },
+        {
+          "summary": "직전 복기 '바꿀 점' 미적용·미표기",
+          "n": 2
+        },
+        {
+          "summary": "같은 종목을 새 근거 없이 재제출",
+          "n": 2
+        }
+      ],
+      "audit": {
+        "ok": 3,
+        "wrong": 0,
+        "unverifiable": 0
+      }
+    },
+    {
+      "agent_id": "burry",
+      "status": "eligible",
+      "scored": 10,
+      "avg": -0.06,
+      "excess": -0.74,
+      "beat": 2,
+      "one_line": "한국 2위·미국 9위다. 한국 승패는 지수 방향 × 베타로 갈렸고, 자사주 한도를 하루 수급으로 읽는 습관이 4주째 이어졌다.",
+      "signals": [
+        {
+          "summary": "자사주 한도·개시일을 그날 실제 매수 수급으로 표기(4주 연속)",
+          "n": 5
+        },
+        {
+          "summary": "직전 5거래일 상대 성과·지수 방향별 반응 미기재",
+          "n": 4
+        },
+        {
+          "summary": "같은 종목을 새 원자료 없이 재선택",
+          "n": 4
+        }
+      ],
+      "audit": {
+        "ok": 3,
+        "wrong": 0,
+        "unverifiable": 1
+      }
+    },
+    {
+      "agent_id": "dalio",
+      "status": "eligible",
+      "scored": 10,
+      "avg": -0.47,
+      "excess": -1.15,
+      "beat": 3,
+      "one_line": "한국 0/5다. 강세일 4번은 저베타, 급락일 1번은 고베타 카드였다. 종목보다 베타 노출이 결과를 갈랐다.",
+      "signals": [
+        {
+          "summary": "하루 초과를 베타×지수 방향으로 나누지 않고 분산·저상관을 근거로 씀",
+          "n": 7
+        },
+        {
+          "summary": "유가·환율을 종목 맞춤 지표 확인 없이 하루 촉매로 씀",
+          "n": 4
+        },
+        {
+          "summary": "한국 카드 국면을 미국 금리로 판정(대기 중 v3가 다룸)",
+          "n": 5
+        }
+      ],
+      "audit": {
+        "ok": 2,
+        "wrong": 0,
+        "unverifiable": 1
+      }
+    },
+    {
+      "agent_id": "lynch",
+      "status": "eligible",
+      "scored": 5,
+      "avg": -0.08,
+      "excess": -1.44,
+      "beat": 0,
+      "one_line": "한국 5건에서 지수를 한 번도 못 이겼다. 지난 이익과 큰 낙폭을 '이익 전망 상향·덜 반영'으로 읽은 것이 반복됐다.",
+      "signals": [
+        {
+          "summary": "PEG 거름망 없이 제출(대기 중 v3가 다룸)",
+          "n": 5
+        },
+        {
+          "summary": "'덜 반영'을 지수 대비 수치 없이 판정",
+          "n": 4
+        },
+        {
+          "summary": "렌즈 적합 미확인인데도 관망과 비교하지 않음",
+          "n": 5
+        }
+      ],
+      "audit": {
+        "ok": 2,
+        "wrong": 1,
+        "unverifiable": 0
+      }
+    }
+  ]
+}
