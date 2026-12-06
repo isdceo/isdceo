@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T08:36:37+09:00",
+ "generated_at": "2026-12-07T08:51:34+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -12312,7 +12312,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "유통사 현금 개선에 매입채무와 환급 효과가 섞였다. 반복 가능한 개선이 확인될 때까지 관망한다.",
    "watch": true
   },
   {
@@ -12330,7 +12330,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "플랫폼 매출이 늘어도 투자비를 뺀 현금은 줄었다. 수익이 투자비를 넘는지 보겠다.",
    "watch": true
   },
   {
@@ -12348,7 +12348,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "회원제 유통의 현금은 개선됐지만 기존 실적은 오늘의 새 근거가 아니다. 할인 없는 마진 개선을 보겠다.",
    "watch": true
   },
   {
@@ -12366,7 +12366,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "신약 권리 계약 종결은 승인이나 매출이 아니다. 위성 장비도 실제 납품과 개발 계약을 구분하겠다.",
    "watch": true
   },
   {
@@ -12384,7 +12384,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "현물배당은 신규 현금이 아니다. 사채 재매입이 실제로 끝나고 순부채가 줄었는지 보겠다.",
    "watch": true
   },
   {
@@ -12402,7 +12402,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "방문이 늘어도 연말 판촉과 관세환급을 빼고 상품 마진이 좋아졌는지 봐야 한다.",
    "watch": true
   },
   {
@@ -12420,7 +12420,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "장단기 금리가 함께 내려 격차는 그대로였다. 은행주가 지수보다 함께 강해지는지 보겠다.",
    "watch": true
   },
   {
@@ -12438,7 +12438,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "급등일을 빼면 반도체 상대 강세가 약해진다. 지수와 업종을 함께 앞서고 거래량이 받치는지 보겠다.",
    "watch": true
   },
   {
