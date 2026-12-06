@@ -4,8 +4,10 @@
   → 본 주소와 이번 배포의 고유 주소(<hash>.<project>.pages.dev)가 모두 비밀번호(401)를 요구하는지 확인.
     아니면: 고유 주소가 실제로 401인 직전 배포를 골라 되돌리고, 되돌린 뒤 본 주소가 401인지 다시 확인하고,
     실패한 이번 배포를 지운 뒤 종료 코드 1.
+    새 고유 주소는 퍼지는 동안 잠시 열려 보일 수 있어, 본 주소가 잠겨 있을 때만 최대 GUARD_RETRY_LIMIT초(기본 120)
+    동안 GUARD_RETRY_WAIT초(기본 30) 간격으로 다시 확인한다(한 번 열려 보였으면 연속 2번 잠김이어야 통과).
 
-환경변수: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID. 토큰·비밀값은 출력하지 않는다.
+환경변수: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, (선택) GUARD_WAIT·GUARD_RETRY_WAIT·GUARD_RETRY_LIMIT. 토큰·비밀값은 출력하지 않는다.
 """
 from __future__ import annotations
 
@@ -46,6 +48,41 @@ def locked(base: str) -> bool:
     return all(status(base + p) == 401 and status(base + p, "operator:wrong") == 401 for p in PATHS)
 
 
+def codes(base: str) -> str:
+    """원인 확인용: 경로별 상태 코드(로그인 없이, 재시도 없이 — 시간을 늘리지 않게)."""
+    return " ".join(f"{p}={_status_once(base + p)}" for p in PATHS)
+
+
+def _env_int(name: str, default: int) -> int:
+    try:
+        return max(0, int(os.environ.get(name) or default))
+    except ValueError:
+        return default
+
+
+def locked_settled(base: str) -> bool:
+    """새 배포의 고유 주소는 퍼지는 동안 잠시 잠금 함수가 안 붙을 수 있다(12/1·12/2·12/4 배포 실패, 직전 배포 주소는 모두 401).
+    처음에 잠기지 않았으면 GUARD_RETRY_WAIT초(기본 30) 간격으로 다시 확인하되, 전체 GUARD_RETRY_LIMIT초(기본 120) 안에서만 한다
+    (워크플로 15분 제한 안에 되돌리기·삭제가 꼭 실행되게). 한 번이라도 열려 보였으면 연속 2번 잠김을 봐야 잠긴 것으로 본다."""
+    if locked(base):
+        return True
+    wait = _env_int("GUARD_RETRY_WAIT", 30)
+    deadline = time.monotonic() + _env_int("GUARD_RETRY_LIMIT", 120)
+    print(f"{base} → 아직 잠기지 않음({codes(base)}) — 다시 확인")
+    streak = 0
+    while time.monotonic() + wait <= deadline:
+        time.sleep(wait)
+        if locked(base):
+            streak += 1
+            if streak >= 2:
+                print(f"{base} → 다시 확인해 연속 2번 잠김(401)")
+                return True
+            continue
+        streak = 0
+        print(f"{base} → 아직 잠기지 않음")
+    return False
+
+
 def api(method: str, path: str, tok: str, acct: str, proj: str):
     req = urllib.request.Request(API.format(acct=acct, proj=proj) + path, method=method,
                                  headers={"Authorization": f"Bearer {tok}", "User-Agent": "league-deploy-guard/0.1"})
@@ -68,9 +105,18 @@ def this_deploy_url(log_text: str, proj: str) -> str | None:
 def verify(proj: str, log_path: str | None) -> int:
     main = f"https://{proj}.pages.dev"
     mine = this_deploy_url(open(log_path, encoding="utf-8", errors="replace").read(), proj) if log_path and os.path.exists(log_path) else None
-    time.sleep(int(os.environ.get("GUARD_WAIT", "20")))
+    time.sleep(_env_int("GUARD_WAIT", 20))
     targets = [main] + ([mine] if mine else [])
-    bad = [t for t in targets if not locked(t)]
+    # 본 주소가 열려 있으면 기다리지 않고 바로 되돌린다. 본 주소가 잠겨 있을 때만 이번 배포의 고유 주소에 퍼질 시간을 주고,
+    # 기다린 뒤에는 본 주소를 한 번 더 본다(그사이 본 주소가 새 배포로 바뀌었을 수 있으므로)
+    bad = [] if locked(main) else [main]
+    if mine and not bad:
+        if not locked_settled(mine):
+            bad.append(mine)
+        elif not locked(main):
+            bad.append(main)
+    elif mine and not locked(mine):
+        bad.append(mine)
     for t in targets:
         print(f"{t} → {'잠김(401)' if t not in bad else '잠기지 않음'}")
     if not mine:

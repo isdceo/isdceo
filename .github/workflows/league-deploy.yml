@@ -16,7 +16,7 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15   # 잠금 재확인(최대 약 4분)·되돌리기·삭제가 제한 안에 끝나게
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
