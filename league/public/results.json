@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T18:30:22+09:00",
+ "generated_at": "2026-12-07T06:31:38+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -3119,7 +3119,7 @@
    "sum_raw": 5.19,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3146,7 +3146,7 @@
    "sum_raw": 2.66,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3173,7 +3173,7 @@
    "sum_raw": 1.62,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3200,7 +3200,7 @@
    "sum_raw": -0.15,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3227,7 +3227,7 @@
    "sum_raw": -0.41,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3254,7 +3254,7 @@
    "sum_raw": -2.72,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3281,7 +3281,7 @@
    "sum_raw": -5.23,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3308,7 +3308,7 @@
    "sum_raw": -6.05,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3335,7 +3335,7 @@
    "sum_raw": -7.17,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3362,8 +3362,8 @@
    "sum_raw": -7.92,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
-   "out": ""
+   "closed": true,
+   "out": "탈락"
   },
   {
    "key": "실전|2026-W49|US|claude|momentum",
@@ -3389,7 +3389,7 @@
    "sum_raw": 14.89,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3416,7 +3416,7 @@
    "sum_raw": 7.66,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3443,7 +3443,7 @@
    "sum_raw": 5.04,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3470,7 +3470,7 @@
    "sum_raw": 2.92,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3497,7 +3497,7 @@
    "sum_raw": 0.54,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3524,7 +3524,7 @@
    "sum_raw": 0.25,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3551,7 +3551,7 @@
    "sum_raw": -0.67,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3578,7 +3578,7 @@
    "sum_raw": -1.66,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3605,7 +3605,7 @@
    "sum_raw": -3.3,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -3632,8 +3632,8 @@
    "sum_raw": -7.35,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
-   "out": ""
+   "closed": true,
+   "out": "탈락"
   }
  ],
  "team_daily": [
@@ -12079,15 +12079,20 @@
    "label": "성장검증형",
    "tagline": "성장 이야기가 실적으로 이어지는지 확인",
    "avatar": "dotbogi",
-   "status": "현역",
+   "status": "탈락",
    "version": 2,
    "joined_week": "",
-   "eliminated_week": "",
+   "eliminated_week": "2026-W49",
    "markets": {
-    "KR": "현역",
+    "KR": "탈락",
     "US": "탈락"
    },
    "events": [
+    {
+     "market": "KR",
+     "type": "eliminated",
+     "week": "2026-W49"
+    },
     {
      "market": "US",
      "type": "eliminated",
@@ -12189,12 +12194,17 @@
    "eliminated_week": "",
    "markets": {
     "KR": "현역",
-    "US": "현역"
+    "US": "탈락"
    },
    "events": [
     {
      "market": "KR",
      "type": "joined",
+     "week": "2026-W49"
+    },
+    {
+     "market": "US",
+     "type": "eliminated",
      "week": "2026-W49"
     },
     {
@@ -12605,6 +12615,26 @@
    "deadline": "2027-01-19T08:30+09:00",
    "reveal_until": "2027-01-19T12:00+09:00",
    "score_at": "2027-01-20T08:35+09:00"
+  },
+  {
+   "key": "2027-01-20",
+   "date": "2027-01-20",
+   "kr": true,
+   "us": true,
+   "markets": "한국·미국",
+   "deadline": "2027-01-20T08:30+09:00",
+   "reveal_until": "2027-01-20T12:00+09:00",
+   "score_at": "2027-01-21T08:35+09:00"
+  },
+  {
+   "key": "2027-01-21",
+   "date": "2027-01-21",
+   "kr": true,
+   "us": true,
+   "markets": "한국·미국",
+   "deadline": "2027-01-21T08:30+09:00",
+   "reveal_until": "2027-01-21T12:00+09:00",
+   "score_at": "2027-01-22T08:35+09:00"
   }
  ],
  "league_daily": [
