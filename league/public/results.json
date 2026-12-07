@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T08:42:16+09:00",
+ "generated_at": "2026-12-08T08:51:28+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -12724,7 +12724,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "통신사 이익 전망은 높아졌지만 잉여현금 전망은 그대로다. 현금이 나아지는지 보겠다.",
    "watch": true
   },
   {
@@ -12742,7 +12742,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "AI 인프라 계약은 계열사와 맺었다. 외부 신규 수주와 실제 이익 기여를 확인하겠다.",
    "watch": true
   },
   {
@@ -12760,7 +12760,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "결제 건수 증가와 환매 승인은 당일 매수 근거가 아니다. 계약의 순수익과 현금 회수를 보겠다.",
    "watch": true
   },
   {
@@ -12778,7 +12778,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "신약 판매 시작은 반복 로열티 수취와 다르다. 검사장비 계약도 실제 검수 일정을 보겠다.",
    "watch": true
   },
   {
@@ -12796,7 +12796,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "합병 정정과 신고 효력 발생은 새 현금 유입이 아니다. 매수청구 비용이 확정되면 다시 보겠다.",
    "watch": true
   },
   {
@@ -12814,7 +12814,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "AI 매출 증가에 인수 효과가 섞였다. 인수분을 뺀 수주와 매출채권 회수가 개선되는지 보겠다.",
    "watch": true
   },
   {
@@ -12832,7 +12832,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "소비자신용만으로 부품 수요를 판단하기 어렵다. 실적에서 거래건수와 일회성 제외 마진을 보겠다.",
    "watch": true
   },
   {
@@ -12850,7 +12850,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "반도체 ETF 대비 방어만으로는 부족하다. 정규장에 지수와 동종주를 연속해서 앞서는지 보겠다.",
    "watch": true
   },
   {
