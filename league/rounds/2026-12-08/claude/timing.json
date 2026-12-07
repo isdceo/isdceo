@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-08",
+ "mode": "official",
+ "team": "claude",
+ "trigger_fired_at": "2026-12-08T07:05:25+09:00",
+ "stages": [
+  {
+   "name": "공통 자료 확인",
+   "start": "2026-12-08T07:05:45+09:00",
+   "end": "2026-12-08T07:06:17+09:00"
+  },
+  {
+   "name": "1라운드 독립 분석",
+   "start": "2026-12-08T07:06:17+09:00",
+   "end": "2026-12-08T07:14:43+09:00"
+  },
+  {
+   "name": "2라운드 반론",
+   "start": "2026-12-08T07:14:58+09:00",
+   "end": "2026-12-08T07:16:34+09:00"
+  },
+  {
+   "name": "확정·CSV·검증",
+   "start": "2026-12-08T07:16:34+09:00",
+   "end": "2026-12-08T07:16:46+09:00"
+  },
+  {
+   "name": "지문 push",
+   "start": "2026-12-08T07:16:46+09:00",
+   "end": "2026-12-08T07:16:49+09:00",
+   "receipt": "committed",
+   "receipt_checked_at": "2026-12-08T07:17:19+09:00",
+   "commit": "1d68fbc95cc8981dbe0824417b15d313b72e0249"
+  },
+  {
+   "name": "원본 공개",
+   "start": "2026-12-08T08:30:19+09:00",
+   "end": null,
+   "note": "sha256 일치 확인 뒤 바로 push"
+  }
+ ],
+ "notes": [
+  "규칙 v2.2, 공개 마감 08:55",
+  "스냅샷 확인 ok, 공시 145건. DART_API_KEY 없음(research.py dart not_configured)",
+  "Yahoo 429: buffett CPRT 기준 종가 못 받음(stock_data 참고값 28.61 사용), dalio 기준 종가 못 받음, burry·momentum·wood KOSPI/SPY 거시 자료 못 받음",
+  "check-csv 경고 없음, dry-run 검증 통과 10건",
+  "2라운드 종목 변경 없음. 확률 조정: burry CPRT 0.50→0.51, momentum 삼성E&A 0.53→0.54",
+  "WATCH 1건(wood US): 주간 실제 추천 0건 + 남은 개장일 3일로 허용",
+  "CPRT를 buffett·burry가 함께 고름(참고값 28.61)",
+  "일정표: 새 검색 없이 확인 못함으로 기록"
+ ],
+ "reveal_receipt": null
+}
