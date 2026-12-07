@@ -35,7 +35,7 @@
   {
    "name": "원본 공개",
    "start": "2026-12-08T08:30:19+09:00",
-   "end": null,
+   "end": "2026-12-08T08:30:32+09:00",
    "note": "sha256 일치 확인 뒤 바로 push"
   }
  ],
@@ -49,5 +49,10 @@
   "CPRT를 buffett·burry가 함께 고름(참고값 28.61)",
   "일정표: 새 검색 없이 확인 못함으로 기록"
  ],
- "reveal_receipt": null
+ "reveal_receipt": {
+  "status": "accepted",
+  "pushed_at": "2026-12-08T08:30:32+09:00",
+  "commit": "6c73fade10719eefaf5e883a0ee7f8def3c936b1",
+  "checked_at": "2026-12-08T08:31:07+09:00"
+ }
 }
