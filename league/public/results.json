@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T08:40:29+09:00",
+ "generated_at": "2026-12-10T08:57:02+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -13548,7 +13548,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "자동차 부문 투자 후 현금이 남았지만 운전자본 효과가 커, 낮은 확신으로 골랐다.",
    "watch": false
   },
   {
@@ -13566,7 +13566,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "재투자 후 현금은 개선됐다. 계열 AI 계약의 마진과 순증 매출은 아직 확인되지 않았다.",
    "watch": false
   },
   {
@@ -13584,7 +13584,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "회원 기반과 현금 흐름을 봤다. 실적 발표 예정은 결과나 당일 촉매로 보지 않았다.",
    "watch": false
   },
   {
@@ -13602,7 +13602,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "A/S 이익과 제조 손실 축소를 봤다. 신규 수주를 당장 매출로 잡지는 않았다.",
    "watch": false
   },
   {
@@ -13620,7 +13620,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "신규 소각 목적 배정을 봤다. 신탁 공시는 오늘 매수나 즉시 소각의 증거가 아니다.",
    "watch": false
   },
   {
@@ -13638,7 +13638,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "발표된 영업현금을 봤지만, 둔화된 반복매출 가이던스는 강한 반론이다.",
    "watch": false
   },
   {
@@ -13656,7 +13656,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "단기금리 민감도와 최근 신용지표를 봤다. 전일 금리 결정의 초기 반응은 제외했다.",
    "watch": false
   },
   {
@@ -13674,7 +13674,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "삼성전자보다 기간 상대수익은 나았지만, 지수 대비 반전과 거래량 신호는 미확인이다.",
    "watch": false
   },
   {
