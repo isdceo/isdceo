@@ -35,7 +35,7 @@
   {
    "name": "원본 공개",
    "start": "2026-12-10T08:30:28+09:00",
-   "end": null,
+   "end": "2026-12-10T08:30:43+09:00",
    "note": "sha256 일치 확인 뒤 바로 push"
   }
  ],
@@ -50,5 +50,10 @@
   "같은 종목: 000660 4명(dalio·wood·lynch·momentum), AVGO 2명(dalio·wood)",
   "calendar.md: 새 검색 없음, 12/10 만기일은 추정·미확인, 미국 CPI 12/10 08:30 ET가 평가 구간 안"
  ],
- "reveal_receipt": null
+ "reveal_receipt": {
+  "status": "accepted",
+  "pushed_at": "2026-12-10T08:30:43+09:00",
+  "commit": "277f86647e4e70451bf78ec09dd5098b4e70e3da",
+  "checked_at": "2026-12-10T08:31:17+09:00"
+ }
 }
