@@ -1,0 +1,466 @@
+{
+ "round_date": "2026-12-10",
+ "picks": [
+  {
+   "agent_id": "buffett",
+   "agent_version": 2,
+   "market": "US",
+   "ticker": "ROST",
+   "name": "Ross Stores",
+   "rationale": "좋은 회사가 작은 악재에 과하게 빠졌다고 본다. 3Q FY2026(10/31 분기, 11/19 장후 발표)은 매출 62.6억달러(+12%), 동일점 +8%, 영업이익률 12.3%(+70bp), EPS 1.91달러(컨센서스 약 1.87 상회)로 좋았고 연간 EPS 가이던스도 8.75~8.84달러로 올렸다. 주가가 빠진 직접 원인은 4Q EPS 가이던스 2.16~2.25달러가 컨센서스 약 2.26~2.27을 중간값 기준 2~3% 밑돈 것이다. 그런데 주가는 11/11 대비 약 19%, 52주 고점 대비 약 23% 빠졌고(stock_data.py 참고값, research.py 기준 종가는 429로 확인 못함), 12/07 약 -4% 하락에는 회사 고유 이벤트가 확인되지 않는다. 하방을 받치는 근거는 재무다. 현금 41.8억달러에 차입금 약 10.2억달러로 순현금 약 31.6억달러(계산)이고, 9개월 누계 자사주 9.56억달러와 2년 25.5억달러 한도, 분기 배당이 있다. 오프프라이스 원가우위는 이해 가능한 해자다. 4Q 실적은 3월 발표라 구간 안에 회사 실적 일정이 없고, 배당락(12/08 추정)도 구간 밖이다. 다만 PER은 FY26 가이던스 기준 약 22배(관세 환급 제외 시 약 24배, 추정)로 싸지는 않고, 하락이 3주째 이어지는 표류라서 확률은 낮게 잡는다.",
+   "risks": [
+    "12/10 08:30 ET CPI 발표(구간 안) 뒤 성장주 랠리로 SPY가 크게 오르면 방어적 소매주가 뒤처질 수 있다",
+    "실적 후 표류: 3주째 이어진 매도 흐름이 연말 쇼핑 카드 데이터나 애널리스트 목표가 하향으로 하루 더 이어질 수 있다",
+    "밸류가 싸지 않아(PER 약 22~24배, 추정) 안전마진이 크지 않다",
+    "research.py 기준 종가 조회가 3회 이상 실패(429)해 기준 종가 확인 못함"
+   ],
+   "catalyst": "없음(회사 고유). 공통 변수로 11월 CPI 12/10 08:30 ET 발표(BLS 일정, 구간 안)",
+   "flip_condition": "12/10 장전에 ROST 관련 신규 악재(목표가 하향, 경영진 변동, 가이던스 하향)가 나오거나, CPI 충격으로 소비주가 일제히 급락해 저가 소매 업종이 무너지면 판단 철회",
+   "p_beat": 0.52,
+   "exp_excess": 0.2,
+   "sources": [
+    {
+     "url": "https://www.placera.se/pressmeddelanden/ross-stores-ross-stores-reports-strong-third-quarter-sales-and-earnings-results-20261119",
+     "as_of": "2026-10-31",
+     "retrieved_at": "2026-12-10T07:09:24+09:00"
+    },
+    {
+     "url": "https://finviz.com/news/425676/why-is-ross-stores-stock-falling-despite-strong-third-quarter-earnings",
+     "as_of": "2026-11-20",
+     "retrieved_at": "2026-12-10T07:09:24+09:00"
+    },
+    {
+     "url": "https://wealthawesome.com/ross-stores-is-down-8-6-this-week--whats-behind-the-move-12072026-event",
+     "as_of": "2026-12-04",
+     "retrieved_at": "2026-12-10T07:09:24+09:00"
+    },
+    {
+     "url": "https://www.hl.co.uk/shares/shares-search-results/r/ross-stores-inc-com-stk-usd0.01-2746711/dividends",
+     "as_of": "확인 못함",
+     "retrieved_at": "2026-12-10T07:09:24+09:00"
+    },
+    {
+     "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+     "as_of": "확인 못함",
+     "retrieved_at": "2026-12-10T07:09:24+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/ROST?range=5y&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:09:24+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:09:24+09:00"
+    }
+   ],
+   "locked_at": "2026-12-10T07:16:06+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "lynch",
+   "agent_version": 2,
+   "market": "KR",
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "rationale": "린치 렌즈는 이익 전망이 올라갔는데 주가가 아직 덜 반영한 종목을 찾는다. 브로드컴은 2026-12-09 미국 장 마감 뒤 FY26 4분기 실적을 냈다(SEC 8-K 부속서). 매출 354억달러(+97% YoY), AI 반도체 매출 223억달러(+245%)였다. FY27 1분기 가이던스는 매출 약 387억달러(+100%), AI 매출 260억달러로 직전 분기보다 약 17% 많다. 자사주 매입 한도도 200억달러로 정했다. 회사가 직전에 낸 4분기 전망(매출 약 348억달러)은 넘었다. 시장 컨센서스 대비 여부는 확인하지 못했다. 이 발표는 KR 기준 종가(12/09 15:30) 뒤에 나왔으므로 12/10 KR 세션이 처음 반영한다. AI 가속기 수요가 커지면 메모리 공급사의 이익 추정도 따라 오르는 흐름을 오늘 하루 구간의 근거로 삼는다. 다만 브로드컴 보도자료에 HBM 언급은 없어 연결고리는 추론이다. 린치식으로는 경기순환주라 장기 PEG 판단은 보류한다(PER·성장률 확인 못함). 동료가 적은 SOX +3.3%, 마이크론 +11%는 검색으로 확인하지 못해 근거에서 뺐다. 1단계 관망에서 바꾼 이유가 하나 더 있다. 관망 점수는 −KOSPI인데 반도체 주도 상승 가능성이 큰 날에는 그 기대값이 음수로 기운다. KOSPI 내 비중이 커서 초과폭은 작게 본다. 12/09 기준 종가는 research.py에서 Yahoo 429로 확인하지 못했다.",
+   "risks": [
+    "12/10 선물·옵션 동시만기(달력상, 거래소 공지 확인 못함) 장 막판 프로그램 매도",
+    "KOSPI 내 비중이 커서 반도체 호재가 지수에도 같이 반영돼 초과폭이 제한된다",
+    "브로드컴 보도자료에 HBM 언급이 없어 공급망 연결은 추론이며, 브로드컴의 미국 시간외 주가 반응은 확인 못함",
+    "경기순환주 고점 논란과 PER·성장률 미확인으로 PEG 필터를 적용하지 못함, 기준 종가도 확인 못함"
+   ],
+   "catalyst": "12/09 미국 장후 브로드컴 FY26 4Q 실적과 FY27 1Q 가이던스(AI 매출 260억달러) — 12/10 KR 정규장이 처음 반영",
+   "flip_condition": "08:30 KST 전 브로드컴 시간외 주가 하락(sell the news)이 확인되거나 SK하이닉스 악재 공시(대주주 매도·대규모 지분 처분 등)가 나올 때",
+   "p_beat": 0.54,
+   "exp_excess": 0.3,
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+     "as_of": "2026-11-01",
+     "retrieved_at": "2026-12-10T07:14:06+09:00"
+    },
+    {
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800511",
+     "as_of": "2026-11-30",
+     "retrieved_at": "2026-12-10T07:08:01+09:00"
+    },
+    {
+     "url": "league/rounds/2026-12-10/snapshot.json",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:08:01+09:00"
+    }
+   ],
+   "locked_at": "2026-12-10T07:16:06+09:00",
+   "changed": true
+  },
+  {
+   "agent_id": "dalio",
+   "agent_version": 2,
+   "market": "KR",
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "rationale": "국면 판단은 성장↓×인플레이션↑이고 긴축 후반이다. 연준은 12/09 25bp를 올려 4.00~4.25%로 정했고 점도표 2027년 말 중간값은 4.6%로 높아졌다. 그런데도 10년물은 12/08 5.004%에서 12/09 4.937%로 내렸고(장단기 금리차 축소), 원/달러는 12/09 1,317.77원으로 안정적이다. 외국인이 한국 반도체를 사기 좋은 거시 조건이다. 같은 미국 세션에서 SOX +3.34%, 마이크론 +11.1%였고, 브로드컴은 장후 실적이 예상을 웃돌아 가이던스 387억달러와 함께 시간외 약 +2%를 기록했다. 반면 KOSPI는 12/09 5,260.88로 -1.27%여서 이 반등을 아직 반영하지 못했다. 000660의 12/09 종가는 1,229,000원이다(research.py). stock_data 1년치로 직접 계산하면 KOSPI 대비 상관은 0.93, 베타는 1.52다. 직전 미국 세션 SOX가 +2.5%를 넘은 다음 날(n=50) KOSPI를 이긴 비율은 60%, 평균 초과는 +1.56%p였다. 지수 내 비중이 커도 베타가 1.5라 상승일에는 초과가 난다. 회사 공시는 스냅샷 기준 0건(중립)이다. 시나리오는 반도체 주도 상승 55%, 동시만기 차익 매도로 반납 30%, 한국 메모리 소외 15%다. 동시만기를 반영해 확률을 0.57로 낮췄다.",
+   "risks": [
+    "12/10 코스피200 선물·옵션 동시만기(달력상 둘째 목요일, 기사 확인 못함) 프로그램 매도가 대형 반도체에 몰릴 위험",
+    "미국 CPI(12/10 22:30 KST)를 앞두고 외국인이 위험을 줄여 갭 상승분을 반납할 위험",
+    "마이크론 급등이 보조금·자사주 관련 회사 고유 이슈로 해석돼 한국 메모리로 번지지 않을 위험",
+    "베타 1.52의 반도체 단일 팩터 집중, US 후보 AVGO와 같은 팩터"
+   ],
+   "catalyst": "직전 미국 세션(12/09) SOX +3.34%, 마이크론 +11.1%, 브로드컴 장후 실적 상회·시간외 약 +2% — 오늘 KR 세션에 첫 반영(구간 안). 회사 고유 촉매는 없음.",
+   "flip_condition": "08:30 전 미 반도체 선물·브로드컴 시간외가 하락으로 돌아서거나 원/달러가 1,330원 이상으로 급등하면 철회한다. 장중 외국인이 반도체를 순매도하며 하이닉스가 KOSPI보다 약하면 틀린 것으로 본다.",
+   "p_beat": 0.57,
+   "exp_excess": 0.7,
+   "sources": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:13:38+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:06:27+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:06:36+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:06:36+09:00"
+    },
+    {
+     "url": "https://bloomingbit.io/feed/news/126301",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:10:41+09:00"
+    },
+    {
+     "url": "https://ajunews.com/view/20261210063733493",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:10:41+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=1y&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:10:41+09:00"
+    },
+    {
+     "url": "https://news.bizwatch.co.kr/article/market/2026/12/04/0006",
+     "as_of": "2026-12-04",
+     "retrieved_at": "2026-12-10T07:10:41+09:00"
+    }
+   ],
+   "locked_at": "2026-12-10T07:16:06+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "dalio",
+   "agent_version": 2,
+   "market": "US",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "rationale": "연준이 12/09 매파적으로 인상했지만 10년물은 4.937%, 2년물은 4.78%로 내렸다. 장단기 금리차가 좁혀지며 시장은 긴축 후반의 성장 둔화를 반영하고 있고, 하루 단위로는 장기금리 하락이 듀레이션 긴 성장주에 우호적이다. 브로드컴은 12/09 장후에 FY26 4분기 실적을 냈다. 매출 354억달러(+97%)로 LSEG 예상 348.8억달러를 넘었고, 조정 EPS 3.91달러로 예상 3.81달러를 넘었다. AI 반도체 매출은 223억달러(+245%), 다음 분기 가이던스는 387억달러이며 시간외에서 약 2% 올랐다. 4개월 연속 하락한 뒤라 기대치가 낮다. 반대 근거도 있다. 날짜를 확인한 최근 두 번의 실적 다음 날 모두 지수보다 크게 약했다(2025-12-12 AVGO -11.43% vs S&P500 -1.07%, 2026-09-03 -2.74% vs +1.06%, 표본 2개). 구간 안 11월 CPI(08:30 ET)는 헤드라인 -0.1~0%, 근원 +0.3%가 예상되고, AVGO의 S&P500 대비 1년 베타는 2.12다. 시나리오는 CPI 무난과 갭 유지 45%, 근원 서프라이즈로 금리 상승 30%, 실적 갭 반납 25%다. 확인된 촉매 쪽에 약하게 걸고 확률은 0.52로 묶는다. 기준 종가는 research.py 429 오류로 확인 못함.",
+   "risks": [
+    "11월 근원 CPI가 0.4% 이상이면 10년물이 5%대로 돌아가고 베타 2.1의 AVGO가 지수보다 크게 하락",
+    "실적 상회 뒤 시간외 상승분 반납(2025-12, 2026-09 실적 다음 날 모두 지수 대비 열위)",
+    "KR 후보 하이닉스와 같은 AI 반도체 팩터라 분산 효과 없음"
+   ],
+   "catalyst": "12/09 장후 FY26 4분기 실적·가이던스 발표(오늘 정규장이 첫 반응, 구간 안), 11월 CPI 12/10 08:30 ET(구간 안)",
+   "flip_condition": "CPI 근원 전월비 0.4% 이상으로 10년물이 5.0%를 넘거나, 개장 전 프리마켓에서 AVGO가 시간외 상승분을 모두 반납하면 철회한다.",
+   "p_beat": 0.52,
+   "exp_excess": 0.1,
+   "sources": [
+    {
+     "url": "https://bloomingbit.io/feed/news/126301",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:10:41+09:00"
+    },
+    {
+     "url": "https://ajunews.com/view/20261210063733493",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:10:41+09:00"
+    },
+    {
+     "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm",
+     "as_of": "확인 못함",
+     "retrieved_at": "2026-12-10T07:10:41+09:00"
+    },
+    {
+     "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead",
+     "as_of": "2026-12-04",
+     "retrieved_at": "2026-12-10T07:10:41+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:06:36+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1y&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:10:41+09:00"
+    },
+    {
+     "url": "https://www.sbhnews.com/news/broadcom-earnings-guidance-disappointment-07305f00-2026-09-03-AM-05-40",
+     "as_of": "2026-09-03",
+     "retrieved_at": "2026-12-10T07:10:41+09:00"
+    }
+   ],
+   "locked_at": "2026-12-10T07:16:06+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "wood",
+   "agent_version": 2,
+   "market": "US",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "rationale": "AI 커스텀 가속기(ASIC)와 네트워킹이라는 AI 인프라 S-곡선의 한가운데 있는 기업이 평가 구간 직전인 12/09 장후에 실적과 가이던스를 모두 크게 넘겼다(8-K). FY26 4분기 매출은 354.4억달러로 전년보다 97% 늘었고 컨센서스 348.8억달러를 넘었다. AI 반도체 매출은 223억달러로 245% 늘었다(예상 213억). FY27 1분기 매출 가이던스는 약 387억달러로 100% 증가이며, LSEG 컨센서스 372억을 넘는다. 같은 분기 AI 반도체 가이던스는 260억달러로, 매출 성장과 AI 비중이 함께 가속하고 있다. 여기에 자사주 200억달러 승인과 배당 11% 인상이 더해졌다. 그런데도 장후 반응은 CNBC 약 +1%, Yahoo +2.85%로 크지 않았다. 주가는 4개월 연속 하락해 6월 고점보다 3분의 1 넘게 낮은 상태였다(CNBC). 기대가 낮은 상태에서 단위경제성(비GAAP 영업이익률 약 66%)과 S-곡선 가속이 함께 확인된 셈이다. 12/09 정규장에서도 SMH +2% 이상, AMD +4% 이상, 마이크론 +10% 이상으로 반도체 심리가 개선됐다. 기준 12/09 종가는 316.37달러다. 배당 기준일이 12/21이라 배당락은 구간 밖이다. 실적 반응 전체가 오늘 정규장에 반영되므로 확인된 촉매로 본다.",
+   "risks": [
+    "12/10 08:30 ET 미국 11월 CPI(구간 안)가 높게 나오면 금리가 올라 고밸류 AI주가 일제히 약세를 보일 수 있다",
+    "장후 상승 폭이 작아 정규장에서 sell the news로 방향이 바뀌거나, 커스텀 ASIC 비중 확대에 따른 총이익률 희석 우려가 부각될 수 있다",
+    "하이퍼스케일러 AI 설비투자 지속성 논란과 고객 집중(구글·메타·OpenAI·Anthropic)",
+    "FOMC 12/09 결과와 지수 정기변경·대주주 매도는 확인 못함"
+   ],
+   "catalyst": "12/09 장후 FY26 4분기 실적과 FY27 1분기 가이던스(매출 387억달러, AI 260억달러)에 대한 12/10 정규장 첫 반응. 미국 11월 CPI 12/10 08:30 ET",
+   "flip_condition": "CPI가 예상을 크게 웃돌아 10년물 금리가 급등하고 나스닥이 1% 넘게 하락하거나, 장전·장초 AVGO가 12/09 종가 316.37달러 아래로 밀려 SPY보다 약하게 거래되면 판단을 철회한다",
+   "p_beat": 0.6,
+   "exp_excess": 1.2,
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+     "as_of": "2026-11-01",
+     "retrieved_at": "2026-12-10T07:09:46+09:00"
+    },
+    {
+     "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:09:46+09:00"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:09:46+09:00"
+    },
+    {
+     "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:09:46+09:00"
+    },
+    {
+     "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+     "as_of": "확인 못함",
+     "retrieved_at": "2026-12-10T07:09:46+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:09:30+09:00"
+    }
+   ],
+   "locked_at": "2026-12-10T07:16:06+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "wood",
+   "agent_version": 2,
+   "market": "KR",
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "rationale": "HBM은 AI 가속기 S-곡선의 핵심 부품이고 SK하이닉스는 그 선두 공급사다. 오늘 한국 장 시작 전에 새로 확인된 사건은 12/09 미국 장후 브로드컴 실적이다. AI 반도체 매출은 223억달러로 245% 늘었다. 다음 분기 AI 반도체 가이던스는 260억달러로, 전 분기보다 약 17% 늘어나는 셈이다(8-K). 구글·메타·OpenAI·Anthropic용 커스텀 가속기 물량이 늘면 가속기마다 붙는 HBM 수요도 함께 는다. 같은 날 미국 정규장에서 마이크론 +10% 이상, SMH +2% 이상, AMD +4% 이상으로 반도체 심리가 강했다(CNBC 12/09). 기준 12/09 종가는 1,229,000원이다. 한국 평가 종가(15:30)가 미국 개장 전이라 이 정보가 오늘 처음 가격에 반영된다. 일반론으로 보면 미국 AI 칩 호실적 다음 날 한국 메모리 대형주는 강세로 출발하는 경우가 많다. 다만 KOSPI 안 비중이 커서 지수 대비 초과폭은 줄어든다. 마이크론 급등은 CHIPS법 자사주 제한 만료라는 고유 요인이라 그대로 옮겨 오지 않는다고 보고 확률을 0.55로 낮게 잡았다. 스냅숏 DART 12/08~12/09에 SK하이닉스 공시는 없다(research.py dart는 키 미설정으로 조회 불가).",
+   "risks": [
+    "12/09 미국 장 초반 MiniMax 오픈소스의 메모리 의존 축소 이슈(SNDK −4.5%, MU −2%)가 '메모리 덜 쓰는 AI' 서사를 되살려 메모리주만 약세를 보일 수 있다",
+    "12/10은 둘째 목요일이라 선물·옵션 동시만기로 추정한다(공시 미확인). 장 막판 외국인 프로그램 매도로 변동이 커질 수 있다",
+    "KOSPI 안 비중이 커서 상승해도 지수 대비 초과폭이 작다. 12/09 KOSPI 종가는 확인 못함",
+    "구간 안 실적·배당락·대주주 매도·금통위 일정은 확인 못함"
+   ],
+   "catalyst": "12/09 미국 장후 브로드컴 실적과 AI 가이던스(KST 12/10 06시대 공개), 12/09 미국 반도체 강세에 대한 12/10 한국 정규장 첫 반응",
+   "flip_condition": "장 초반 외국인이 반도체를 순매도하며 SK하이닉스가 KOSPI보다 약하게 출발하거나, 08:30 전 메모리 수요 축소(MiniMax류) 관련 추가 악재가 확인되면 철회한다",
+   "p_beat": 0.55,
+   "exp_excess": 0.5,
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+     "as_of": "2026-11-01",
+     "retrieved_at": "2026-12-10T07:09:46+09:00"
+    },
+    {
+     "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:09:46+09:00"
+    },
+    {
+     "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:09:46+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:09:30+09:00"
+    }
+   ],
+   "locked_at": "2026-12-10T07:16:06+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "burry",
+   "agent_version": 2,
+   "market": "KR",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "rationale": "비관적 합의가 원자료로 반박되는 종목이다. 기준 종가는 182,400원(research.py, 12/09)이다. 52주 고점 대비 −48.75%, 3개월 −31.3%, 1개월 −8.3%이고 MA200 239,656원 아래다(stock_data.py, 12/09 기준). 반면 3분기(9/30 기준) 영업이익은 107.4조원(DS 106.5조원)이다. 현금성자산 214.8조원에서 차입금 17.2조원을 빼면 순현금은 197.6조원이다. 올해 주주환원 목표는 90~110조원이고, 이 가운데 35조원을 집행·확정해 남은 재원이 55~75조원이다(뉴스토마토 11/08. 최종 규모는 1월 말 이사회에서 결정되므로 구간 밖). 가격은 반토막인데 순현금과 환원 재원은 최대다. 하락 원인(메모리 정점 우려 등)은 직접 확인하지 못했다. 오늘 촉매는 12/09 미국 SOX +3.3%(stock_data.py 계산)를 KR 세션이 처음 반영하는 것이다. 바깥 관점(직접 계산, 최근 1년 일별): SOX가 +3% 넘게 오른 다음 KR 세션에 삼성전자가 KOSPI를 이긴 경우는 25/35, 평균 초과 +1.1%p다. 표본이 작아 크게 줄여 쓴다. 같은 조건에서 KOSPI 자체는 27/35 상승, 평균 +2.9%라 관망(−지수)은 기대값이 크게 마이너스다. 그래서 1단계 관망을 철회한다. 12/09 종속회사 유상증자 공시는 중립이다. 12/09 마감 뒤부터 08:30까지의 개별 악재는 찾지 못했다.",
+   "risks": [
+    "12/10 동시만기일(달력 규칙상 추정, 거래소 원문 확인 못함)에 프로그램 매도가 장 마감 동시호가의 대형 반도체에 몰릴 수 있다",
+    "반도체 강세가 HBM 노출이 큰 SK하이닉스에만 몰리고 삼성전자는 지수만큼만 오를 수 있다(시가총액 비중이 커서 초과폭도 제한된다)",
+    "52주 고점 대비 −49% 하락의 원인을 확인하지 못했다. 메모리 가격 하락 같은 구조적 악재라면 반등이 약할 수 있다",
+    "SOX 조건부 기저율은 1년, 35건의 작은 표본이다"
+   ],
+   "catalyst": "12/09 미국 SOX +3.3%(stock_data.py 계산)를 오늘 KR 세션이 처음 반영한다. 회사 고유 촉매는 없다(주주환원 확정은 1월 말 이사회, 구간 밖)",
+   "flip_condition": "장 초반 삼성전자가 KOSPI보다 약하고 외국인 순매도가 이어지거나, 08:30 전에 메모리 가격 급락·실적 하향 같은 회사 고유 악재가 확인되면 판단을 철회한다",
+   "p_beat": 0.57,
+   "exp_excess": 0.6,
+   "sources": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KQ?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:14:47+09:00"
+    },
+    {
+     "url": "https://newstomato.com/ReadNews.aspx?no=1319616",
+     "as_of": "2026-09-30",
+     "retrieved_at": "2026-12-10T07:14:47+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=5y&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:14:47+09:00"
+    }
+   ],
+   "locked_at": "2026-12-10T07:16:06+09:00",
+   "changed": true
+  },
+  {
+   "agent_id": "burry",
+   "agent_version": 2,
+   "market": "US",
+   "ticker": "CPRT",
+   "name": "Copart",
+   "rationale": "기준 종가는 30.58달러(research.py, 12/09)다. 원자료 반박: 1Q FY27(10/31 분기 말) 영업현금흐름 $372.8M, 설비투자 $89.5M으로 FCF는 약 $283M이다. 자사주 $719.6M을 현금으로 샀고 차입금은 없다. EPS 미스의 큰 부분은 ACV 통합비용 $17.3M이다. 12/03 이후 4거래일 +10.1%로 같은 기간 SPY(−1.95%)를 이겼다. 출발점은 12/04 Stephens 상향이고, 12/08·12/09 상승의 개별 원인은 찾지 못했다. 그래도 실적 전 11/27 수준보다 약 8% 낮고, 52주 고점 대비 −26.4%, MA200 아래라 실적 뒤 낙폭을 다 메우지 못했다. 바깥 관점(직접 계산, 5년 일별, 기본 승률 49%): 하루 초과 +2.5%p를 넘긴 다음 날 27/49 승(평균 +0.44%p), 4일 연속 초과 다음 날 45/76 승(+0.17%p)이다. 되돌림 증거는 없다. 구간 안 거시 이벤트는 11월 CPI(12/10 08:30 ET, BLS 일정표)다. 10년물 4.94%인 상태에서 CPI가 높게 나오면 순현금·비기술 종목이 상대적으로 낫다. 12/09 마감 뒤부터 08:30까지 개별 뉴스는 없다(중립). 확신은 낮다.",
+   "risks": [
+    "CPI가 낮게 나와 기술주 주도 랠리가 오면 4일간 약 12%p를 누적 초과한 CPRT에서 차익실현이 나온다",
+    "12/08·12/09 상승의 원인을 확인하지 못해 원인 불명 상승분이 되돌려질 수 있다",
+    "AVGO 실적 뒤 반도체 랠리가 오면 SPY가 기술주 중심으로 올라 상대 열위가 될 수 있다"
+   ],
+   "catalyst": "11월 CPI 12/10 08:30 ET(BLS 일정표). CPRT 개별 촉매 없음",
+   "flip_condition": "프리마켓에서 CPRT가 SPY 대비 −2%p 넘게 약세이거나, 12/09 상승이 일회성 수급(지수 리밸런싱 등)이었다는 근거가 나오면 판단을 철회한다",
+   "p_beat": 0.52,
+   "exp_excess": 0.1,
+   "sources": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/CPRT?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:13:20+09:00"
+    },
+    {
+     "url": "https://finviz.com/news/428274/copart-reports-first-quarter-fiscal-2027-financial-results",
+     "as_of": "2026-10-31",
+     "retrieved_at": "2026-12-10T07:08:21+09:00"
+    },
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/analyst-stephens-upgrades-copart-nasdaq-cprt-to-strong-buy-2026-12-05/",
+     "as_of": "2026-12-05",
+     "retrieved_at": "2026-12-10T07:08:21+09:00"
+    },
+    {
+     "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+     "as_of": "확인 못함",
+     "retrieved_at": "2026-12-10T07:08:21+09:00"
+    }
+   ],
+   "locked_at": "2026-12-10T07:16:06+09:00",
+   "changed": true
+  },
+  {
+   "agent_id": "momentum",
+   "agent_version": 1,
+   "market": "KR",
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "rationale": "12/09 종가 1,229,000원(research.py). 12/09 미국 ^SOX 9,228.14로 전일 8,933.82 대비 +3.29%, MU 665.15→739.08(+11.1%)이며 KR 세션은 이를 12/10에 처음 반영한다. Yahoo 수정주가 5년으로 직접 계산했다: SOX +2.5% 초과일 다음 KRX 세션에서 하이닉스−KOSPI 초과 승률 112/178(63%), 평균 +1.26%p, 중앙값 +1.23%p. 최근 1년 28/49, 평균 +1.45%p. SOX +2.5~4.5% 구간은 81/132, 평균 +1.04%p. 같은 조건에서 KOSPI는 142/178 상승했다. 1단계 후보 우리금융은 같은 조건에서 66/178, 평균 −0.79%p라 교체했다. 업종 간 선도-지연 단기 모멘텀 근거다. 중기 추세는 약하다: MA50 1,312,847·MA200 1,521,806 아래, 1m +3.37 vs KOSPI +6.17, 3m −29.74 vs −20.32, 52주 고점 대비 −57%. 거래량 배수 0.95. 스냅숏 DART에 000660 공시 없음.",
+   "risks": [
+    "12/10 KOSPI200 동시만기(둘째 목요일 규칙 기반 추정, 미확인)의 프로그램 매물",
+    "중기 하락추세(MA50·MA200 아래)라 갭 상승 뒤 매물에 밀릴 수 있음",
+    "KOSPI 내 비중이 커 초과폭이 지수에 일부 상쇄되고, 팀 3명이 같은 종목이라 분산 없음"
+   ],
+   "catalyst": "종목 고유 촉매 없음. 전날 미국 SOX +3.29%·MU +11.1%의 첫 반영(시장 이벤트)",
+   "flip_condition": "08:30 전 야간선물·NXT에서 하이닉스 약세 확인 또는 동시만기 대규모 매도 경고. 장중 기준으로는 갭 상승 후 KOSPI보다 빠르게 밀림",
+   "p_beat": 0.58,
+   "exp_excess": 0.6,
+   "sources": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:15:09+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/^SOX?range=5y&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:15:09+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:06:21+09:00"
+    }
+   ],
+   "locked_at": "2026-12-10T07:16:06+09:00",
+   "changed": true
+  },
+  {
+   "agent_id": "momentum",
+   "agent_version": 1,
+   "market": "US",
+   "ticker": "AMGN",
+   "name": "Amgen",
+   "rationale": "12/09 종가 481.92달러(research.py). stock_data.py 수정주가 기준 1m +4.19%, 3m +26.73%, 6m +44.36%. SPY(12/09 724.75) −3.71/−4.13/+0.41% 대비 초과 +7.9/+30.9/+44.0%p. 52주 고점 대비 −0.71%, MA50 446.94와 MA200 385.32 위. SPY는 MA50 751.28과 MA200 733.06 아래. 거래량 배수 0.73으로, 12/02 Wells Fargo 상향(+4%) 뒤 일회성 거래량은 진정됨. 3Q26 매출 103.7억달러(+8%, 추정 100.6억 상회), EPS 6.45(추정 5.78 상회). FY26 가이던스 상향: 매출 389~397억(이전 382~394억), 조정 EPS 22.90~23.70(이전 22.30~23.50). 목표가 460→550. 반도체 랠리는 12/09 기준 종가에 이미 반영됨. 다음 실적은 2027-02 예상(미확정).",
+   "risks": [
+    "11월 CPI(12/10 08:30 ET) 뒤 위험선호 랠리 시 저베타 헬스케어 상대 열위",
+    "6m +44%, 52주 고점 근접에 따른 차익실현과 저항",
+    "약가 정책 등 바이오 규제 헤드라인"
+   ],
+   "catalyst": "없음(종목 고유 촉매 없음. 시장 이벤트로 11월 CPI 12/10 08:30 ET 발표)",
+   "flip_condition": "CPI 이후 성장주·반도체 주도로 SPY가 +1.5% 이상 랠리할 정황, 또는 장전 AMGN 관련 부정적 규제·약가 뉴스",
+   "p_beat": 0.53,
+   "exp_excess": 0.15,
+   "sources": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMGN?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:09:50+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=3mo&interval=1d",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-10T07:06:24+09:00"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/amgn-stock-jumps-to-all-time-high-wells-fargo-says-amgen-s-base-business-is-the-gift-that-continues-to-give/cN5TouFR9pH",
+     "as_of": "2026-12-02",
+     "retrieved_at": "2026-12-10T07:11:32+09:00"
+    },
+    {
+     "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+     "as_of": "확인 못함",
+     "retrieved_at": "2026-12-10T07:11:32+09:00"
+    }
+   ],
+   "locked_at": "2026-12-10T07:16:06+09:00",
+   "changed": true
+  }
+ ]
+}

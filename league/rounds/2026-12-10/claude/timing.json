@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-10",
+ "mode": "official",
+ "team": "claude",
+ "trigger_fired_at": "2026-12-10T07:05:24+09:00",
+ "stages": [
+  {
+   "name": "공통 자료 확인",
+   "start": "2026-12-10T07:05:32+09:00",
+   "end": "2026-12-10T07:06:01+09:00"
+  },
+  {
+   "name": "1라운드 독립 분석",
+   "start": "2026-12-10T07:06:01+09:00",
+   "end": "2026-12-10T07:12:37+09:00"
+  },
+  {
+   "name": "2라운드 반론",
+   "start": "2026-12-10T07:12:55+09:00",
+   "end": "2026-12-10T07:16:06+09:00"
+  },
+  {
+   "name": "확정·CSV·검증",
+   "start": "2026-12-10T07:16:06+09:00",
+   "end": "2026-12-10T07:16:17+09:00"
+  },
+  {
+   "name": "지문 push",
+   "start": "2026-12-10T07:16:17+09:00",
+   "end": "2026-12-10T07:16:20+09:00",
+   "receipt": "committed",
+   "receipt_checked_at": "2026-12-10T07:16:50+09:00",
+   "commit": "b2614d45a218cb2bf57fbc7206287d3b87532d37"
+  },
+  {
+   "name": "원본 공개",
+   "start": "2026-12-10T08:30:28+09:00",
+   "end": null,
+   "note": "sha256 일치 확인 뒤 바로 push"
+  }
+ ],
+ "notes": [
+  "규칙 v2.2, 공개 마감 08:55",
+  "공통 스냅샷 sha 일치, 공시 119건 ok. DART_API_KEY 없음",
+  "Yahoo 429로 research.py 기준 종가 조회 실패: buffett ROST(여러 번), dalio AVGO, lynch 000660. burry CPRT는 재시도로 받음. research.py macro 대부분 실패",
+  "check-csv 경고 없음, import-csv dry-run 10건 통과",
+  "종목 변경: lynch WATCH→000660, burry WATCH→005930, momentum 316140→000660",
+  "확률 조정: dalio 000660 0.58→0.57, AVGO 0.54→0.52",
+  "WATCH 0건",
+  "같은 종목: 000660 4명(dalio·wood·lynch·momentum), AVGO 2명(dalio·wood)",
+  "calendar.md: 새 검색 없음, 12/10 만기일은 추정·미확인, 미국 CPI 12/10 08:30 ET가 평가 구간 안"
+ ],
+ "reveal_receipt": null
+}
