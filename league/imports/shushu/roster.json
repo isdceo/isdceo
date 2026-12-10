@@ -106,6 +106,24 @@
           "from_round": "2026-11-09"
         }
       ]
+    },
+    {
+      "id": "s8",
+      "label": "배당성장형",
+      "style_ref": "공개된 배당 성장과 현금흐름 분석 원칙 참고",
+      "version": 1,
+      "nickname": "등대",
+      "avatar": "deungdae",
+      "tagline": "높은 배당률보다 배당을 이어 갈 현금흐름을 본다"
+    },
+    {
+      "id": "s9",
+      "label": "실적기대차형",
+      "style_ref": "공개된 실적 기대 차이와 추정치 변화 분석 원칙 참고",
+      "version": 1,
+      "nickname": "온도계",
+      "avatar": "ondogye",
+      "tagline": "발표된 실적과 이미 시장이 기대한 수준을 비교한다"
     }
   ]
 }

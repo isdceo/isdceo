@@ -2040,6 +2040,8 @@ class ShushuV2(unittest.TestCase):
 
     def test_versions_by_round(self):
         for a in self.roster():
+            if not a.get("versions"):
+                continue                                   # 시즌 뒤 새로 들어온 대기 후보(v1만)는 시즌 전 v2 대상 아님
             self.assertEqual((L.version_for_round(a, "2026-11-08"), L.version_for_round(a, "2026-11-09")), (1, 2), a["id"])
 
     def test_real_roster_accepts_v2_csv_on_first_round(self):
@@ -2181,42 +2183,44 @@ class AddCharacter(unittest.TestCase):
         self.AC.ROOT, self.AC.SRC, self.AC.PAGE, self.AC.README = self.saved
 
     def spec(self, **kw):
-        sp = {"team": "shushu", "id": "s8", "nickname": "등대", "label": "배당성장형", "style_ref": "공개된 배당 성장 투자 원칙 참고",
-              "tagline": "꾸준히 늘어나는 배당을 본다", "guideline": "# 등대 지침\n배당 성장.",
-              "look": {"name": "deungdae", "skin": "tan", "hair": "short", "hairc": "#3a2a20", "hat": "cap", "hatc": "#1f6f8b",
+        # 시험 전용 가상 후보(실제 명단에 들어온 후보와 겹치지 않게 — 2026-12-10 s8 등대 실제 등록 뒤 분리)
+        sp = {"team": "shushu", "id": "s98", "nickname": "시험등불", "label": "시험전용형", "style_ref": "공개된 배당 성장 투자 원칙 참고",
+              "tagline": "꾸준히 늘어나는 배당을 본다", "guideline": "# 시험등불 지침\n배당 성장.",
+              "look": {"name": "testlamp", "skin": "tan", "hair": "short", "hairc": "#3a2a20", "hat": "cap", "hatc": "#1f6f8b",
                        "brows": "up", "nose": "button", "mouth": "grin", "glasses": "round", "outfit": "#2f6f4f", "collar": "shirt"}}
         sp.update(kw); return sp
 
     def test_add_ok(self):
         self.assertEqual(self.AC.apply(self.spec(), source="test"), [])
         sh = json.loads((self.root / "league/imports/shushu/roster.json").read_text())
-        self.assertEqual(sh["bench"][-1]["id"], "s8")
+        self.assertEqual(sh["bench"][-1]["id"], "s98")
         ap = L.read_ledger(self.root / "league", "approvals")
-        self.assertEqual((ap[-1]["agent_id"], ap[-1]["decision"]), ("s8", "approved")); self.assertIn("상시 위임", ap[-1]["approved_by"])
-        self.assertIn('id="av-deungdae"', (self.root / "docs/dashboard/operator-dashboard-page.html").read_text())
-        self.assertTrue((self.root / "league/imports/shushu/agents/s8/v1.md").exists())
+        self.assertEqual((ap[-1]["agent_id"], ap[-1]["decision"]), ("s98", "approved")); self.assertIn("상시 위임", ap[-1]["approved_by"])
+        self.assertIn('id="av-testlamp"', (self.root / "docs/dashboard/operator-dashboard-page.html").read_text())
+        self.assertTrue((self.root / "league/imports/shushu/agents/s98/v1.md").exists())
         self.assertEqual(L.verify(self.root / "league"), [])
 
     def test_rejects_bad_specs(self):
+        last = json.loads((self.root / "league/imports/shushu/roster.json").read_text())["bench"][-1]["id"]
         bad = [self.spec(id="s1"), self.spec(label="안전마진형"), self.spec(style_ref="그레이엄처럼"),
                self.spec(tagline="005930만 산다"), self.spec(look={**self.spec()["look"], "name": "dandan"}),
                self.spec(look={**self.spec()["look"], "hat": "crown"})]
         for sp in bad:
             self.assertTrue(self.AC.apply(sp, source="t"), sp)
-        self.assertEqual(json.loads((self.root / "league/imports/shushu/roster.json").read_text())["bench"][-1]["id"], "s7")
+        self.assertEqual(json.loads((self.root / "league/imports/shushu/roster.json").read_text())["bench"][-1]["id"], last)
 
     def test_message_parse(self):
         sp = self.spec(); g = sp.pop("guideline")
         md = "제안\n```json\n" + json.dumps(sp, ensure_ascii=False) + "\n```\n## 지침\n" + g + "\n"
         out = self.AC.spec_from_message(md)
-        self.assertEqual((out["id"], out["guideline"].splitlines()[0]), ("s8", "# 등대 지침"))
+        self.assertEqual((out["id"], out["guideline"].splitlines()[0]), ("s98", "# 시험등불 지침"))
 
     def test_message_with_two_candidates_rejected_and_common_acronyms_ok(self):
         """주간 점검(2026-11-08): 한 파일에 후보 둘이면 둘째가 조용히 빠지고 지침에 섞이던 문제 — 거부. AI·PER 같은 약어는 종목 코드로 보지 않는다."""
         sp = self.spec(); g = sp.pop("guideline")
         blk = "```json\n" + json.dumps(sp, ensure_ascii=False) + "\n```\n## 지침\n" + g + "\n"
         with self.assertRaises(SystemExit):
-            self.AC.spec_from_message(blk + blk.replace('"s8"', '"s9"'))
+            self.AC.spec_from_message(blk + blk.replace('"s98"', '"s99"'))
         self.assertFalse(self.AC._tickerish("AI 인프라 성장형 · PER 낮은 가치주"))
         self.assertTrue(self.AC._tickerish("NVDA 집중형"))
         self.assertTrue(self.AC._tickerish("005930 장기 보유"))

@@ -14,5 +14,37 @@
   "collar": "hood",
   "team": "c",
   "nickname": "번개"
+ },
+ {
+  "name": "deungdae",
+  "skin": "tan",
+  "hair": "short",
+  "hairc": "#3a2a20",
+  "hat": "cap",
+  "hatc": "#1f6f8b",
+  "brows": "up",
+  "nose": "button",
+  "mouth": "grin",
+  "glasses": "round",
+  "outfit": "#2f6f4f",
+  "collar": "shirt",
+  "team": "s",
+  "nickname": "등대"
+ },
+ {
+  "name": "ondogye",
+  "skin": "pale",
+  "hair": "curly",
+  "hairc": "#372628",
+  "hat": "beanie",
+  "hatc": "#513b79",
+  "brows": "skeptic",
+  "nose": "bulb",
+  "mouth": "smirk",
+  "glasses": "half",
+  "outfit": "#35737c",
+  "collar": "hood",
+  "team": "s",
+  "nickname": "온도계"
  }
 ]
