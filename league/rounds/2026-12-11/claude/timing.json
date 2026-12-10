@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-11",
+ "mode": "official",
+ "team": "claude",
+ "trigger_fired_at": "2026-12-11T07:05:26+09:00",
+ "stages": [
+  {
+   "name": "공통 자료 확인",
+   "start": "2026-12-11T07:05:33+09:00",
+   "end": "2026-12-11T07:06:08+09:00"
+  },
+  {
+   "name": "1라운드 독립 분석",
+   "start": "2026-12-11T07:06:08+09:00",
+   "end": "2026-12-11T07:12:38+09:00"
+  },
+  {
+   "name": "2라운드 반론",
+   "start": "2026-12-11T07:12:59+09:00",
+   "end": "2026-12-11T07:15:27+09:00"
+  },
+  {
+   "name": "확정·CSV·검증",
+   "start": "2026-12-11T07:15:27+09:00",
+   "end": "2026-12-11T07:15:36+09:00"
+  },
+  {
+   "name": "지문 push",
+   "start": "2026-12-11T07:15:36+09:00",
+   "end": "2026-12-11T07:15:38+09:00",
+   "receipt": "committed",
+   "receipt_checked_at": "2026-12-11T07:16:12+09:00",
+   "commit": "1a34ff7ad6d2a2938c9580bac0cbbb5a7228c563"
+  },
+  {
+   "name": "원본 공개",
+   "start": "2026-12-11T08:30:27+09:00",
+   "end": null,
+   "note": "sha256 일치 확인 뒤 바로 push"
+  }
+ ],
+ "notes": [
+  "규칙 v2.2, 공개 마감 08:55",
+  "공통 스냅샷 sha 일치, 공시 122건 ok. DART_API_KEY 없음",
+  "Yahoo 429로 research.py 기준 종가 조회 실패: ROST, AVGO, ADBE, 068270, ABBV(2라운드에 재시도해도 실패). 032640·NEM은 research.py로 받음. research.py macro 대부분 실패",
+  "check-csv 경고 없음, import-csv dry-run 10건 통과",
+  "종목 변경 0건",
+  "확률 조정: lynch WATCH 0.50→0.55, burry WATCH 0.50→0.63, burry ADBE 0.52→0.48",
+  "WATCH 3건(lynch·wood·burry 모두 KR)",
+  "같은 실종목 없음",
+  "calendar.md: 새 검색 없음"
+ ],
+ "reveal_receipt": null
+}
