@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T12:06:43+09:00",
+ "generated_at": "2026-12-10T20:29:33+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -14401,6 +14401,44 @@
      "week": "2026-W49"
     }
    ]
+  },
+  {
+   "key": "슈슈 팀 (Codex)|등대 · 배당성장형",
+   "team": "슈슈 팀 (Codex)",
+   "agent_id": "s8",
+   "name": "등대 · 배당성장형",
+   "nickname": "등대",
+   "label": "배당성장형",
+   "tagline": "높은 배당률보다 배당을 이어 갈 현금흐름을 본다",
+   "avatar": "deungdae",
+   "status": "대기 1순위",
+   "version": 1,
+   "joined_week": "",
+   "eliminated_week": "",
+   "markets": {
+    "KR": "대기",
+    "US": "대기"
+   },
+   "events": []
+  },
+  {
+   "key": "슈슈 팀 (Codex)|온도계 · 실적기대차형",
+   "team": "슈슈 팀 (Codex)",
+   "agent_id": "s9",
+   "name": "온도계 · 실적기대차형",
+   "nickname": "온도계",
+   "label": "실적기대차형",
+   "tagline": "발표된 실적과 이미 시장이 기대한 수준을 비교한다",
+   "avatar": "ondogye",
+   "status": "대기 2순위",
+   "version": 1,
+   "joined_week": "",
+   "eliminated_week": "",
+   "markets": {
+    "KR": "대기",
+    "US": "대기"
+   },
+   "events": []
   }
  ],
  "calendar": [
