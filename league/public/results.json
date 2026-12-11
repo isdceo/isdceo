@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T08:45:17+09:00",
+ "generated_at": "2026-12-11T09:01:33+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -13960,7 +13960,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "반복매출은 늘었지만 투자 뒤 현금은 줄어, 금고를 살피고 낮은 확신으로 골랐다.",
    "watch": false
   },
   {
@@ -13978,7 +13978,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "분기 이익은 늘었지만 한국과 중국 마진이 약해, 두 가지를 함께 봤다.",
    "watch": false
   },
   {
@@ -13996,7 +13996,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "온라인 생태계 매출은 늘었지만, 계절성을 빼고도 현금이 앞선다는 근거는 부족하다.",
    "watch": false
   },
   {
@@ -14014,7 +14014,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "제조 매출이 자랐지만, 고객 집중과 아직 납품하지 않은 계약은 따로 봤어!",
    "watch": false
   },
   {
@@ -14032,7 +14032,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "구체적인 선박 발주는 눈에 띄었지만, 취소 조건이 있어 확정 매출로 보진 않았다.",
    "watch": false
   },
   {
@@ -14050,7 +14050,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "영업현금은 늘었지만 매출 대비 비율은 낮아, 현금 전환 개선으로 보진 않았다.",
    "watch": false
   },
   {
@@ -14068,7 +14068,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "장후 실적의 회원비 증가를 봤고, 세제 효과와 비용 변화는 따로 살폈다.",
    "watch": false
   },
   {
@@ -14086,7 +14086,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "삼성전자보다 상대 움직임은 나았지만, 지수 대비 추세 반전은 확인되지 않았다.",
    "watch": false
   },
   {
