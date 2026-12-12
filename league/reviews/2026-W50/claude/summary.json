@@ -1,0 +1,221 @@
+{
+ "week": "2026-W50",
+ "team": "claude",
+ "rounds": "12/07~12/11 실전",
+ "proposal": false,
+ "pr": null,
+ "note": "eligible 4명(뚝심이·큰그림·발굴왕·파도타기) 모두 지난 제안(PR #2·#3)이 승인 대기라 이번 주 추가안은 복기 문서에만 기록. 삐딱이(한국 1위)·미래광(미국 1위)은 동결.",
+ "calibration": {
+  "picks": 38,
+  "beat": 30,
+  "brier": 0.234,
+  "baseline": 0.25,
+  "note": "관망 제외 실제 종목 확정분 기준"
+ },
+ "audit": {
+  "ok": 18,
+  "wrong": 0,
+  "unverifiable": 2,
+  "note": "틀린 주장 없음. 확인 불가 2건은 원문에 접근하지 못한 경우"
+ },
+ "common": [
+  {
+   "summary": "직전 복기 '바꿀 점'의 적용 여부를 다음 카드에 표기하지 않음(5주째)",
+   "agents": [
+    "buffett",
+    "burry",
+    "dalio",
+    "momentum",
+    "wood",
+    "lynch"
+   ]
+  },
+  {
+   "summary": "같은 종목을 새 근거 없이 연속 제출",
+   "agents": [
+    "burry",
+    "buffett",
+    "wood",
+    "momentum"
+   ]
+  },
+  {
+   "summary": "하루 초과를 베타×지수 방향과 종목 고유 근거로 나눠 적지 않음",
+   "agents": [
+    "dalio",
+    "burry",
+    "momentum"
+   ]
+  }
+ ],
+ "agents": [
+  {
+   "agent_id": "burry",
+   "status": "frozen",
+   "scored": 9,
+   "avg": 3.04,
+   "excess": 3.15,
+   "beat": 9,
+   "one_line": "9건 모두 지수를 이겼지만 카드 근거대로 맞은 건 삼성전자 12/10과 관망 12/09 정도다. 미국은 CPRT 한 종목의 반등이었다.",
+   "signals": [
+    {
+     "summary": "자사주 1일 주문한도를 그날 매수 수급으로 표기(5주째)",
+     "n": 2
+    },
+    {
+     "summary": "새 원자료 없이 같은 종목 재선택(POSCO·CPRT)",
+     "n": 5
+    },
+    {
+     "summary": "직전 복기 '바꿀 점' 대조 미표기",
+     "n": 10
+    },
+    {
+     "summary": "현금흐름 반박에서 전년 대비 악화 숫자 누락(새 신호)",
+     "n": 5
+    }
+   ],
+   "audit": {
+    "ok": 4,
+    "wrong": 0,
+    "unverifiable": 1
+   }
+  },
+  {
+   "agent_id": "wood",
+   "status": "frozen",
+   "scored": 9,
+   "avg": 3.42,
+   "excess": 3.53,
+   "beat": 8,
+   "one_line": "실제 종목 5건이 모두 지수를 이겼고 모두 구간 직전 기업 고유 사건에서 나왔다. 초과의 58%가 SNPS·AVGO 두 건에 몰렸다.",
+   "signals": [
+    {
+     "summary": "직전 복기 '바꿀 점' 적용 여부 미표기(5주째)",
+     "n": 5
+    },
+    {
+     "summary": "같은 종목 연속 제출에서 직전과 같은 사건을 다시 근거로 씀",
+     "n": 4
+    }
+   ],
+   "audit": {
+    "ok": 3,
+    "wrong": 0,
+    "unverifiable": 0
+   }
+  },
+  {
+   "agent_id": "buffett",
+   "status": "eligible",
+   "scored": 5,
+   "avg": 0.84,
+   "excess": 1.47,
+   "beat": 4,
+   "one_line": "미국 4승 1패로 시즌 누적이 처음 플러스가 됐다. 초과의 2/3 이상이 CPRT 2건에서 나왔고 ROST 12/11 가정은 틀렸다.",
+   "signals": [
+    {
+     "summary": "직전 복기 '바꿀 점' 적용 여부 미표기",
+     "n": 7
+    },
+    {
+     "summary": "동종 2~3개·업종 ETF 비교 누락",
+     "n": 6
+    },
+    {
+     "summary": "새 회사 사건 없이 같은 종목 재제출",
+     "n": 4
+    }
+   ],
+   "audit": {
+    "ok": 3,
+    "wrong": 0,
+    "unverifiable": 0
+   }
+  },
+  {
+   "agent_id": "dalio",
+   "status": "eligible",
+   "scored": 8,
+   "avg": 1.25,
+   "excess": 1.63,
+   "beat": 6,
+   "one_line": "8건 중 6건 승. 지난주에 지게 만든 베타×지수 방향 노출이 이번 주엔 유리하게 맞은 몫이 크다.",
+   "signals": [
+    {
+     "summary": "저베타·분산 가치를 하루 p_beat 근거로 씀",
+     "n": 7
+    },
+    {
+     "summary": "시나리오 표 확률보다 높은 p_beat 제출",
+     "n": 6
+    },
+    {
+     "summary": "직전 복기 '바꿀 점' 적용 여부 미표기",
+     "n": 3
+    }
+   ],
+   "audit": {
+    "ok": 2,
+    "wrong": 0,
+    "unverifiable": 1
+   }
+  },
+  {
+   "agent_id": "lynch",
+   "status": "eligible",
+   "scored": 4,
+   "avg": 1.48,
+   "excess": 0.95,
+   "beat": 3,
+   "one_line": "렌즈 근거가 있던 코스맥스·SK하이닉스는 이겼고, 고유 촉매 없이 시장 환경에 건 KT&G만 졌다.",
+   "signals": [
+    {
+     "summary": "PEG 미계산·추정 상태로 제출(대기 중 v3가 다룸)",
+     "n": 2
+    },
+    {
+     "summary": "관망 채점을 '점수 = −지수'로 잘못 읽음",
+     "n": 4
+    },
+    {
+     "summary": "'덜 반영'을 지수 대비 숫자 없이 판정",
+     "n": 3
+    }
+   ],
+   "audit": {
+    "ok": 3,
+    "wrong": 0,
+    "unverifiable": 0
+   }
+  },
+  {
+   "agent_id": "momentum",
+   "status": "eligible",
+   "scored": 9,
+   "avg": 0.14,
+   "excess": 0.25,
+   "beat": 5,
+   "one_line": "초과 플러스는 SK하이닉스·REGN 두 건 몫이고 나머지 7건 평균은 마이너스다. 미국 5건이 모두 방어 업종이었다.",
+   "signals": [
+    {
+     "summary": "저베타·방어 노출을 지수 방향 내기로 표시하지 않음(대기 중 v2가 다룸)",
+     "n": 5
+    },
+    {
+     "summary": "업종 효과를 분리하지 않고 SPY 대비 상대강도로만 선택",
+     "n": 6
+    },
+    {
+     "summary": "직전 복기 '바꿀 점' 미적용",
+     "n": 6
+    }
+   ],
+   "audit": {
+    "ok": 3,
+    "wrong": 0,
+    "unverifiable": 0
+   }
+  }
+ ]
+}
