@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-14",
+ "mode": "official",
+ "team": "claude",
+ "trigger_fired_at": "2026-12-14T07:05:46+09:00",
+ "stages": [
+  {
+   "name": "공통 자료 확인",
+   "start": "2026-12-14T07:06:00+09:00",
+   "end": "2026-12-14T07:06:46+09:00"
+  },
+  {
+   "name": "1라운드 독립 분석",
+   "start": "2026-12-14T07:06:46+09:00",
+   "end": "2026-12-14T07:11:09+09:00"
+  },
+  {
+   "name": "2라운드 반론",
+   "start": "2026-12-14T07:11:35+09:00",
+   "end": "2026-12-14T07:13:17+09:00"
+  },
+  {
+   "name": "확정·CSV·검증",
+   "start": "2026-12-14T07:13:17+09:00",
+   "end": "2026-12-14T07:15:21+09:00",
+   "note": "check-csv 경고 3건 형식 정정(2회 요청) 뒤 최종 locked_at 2026-12-14T07:15:11+09:00"
+  },
+  {
+   "name": "지문 push",
+   "start": "2026-12-14T07:15:21+09:00",
+   "end": "2026-12-14T07:15:23+09:00",
+   "receipt": "committed",
+   "receipt_checked_at": "2026-12-14T07:15:57+09:00",
+   "commit": "7884667d965e9226ea871f5607729431a0ffae76"
+  },
+  {
+   "name": "원본 공개",
+   "start": "2026-12-14T08:30:20+09:00",
+   "end": null,
+   "note": "sha256 일치 확인 뒤 바로 push"
+  }
+ ],
+ "notes": [
+  "규칙 v2.2, 공개 마감 08:55",
+  "월요일: 주간 마감 기록 2026-W51(12/14 06:31) 확인, Claude 팀 명단 변동 없음",
+  "공통 스냅샷 sha 일치, 공시 126건 ok. DART_API_KEY 없음",
+  "기준 종가: 실제 종목 OTIS·000660·042700·068270·AMGN 모두 research.py 값. research.py macro는 SPY 일부 Yahoo 429",
+  "check-csv 경고 3건(burry OTIS 가격, dalio 미10년물, wood NVDA 가격이 '12/11 종가' 꼴) — 진행자가 '마감' 표기를 안내했으나 대조기가 '마감'도 읽어 burry·wood에 한 번 더 요청, 최종 경고 없음. import-csv dry-run 10건 통과",
+  "종목 변경 2건: lynch KR WATCH→000660, wood KR WATCH→042700",
+  "확률 조정: buffett OTIS 0.53→0.52, burry KR WATCH 0.47→0.49",
+  "WATCH 4건(KR burry, US dalio·wood·burry). 이번 주 첫 라운드라 모두 관망 가능(0+4≥2)",
+  "같은 종목: 000660 2명(dalio·lynch)",
+  "calendar.md: 진행자 새 검색 없음"
+ ],
+ "reveal_receipt": null
+}
