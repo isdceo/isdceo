@@ -36,7 +36,7 @@
   {
    "name": "원본 공개",
    "start": "2026-12-14T08:30:20+09:00",
-   "end": null,
+   "end": "2026-12-14T08:30:33+09:00",
    "note": "sha256 일치 확인 뒤 바로 push"
   }
  ],
@@ -52,5 +52,10 @@
   "같은 종목: 000660 2명(dalio·lynch)",
   "calendar.md: 진행자 새 검색 없음"
  ],
- "reveal_receipt": null
+ "reveal_receipt": {
+  "status": "accepted",
+  "pushed_at": "2026-12-14T08:30:33+09:00",
+  "commit": "f7163abe4b17c29e46fd2d3fbb583b0998643126",
+  "checked_at": "2026-12-14T08:31:07+09:00"
+ }
 }
