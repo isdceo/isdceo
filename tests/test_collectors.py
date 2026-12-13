@@ -413,3 +413,37 @@ class PublicAndSnapshot(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GetRetry(unittest.TestCase):
+    """2026-12-12 토요일 KRX 시간 초과: 시간 초과·연결 오류는 한 번 더 시도, HTTP 오류는 바로 올린다."""
+    def test_timeout_then_success(self):
+        import io, urllib.error
+        from unittest import mock
+        seq = [TimeoutError("timed out"), {"ok": 1}]
+        calls = []
+
+        def fake(req, timeout=30):
+            calls.append(1)
+            e = seq[len(calls) - 1]
+            if isinstance(e, BaseException):
+                raise e
+            return io.BytesIO(json.dumps(e).encode())
+        p = C.Provider(); p.RETRY_WAIT = 0
+        with mock.patch("urllib.request.urlopen", side_effect=fake):
+            self.assertEqual(p._get("https://example.invalid/x"), {"ok": 1})
+        self.assertEqual(len(calls), 2)
+
+    def test_two_timeouts_raise_and_http_error_not_retried(self):
+        import urllib.error
+        from unittest import mock
+        p = C.Provider(); p.RETRY_WAIT = 0
+        with mock.patch("urllib.request.urlopen", side_effect=[TimeoutError("t"), TimeoutError("t")]) as m:
+            with self.assertRaises(TimeoutError):
+                p._get("https://example.invalid/x")
+            self.assertEqual(m.call_count, 2)
+        err = urllib.error.HTTPError("https://example.invalid/x", 403, "Forbidden", {}, None)
+        with mock.patch("urllib.request.urlopen", side_effect=[err]) as m:
+            with self.assertRaises(urllib.error.HTTPError):
+                p._get("https://example.invalid/x")
+            self.assertEqual(m.call_count, 1)

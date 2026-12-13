@@ -13,6 +13,10 @@ const PLAN = [
   [WD, "06:50", "league-daily.yml", { task: "snapshot", target: "league" }],
   [WD, "08:35", "league-daily.yml", { task: "collect", target: "league" }],
   [MS, "10:30", "league-daily.yml", { task: "collect", target: "league" }],
+  // 수집 예비(2026-12-13): 금요일 한국 종가가 토 10:30에 없을 때 주간 마감(월 06:30) 전에 다시 받는다
+  [[6], "14:30", "league-daily.yml", { task: "collect", target: "league" }],
+  [[0], "10:30", "league-daily.yml", { task: "collect", target: "league" }],
+  [[1], "06:20", "league-daily.yml", { task: "collect", target: "league" }],
   [WD, "08:45", "league-deploy.yml"], [WD, "09:15", "league-deploy.yml"],
   [MS, "11:00", "league-deploy.yml"], [MS, "12:10", "league-deploy.yml"],
   [[1], "06:40", "league-shushu-sync.yml"],

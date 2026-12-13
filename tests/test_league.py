@@ -2039,9 +2039,10 @@ class ShushuV2(unittest.TestCase):
                     self.assertEqual(rec[-1]["guideline_sha256"], hashlib.sha256(f.read_bytes()).hexdigest(), a["id"])
 
     def test_versions_by_round(self):
-        for a in self.roster():
-            if not a.get("versions"):
-                continue                                   # 시즌 뒤 새로 들어온 대기 후보(v1만)는 시즌 전 v2 대상 아님
+        season = {f"s{i}" for i in range(1, 8)}            # 시즌 전 v2 승인 대상(운영자 승인 2026-11-08). 뒤에 들어온 대기 후보는 제외
+        roster = {a["id"]: a for a in self.roster()}
+        self.assertTrue(season <= set(roster), season - set(roster))
+        for a in (roster[i] for i in sorted(season)):
             self.assertEqual((L.version_for_round(a, "2026-11-08"), L.version_for_round(a, "2026-11-09")), (1, 2), a["id"])
 
     def test_real_roster_accepts_v2_csv_on_first_round(self):

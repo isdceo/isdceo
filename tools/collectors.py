@@ -71,10 +71,20 @@ class Provider:
     def fetch(self, market: str, tickers: list[str], session: date) -> list[Quote]:
         raise NotImplementedError
 
+    RETRY_WAIT = 5      # 시간 초과·연결 오류만 한 번 더 시도(HTTP 오류는 그대로 올린다) — 2026-12-12 토요일 KRX 시간 초과
+
     def _get(self, url: str, headers: dict | None = None) -> dict | list:
         req = urllib.request.Request(url, headers={"User-Agent": "league-collector/0.1", **(headers or {})})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)
+        for attempt in range(2):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    return json.load(r)
+            except urllib.error.HTTPError:
+                raise
+            except (TimeoutError, urllib.error.URLError, ConnectionError):
+                if attempt:
+                    raise
+                time.sleep(self.RETRY_WAIT)
 
 
 class MockProvider(Provider):
