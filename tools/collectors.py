@@ -107,9 +107,9 @@ class MockProvider(Provider):
 
 
 class KRXOpenAPI(Provider):
-    RETRIES = 1         # 2026-12-12(토) 10:40 KRX 시간 초과로 금요일 종가 누락 → 한 번 더 시도
     """KRX Open API — 유가증권/코스닥 일별매매정보, KOSPI 지수 일별시세.
     미검증: 엔드포인트·필드명(BAS_DD, ISU_CD, TDD_CLSPRC, CLSPRC_IDX)은 공개 문서 기준. 키 발급 후 실제 응답으로 확인할 것."""
+    RETRIES = 1         # 2026-12-12(토) 10:40 KRX 시간 초과로 금요일 종가 누락 → 한 번 더 시도
     name = "krx_openapi"
     markets = ("KR",)
     BASE = "https://data-dbg.krx.co.kr/svc/apis"
