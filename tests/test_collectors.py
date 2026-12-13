@@ -410,11 +410,6 @@ class PublicAndSnapshot(unittest.TestCase):
         b = L.snapshot(self.d, date(2026, 11, 10), "price-free", now="2026-11-10T07:00:00+09:00")[1]
         self.assertEqual(a, b)
 
-
-if __name__ == "__main__":
-    unittest.main()
-
-
 class GetRetry(unittest.TestCase):
     """2026-12-12 토요일 KRX 시간 초과: 시간 초과·연결 오류는 한 번 더 시도, HTTP 오류는 바로 올린다."""
     def test_timeout_then_success(self):
@@ -429,7 +424,7 @@ class GetRetry(unittest.TestCase):
             if isinstance(e, BaseException):
                 raise e
             return io.BytesIO(json.dumps(e).encode())
-        p = C.Provider(); p.RETRY_WAIT = 0
+        p = C.Provider(); p.RETRIES = 1; p.RETRY_WAIT = 0
         with mock.patch("urllib.request.urlopen", side_effect=fake):
             self.assertEqual(p._get("https://example.invalid/x"), {"ok": 1})
         self.assertEqual(len(calls), 2)
@@ -437,7 +432,7 @@ class GetRetry(unittest.TestCase):
     def test_two_timeouts_raise_and_http_error_not_retried(self):
         import urllib.error
         from unittest import mock
-        p = C.Provider(); p.RETRY_WAIT = 0
+        p = C.Provider(); p.RETRIES = 1; p.RETRY_WAIT = 0
         with mock.patch("urllib.request.urlopen", side_effect=[TimeoutError("t"), TimeoutError("t")]) as m:
             with self.assertRaises(TimeoutError):
                 p._get("https://example.invalid/x")
@@ -447,3 +442,27 @@ class GetRetry(unittest.TestCase):
             with self.assertRaises(urllib.error.HTTPError):
                 p._get("https://example.invalid/x")
             self.assertEqual(m.call_count, 1)
+
+
+    def test_retry_only_where_enabled(self):
+        from unittest import mock
+        self.assertEqual((C.Provider.RETRIES, C.KRXOpenAPI.RETRIES, C.AlphaVantage.RETRIES), (0, 1, 0))
+        p = C.Provider()
+        with mock.patch("urllib.request.urlopen", side_effect=[TimeoutError("t")]) as m:
+            with self.assertRaises(TimeoutError):
+                p._get("https://example.invalid/x")
+            self.assertEqual(m.call_count, 1)
+
+
+class WorkflowSchedules(unittest.TestCase):
+    """예약(cron)마다 작업 선택(case)에 같은 줄이 있어야 한다 — 없으면 빈 작업으로 끝난다(2026-12-13 재검수 H1)."""
+    def test_every_cron_has_a_task(self):
+        y = (Path(__file__).resolve().parent.parent / ".github/workflows/league-daily.yml").read_text()
+        crons = re.findall(r"- cron: '([^']+)'", y)
+        self.assertTrue(crons)
+        for c in crons:
+            self.assertRegex(y, re.escape(f"'{c}')") + r"\s+T=\w+", c)
+
+
+if __name__ == "__main__":
+    unittest.main()

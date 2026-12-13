@@ -71,18 +71,19 @@ class Provider:
     def fetch(self, market: str, tickers: list[str], session: date) -> list[Quote]:
         raise NotImplementedError
 
-    RETRY_WAIT = 5      # 시간 초과·연결 오류만 한 번 더 시도(HTTP 오류는 그대로 올린다) — 2026-12-12 토요일 KRX 시간 초과
+    RETRIES = 0         # 시간 초과·연결 오류 재시도 횟수(HTTP 오류는 그대로 올린다). 제공처별로 켠다 — 호출 간격이 긴 AV는 15분 job 제한 때문에 끔
+    RETRY_WAIT = 5
 
     def _get(self, url: str, headers: dict | None = None) -> dict | list:
         req = urllib.request.Request(url, headers={"User-Agent": "league-collector/0.1", **(headers or {})})
-        for attempt in range(2):
+        for attempt in range(self.RETRIES + 1):
             try:
                 with urllib.request.urlopen(req, timeout=30) as r:
                     return json.load(r)
             except urllib.error.HTTPError:
                 raise
             except (TimeoutError, urllib.error.URLError, ConnectionError):
-                if attempt:
+                if attempt >= self.RETRIES:
                     raise
                 time.sleep(self.RETRY_WAIT)
 
@@ -106,6 +107,7 @@ class MockProvider(Provider):
 
 
 class KRXOpenAPI(Provider):
+    RETRIES = 1         # 2026-12-12(토) 10:40 KRX 시간 초과로 금요일 종가 누락 → 한 번 더 시도
     """KRX Open API — 유가증권/코스닥 일별매매정보, KOSPI 지수 일별시세.
     미검증: 엔드포인트·필드명(BAS_DD, ISU_CD, TDD_CLSPRC, CLSPRC_IDX)은 공개 문서 기준. 키 발급 후 실제 응답으로 확인할 것."""
     name = "krx_openapi"
