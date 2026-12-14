@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T08:40:54+09:00",
+ "generated_at": "2026-12-15T08:51:36+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -15160,7 +15160,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "이익 대비 가격은 낮지만, 배당을 현금으로 감당하는지와 새 이익 전망을 지켜보겠어.",
    "watch": false
   },
   {
@@ -15178,7 +15178,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "해외 판매가 늘고 투자 후 현금도 남았지만, 판매 증가가 이익률 개선을 뜻하진 않아.",
    "watch": false
   },
   {
@@ -15196,7 +15196,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "구독 매출이 늘어난 점을 봤지만, 투자 후 남는 현금이 줄어든 건 경계할래.",
    "watch": false
   },
   {
@@ -15214,7 +15214,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "매출과 영업이익의 성장을 골랐지만, 영업현금이 줄어 수금 흐름을 더 봐야 해.",
    "watch": false
   },
   {
@@ -15232,7 +15232,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "두 곳의 시공사 선정은 수주 기회야. 다만 아직 본계약이나 현금 유입은 아니야.",
    "watch": false
   },
   {
@@ -15250,7 +15250,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "같은 점포의 매출 성장에 주목했지만, 특별배당 관련 세제와 관세환급은 반복 이익이 아니야.",
    "watch": false
   },
   {
@@ -15268,7 +15268,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "투자 후 현금과 정기배당은 완충 근거야. 다만 리스 원금까지 확인한 건 아니야.",
    "watch": false
   },
   {
@@ -15286,7 +15286,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "투자 후 현금은 배당을 뒷받침하지만, 차입금 만기가 몰린 점은 부담이야.",
    "watch": false
   },
   {
