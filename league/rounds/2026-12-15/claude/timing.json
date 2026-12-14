@@ -36,7 +36,7 @@
   {
    "name": "원본 공개",
    "start": "2026-12-15T08:30:24+09:00",
-   "end": null,
+   "end": "2026-12-15T08:30:39+09:00",
    "note": "sha256 일치 확인 뒤 바로 push"
   }
  ],
@@ -50,5 +50,10 @@
   "같은 종목: ORCL 2명(dalio·wood)",
   "calendar.md: 진행자 새 검색 없음"
  ],
- "reveal_receipt": null
+ "reveal_receipt": {
+  "status": "accepted",
+  "pushed_at": "2026-12-15T08:30:39+09:00",
+  "commit": "274e07bad8cfc3781fe4f26f302d2c2ffc1b80d6",
+  "checked_at": "2026-12-15T08:31:14+09:00"
+ }
 }
