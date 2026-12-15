@@ -124,6 +124,24 @@
       "nickname": "온도계",
       "avatar": "ondogye",
       "tagline": "발표된 실적과 이미 시장이 기대한 수준을 비교한다"
+    },
+    {
+      "id": "s10",
+      "label": "자본배분효율형",
+      "style_ref": "공개된 증분자본수익률과 자본배분 평가 원칙 참고",
+      "version": 1,
+      "nickname": "저울",
+      "avatar": "jeoul",
+      "tagline": "새로 쓴 자본이 현금흐름을 늘렸는지 확인"
+    },
+    {
+      "id": "s11",
+      "label": "유동성만기형",
+      "style_ref": "공개된 현금흐름 스트레스 점검과 만기 관리 원칙 참고",
+      "version": 1,
+      "nickname": "완충",
+      "avatar": "wanchung",
+      "tagline": "현금과 만기를 맞춰 재조달 위험을 확인"
     }
   ]
 }
