@@ -1,0 +1,479 @@
+{
+ "round_date": "2026-12-16",
+ "picks": [
+  {
+   "agent_id": "buffett",
+   "agent_version": 2,
+   "market": "US",
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "rationale": "질 좋은 회사가 회사 고유 뉴스 없이 업종과 함께 과하게 빠진 경우로 본다. tools/stock_data.py 계산으로 AZO는 12/15 세션에 하루 -5.70%였다(SPY -1.27%, 같은 날 O'Reilly -4.60%). 1개월은 -9.37%, 52주 고점 대비 -23.9%다. gurufocus(12/15 13:45 ET 기준)는 Dorman·AutoZone·O'Reilly·Genuine Parts의 동반 하락을 전하며 '회사 고유 뉴스 없음'이라고 썼다. 12/15 거래량은 약 25.7만 주로 12/11의 약 49.8만 주의 절반 수준이었다. 회사 질은 확인된다. FY27 1분기(12/8 장전 발표)에 매출 49.6억 달러(+7.2%, 컨센 상회), 희석 EPS 37.51달러(+21%, 컨센 약 35.2~35.5 상회), 국내 동일점 +3.5%, 커머셜 +8.4%를 냈다. 분기 자사주 매입은 약 8.8억 달러였다. 전 세계 매장 8,081개의 부품 재고·배송망이 해자이고, 차량 고령화가 수요를 받친다. 경기 방어 성격이라 하방을 제한하는 이유가 된다. 구간 안 회사 일정은 실적 없음(다음 실적 2027년 3월 예정, 정확한 날짜 확인 못함), 배당 없음, 12/16 연례 주총(정례 행사)뿐이다. 1단계 이후 08:30 전까지 새 악재는 찾지 못했다. 감점 요인은 자본총계 마이너스(순부채 확인 못함)와 총이익률 개선 대부분이 LIFO 비현금 효과라는 점이다. 원인이 확인되지 않은 하락이라 확률은 기준선 근처로 둔다. research.py 기준 종가는 두 차례 429로 확인 못함.",
+   "risks": [
+    "12/15 업종 급락의 숨은 원인(대형 유통사 진입·관세 등)이 뒤늦게 드러나 업종 매도가 이어질 위험",
+    "12/16 장전 소매판매·PMI 결과로 경기민감·기술주 중심으로 SPY가 반등하면 방어주 AZO가 상대적으로 뒤처질 위험",
+    "자사주를 부채로 돌린 레버리지 구조(자본총계 마이너스)와 CFO 사임(11/25 효력) 뒤 불확실성",
+    "1분기 이익률 개선이 LIFO 비현금 효과에 기대 이익의 질 논란이 남음"
+   ],
+   "catalyst": "없음 (회사 고유 촉매 없음. 12/16 장전 소매판매·산업생산·플래시 PMI 등 거시 지표와 정례 연례 주총만 있음)",
+   "flip_condition": "장전·장중에 자동차부품 업종 하락 원인이 될 구조적 악재(대형 경쟁자 진입, 관세·규제 뉴스, 애널리스트 대거 하향)가 확인되면 판단을 뒤집는다",
+   "p_beat": 0.53,
+   "exp_excess": 0.25,
+   "sources": [
+    {
+     "url": "https://gurufocus.com/news/9257788/dorman-dorm-stock-falls-48-today-as-auto-parts-peers-slide",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:09:04+09:00"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/auto-zone-q1-revenue-beats-estimates-ceo-touts-improving-diy-transactions-growth-across-businesses/cN50qsrR9HQ",
+     "as_of": "2026-11",
+     "retrieved_at": "2026-12-16T07:09:04+09:00"
+    },
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-autozone-q1-earnings-call-highlights-2026-12-08/",
+     "as_of": "2026-12-08",
+     "retrieved_at": "2026-12-16T07:09:04+09:00"
+    },
+    {
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63988942/autozone-analysts-revise-their-forecasts-following-q1-results",
+     "as_of": "2026-12",
+     "retrieved_at": "2026-12-16T07:09:04+09:00"
+    },
+    {
+     "url": "https://investing.com/news/company-news/advance-auto-parts-stock-hits-52week-low-at-3775-93CH-5087740",
+     "as_of": "확인 못함",
+     "retrieved_at": "2026-12-16T07:09:04+09:00"
+    },
+    {
+     "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
+     "as_of": "2026-12-10",
+     "retrieved_at": "2026-12-16T07:09:04+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AZO (tools/stock_data.py)",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:09:04+09:00"
+    }
+   ],
+   "locked_at": "2026-12-16T07:20:22+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "lynch",
+   "agent_version": 2,
+   "market": "KR",
+   "ticker": "WATCH",
+   "name": "관망",
+   "rationale": "린치 렌즈(이익 전망 상향이 확인됐는데 아직 덜 반영된 종목)로 유니버스와 DART 공시를 확인했다. 오늘 종가까지 촉매가 있는 종목을 찾지 못했다. KT의 12/15 자기주식 취득 결정은 DART 원문상 5,598주, 약 2.57억원이다. 장기성과 주식 지급취소에 따른 장외취득이고 실제 집행 금액이 없어 촉매가 아니다. 오리온 11월 매출은 전월 대비 한국 -5.8%, 중국 -3.8%다(2차 자료, 원문 미확인). 2단계에서 검토한 LG이노텍 3조원 투자(12/15 장후 보도, 공시 미확인)는 2029~2030년까지 나눠 쓰는 설비투자다. 계약은 'LTA 논의' 수준이라 단기 이익 추정을 바꾸지 않는다. 관망 점수는 -KOSPI 수익률이다. KOSPI는 12/15 기준 5,010.04로 하루 -2.36%였고 외국인이 2조 8,029억원을 순매도했다. 밤사이 미국은 S&P500 -1.30%, 다우 -1.62%였고 엔비디아는 연중 최저였다. 12/16 07:00 KST 무기한선물은 EWY -0.77%, SK하이닉스 -2.24%로 하락 출발 쪽이다. 다만 전일 급락 뒤 반등과 EWY 분배락(12/15) 이후 매도 압력 완화 가능성 때문에 KOSPI 하락 마감 확률은 0.55로만 둔다.",
+   "risks": [
+    "전일 -2.36% 급락 뒤 기술적 반등이나 개인·연기금 매수로 KOSPI가 플러스로 마감하면 관망 점수가 마이너스",
+    "EWY 분배락(12/15) 이후 외국인 매도 압력이 끝나 수급이 반전될 가능성",
+    "무기한선물 지표는 유동성이 얇고 KRW 환산이 근사치라 실제 갭과 다를 수 있음",
+    "research.py가 Yahoo 429로 실패해 기준 종가와 KOSPI 값을 도구로 확인 못함"
+   ],
+   "catalyst": "없음(종목 촉매 없음). 지수 쪽은 밤사이 미국 하락(S&P500 -1.30%, 엔비디아 연중 최저)이 KR 12/16 세션에 처음 반영됨",
+   "flip_condition": "08:30 전에 유니버스 종목의 가이던스 상향이나 매출 대비 큰 수주 공시가 확인되면 그 종목으로 교체. 개장 전 EWY 무기한선물이 플러스로 돌아서면 관망 확률을 0.50 아래로 하향",
+   "p_beat": 0.55,
+   "exp_excess": 0.3,
+   "sources": [
+    {
+     "url": "https://view.asiae.co.kr/article/2026121606093542112",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:10:07+09:00"
+    },
+    {
+     "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500167",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:10:07+09:00"
+    },
+    {
+     "url": "https://view.asiae.co.kr/article/2026121515433880620",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:10:07+09:00"
+    },
+    {
+     "url": "https://www.digitalasset.works/news/articleView.html?idxno=44997",
+     "as_of": "2026-12-16",
+     "retrieved_at": "2026-12-16T07:10:07+09:00"
+    },
+    {
+     "url": "https://www.digitalasset.works/news/articleView.html?idxno=44971",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:10:07+09:00"
+    },
+    {
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:10:07+09:00"
+    },
+    {
+     "url": "https://www.knowingasset.com/app/calendar/16874",
+     "as_of": "2026-11",
+     "retrieved_at": "2026-12-16T07:10:07+09:00"
+    },
+    {
+     "url": "https://zdnet.co.kr/view/?no=20261215172527",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:19:04+09:00"
+    },
+    {
+     "url": "https://news.mtn.co.kr/article/2026121517231529133",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:19:04+09:00"
+    }
+   ],
+   "locked_at": "2026-12-16T07:20:22+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "dalio",
+   "agent_version": 2,
+   "market": "KR",
+   "ticker": "030200",
+   "name": "KT",
+   "rationale": "[국면] 성장↓×인플레이션↑(완화 중), 여러 자산이 함께 팔리는 청산 국면으로 본다. 연준이 12/9에 25bp 올려 4.00~4.25%가 됐고, 이번 주 BoE·ECB·BoJ도 인상이 예상된다. AI 인프라 자금조달 우려로 KOSPI는 12/11 -5.36%, 12/15 -2.36%(5,010pt)였고 12/15 외국인은 코스피에서 3조1,283억원을 순매도했다. 같은 날 업종 중 방송통신만 올랐다(KB Think 12/15). 밤사이 SPY는 12/15 세션 -1.27%였고, 원/달러는 12/8 기준 1,311원에서 12/15 기준 1,340원으로 올랐다(stock_data.py). 팀 보고에 따르면 07:00 EWY와 하이닉스 무기한선물도 하락했다. 원화 약세와 외국인 매도가 이어지는 날에는 외국인 지분 한도에 묶인 내수형 저베타 통신이 상대적으로 유리하다고 본다. KT는 12/15 세션 +2.6%로 지수를 약 5%p 이겼다(stock_data.py 등락률, research 도구는 429로 기준 종가 확인 못함). 같은 날 자기주식취득결정 공시(DART 20261215000497)는 장기성과 주식 지급 취소에 따른 5,598주 장외취득이며 '실제 집행 금액 없음'이라 촉매가 아니다(중립). 바깥 관점(일반론): 청산이 이어지는 날에는 저베타 방어주가 지수를 이기고, 급락 뒤 반등하는 날에는 뒤처진다. 청산 지속 45%, 기술적 반등 40%, 혼조 15%로 보고 확신은 낮게 둔다.",
+   "risks": [
+    "KOSPI가 5,000선 지지와 반도체 기술적 반등으로 급등하면 저베타 KT가 지수에 크게 뒤처짐",
+    "12/15 하루 +2.6% 급등분의 차익실현으로 되돌림",
+    "팀 후보가 방어 팩터(KT·KO·PG·현대글로비스)에 몰려 있어 같이 틀릴 수 있음(상관 리스크)"
+   ],
+   "catalyst": "없음 (종목 고유 촉매 없음. 12/15 자사주 공시는 실제 집행 금액이 없는 기술적 취득. 거시 흐름, 즉 밤사이 미국 하락과 원화 약세에 따른 외국인 매도 지속이 구동 요인)",
+   "flip_condition": "장 초반 외국인이 반도체 순매수로 돌아서고 KOSPI가 +1.5% 이상 반등하거나, 원/달러가 1,320원대로 급락(원화 강세)하면 방어 논리가 깨진다",
+   "p_beat": 0.53,
+   "exp_excess": 0.3,
+   "sources": [
+    {
+     "url": "https://kbthink.com/investment/today-pick/2612/261215-2.html",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:13:43+09:00"
+    },
+    {
+     "url": "https://kbthink.com/investment/today-pick/2612/261211-2.html",
+     "as_of": "2026-12-11",
+     "retrieved_at": "2026-12-16T07:13:43+09:00"
+    },
+    {
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:13:43+09:00"
+    },
+    {
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-16T07:13:43+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/030200.KS?range=3mo&interval=1d",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:13:43+09:00"
+    }
+   ],
+   "locked_at": "2026-12-16T07:20:22+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "dalio",
+   "agent_version": 2,
+   "market": "US",
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "rationale": "[국면] 성장↓×인플레이션↑(완화 중). 연준은 12/9에 25bp 올렸고 근원 PPI는 예상을 웃돌았다(TokenPost 12/15). 그런데도 미 10년물은 12/8 기준 5.00%에서 12/15 기준 4.84%로 내려왔다. 주가와 장기금리가 같이 내리는 것은 성장 우려 신호다. SPY는 1개월 -8.7%, 52주 고점 대비 -11.6%로 MA200 아래에 있다. 12/15 세션에는 12/15 기준 688.57로 -1.27%였다. 같은 날 금, XLP, XLV도 같이 내려 상관관계가 1로 수렴하는 청산 국면이었다. 그 와중에 KO는 -0.11%로 SPY를 1%p 넘게 이겼다(stock_data.py, KO 기준 종가는 research 도구 429로 확인 못함). 같은 팩터인 PG가 4거래일 연속 하락한 것보다 당일 상대강도가 낫다. 구간 안 거시 일정은 12/16 08:30 ET 11월 소매판매(컨센서스 0.0% m/m, 근원 -0.1%)와 플래시 PMI다(investinglive 12/11 프리뷰). 소매판매가 약하면 금리가 내리고 경기 우려가 커져 재량소비·AI 성장주보다 필수소비재 저베타가 유리하다. 바깥 관점(일반론): 하락 추세 지수에서 필수소비재는 하락일에 이기고 급반등일에 진다. KO의 구간 안 실적·배당락은 확인 못함(4분기 배당락이 11월 말경이라 구간 밖일 가능성이 높다는 것은 추정). 청산 지속 45%, 반등 40%, 혼조 15%로 보고 확신은 낮게 둔다.",
+   "risks": [
+    "소매판매·PMI 호조와 기술주 숏커버링으로 SPY가 급반등하면 KO가 크게 뒤처짐",
+    "달러 강세가 이어지면 해외 매출 비중이 큰 KO의 환산 이익 우려",
+    "팀 내 방어 팩터 쏠림으로 KT·PG와 동시에 틀릴 위험"
+   ],
+   "catalyst": "12/16 08:30 ET 미국 11월 소매판매(컨센서스 0.0% m/m)와 S&P 플래시 PMI. 종목 고유 촉매는 없음",
+   "flip_condition": "소매판매가 컨센서스를 뚜렷이 웃돌아(+0.5% 이상) 10년물 금리와 지수 선물이 함께 오르는 위험선호 반등이 나오거나, 장 전 ES 선물이 +1% 이상이면 방어 논리를 철회한다",
+   "p_beat": 0.52,
+   "exp_excess": 0.2,
+   "sources": [
+    {
+     "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
+     "as_of": "2026-12-11",
+     "retrieved_at": "2026-12-16T07:13:43+09:00"
+    },
+    {
+     "url": "https://www.tokenpost.com/news/investing/75748",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:13:43+09:00"
+    },
+    {
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-16T07:13:43+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=3mo&interval=1d",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:13:43+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/KO?range=3mo&interval=1d",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:13:43+09:00"
+    }
+   ],
+   "locked_at": "2026-12-16T07:20:22+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "wood",
+   "agent_version": 2,
+   "market": "KR",
+   "ticker": "011070",
+   "name": "LG이노텍",
+   "rationale": "12/15 장 마감 뒤 이사회에서 반도체 기판(FC-BGA)에 창사 이래 최대인 약 3조원 투자를 결의했다(한경 12/15 18:06, 파이낸셜뉴스 12/15 18:19, 서울파이낸스 '16일 개장 전 주요 공시' 12/16 07:00). 국내 신공장 1조492억원(자기자본의 18.2%), 베트남 법인 1조2194억원(연결 총자산의 10.2%), 기존 공장 설비 고도화 약 7000억원(2030년까지)이다. 한경 보도로는 AI 서버용 FC-BGA를 두고 글로벌 빅테크와 장기공급계약(LTA)을 논의 중이며, 이번 투자는 계약에 앞선 선제 증설이다. 회사 목표는 2028년 AI 가속기·서버용 하이엔드 진입, 2030년 패키지솔루션 매출 3조원이다. 카메라모듈에 치우친 회사가 AI 가속기 기판 S-곡선으로 옮겨 가는 전환 신호이고, 평가 구간에 처음 반영되는 회사 고유 사건이다. snapshot 공시는 12/15 장중분까지만 있고 DART 도구는 미설정이어서 이 건은 '공시 미확인, 기사 인용 공시 수치 기준'이다. 기준 종가는 research.py가 두 차례 Yahoo 429로 실패해 확인하지 못했다. 반론 단계에서 팀원 자료로 12/15 기준 KOSPI −2.36%, 외국인 2.8조 순매도라는 위험회피 장세를 반영해 확률을 낮췄다. 바깥 관점(일반론): 고객 계약 없는 대형 증설 공시 다음 날의 반응은 엇갈리지만, AI 서버 테마로 해석되면 첫날 강세가 나오는 편이다.",
+   "risks": [
+    "LTA가 체결되지 않은 3조원 투자를 시장이 현금흐름·재무 부담으로 해석해 매도할 수 있음",
+    "12/15 기준 KOSPI −2.36%·외국인 대량 순매도, 밤사이 NVDA 52주 신저가로 AI 하드웨어 고베타 종목이 지수보다 더 빠질 수 있음",
+    "공시 원문과 기준 종가를 직접 확인하지 못해 시가총액 대비 투자 비율과 최근 추세가 확인되지 않음"
+   ],
+   "catalyst": "12/15 장 마감 뒤 FC-BGA 약 3조원 투자 결의(12/16 개장 전 주요 공시로 첫 반영)",
+   "flip_condition": "개장 전후 증권가가 투자 부담을 이유로 목표가를 내리거나 유상증자·차입 조달 계획이 확인되면, 또는 장 초반 외국인 대량 매도로 KOSPI 대비 -2%p 이상 뒤지면 판단을 철회",
+   "p_beat": 0.54,
+   "exp_excess": 0.6,
+   "sources": [
+    {
+     "url": "https://www.hankyung.com/article/2026121519811",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:11:07+09:00"
+    },
+    {
+     "url": "https://www.fnnews.com/news/202612151819486250",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:11:07+09:00"
+    },
+    {
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=645905",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:11:07+09:00"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:11:07+09:00"
+    }
+   ],
+   "locked_at": "2026-12-16T07:20:22+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "wood",
+   "agent_version": 2,
+   "market": "US",
+   "ticker": "TRMB",
+   "name": "Trimble Inc.",
+   "rationale": "12/15 장 마감 뒤 Trimble은 운송·물류(T&L) 부문 전체를 두 건의 현금 거래로 총 22억 달러에 팔기로 발표했다(CNBC 라이브 12/15 16:44 EST 갱신, Investing.com·Newsquawk). Transporeon·Enterprise·Forestry는 Advent·Generation에, Maps는 WCAS에 6억 달러에 넘긴다. 매각가는 LTM EBITDA 약 1.39억 달러의 15.8배이고, 세후 순현금은 약 21억 달러로 예상된다. 함께 최대 17억 달러 신규 자사주 매입을 승인했다(남은 잔액 2.66억 달러의 기존 프로그램 대체). 시간외 약 +2%. 저성장 물류 소프트웨어를 떼고 건설 기술(위치정밀·기계 자동화·연결 건설 소프트웨어)에 집중하는 구조 전환이다. 건설 자동화 S-곡선 위 종목으로 분류하지만, 순수 파괴적 혁신 기업은 아니라는 한계를 인정한다. stock_data.py 기준 1개월 -7.26%, 52주 고점 대비 -37%로 이미 며칠 오른 테마가 아니다. 기준 종가는 research.py가 두 차례 Yahoo 429로 실패해 확인하지 못했다. 17억 달러는 시가총액 대비 두 자릿수 %로 추정(발행주식수 확인 못함). 바깥 관점(일반론): 사업부 매각과 대형 자사주 매입을 함께 발표하면 시간외 상승의 상당 부분이 다음 정규장에 유지되는 편이나, 하락장에서는 일부 반납된다.",
+   "risks": [
+    "12/15 기준 S&P500 -1.30%, VIX 25.4의 위험회피 장세가 이어지면 시간외 상승이 정규장에서 지워질 수 있음",
+    "매각가가 2023년 Transporeon 인수가(약 20억 달러) 수준에 그쳐 가치 훼손으로 해석될 수 있고, 매각 부문 매출(약 5.45억 달러)이 빠져 성장률 희석 우려가 나올 수 있음",
+    "12/16 08:30 ET 미국 11월 소매판매(일정 잠정)가 시장 전반 방향을 흔들 수 있음"
+   ],
+   "catalyst": "12/15 장 마감 뒤 T&L 부문 22억 달러 매각과 17억 달러 자사주 매입 발표(12/16 정규장에서 처음 반영)",
+   "flip_condition": "12/16 프리마켓에서 시간외 상승이 모두 반납되거나 등급 하향·가이던스 하향이 나오면, 또는 소매판매 쇼크로 S&P500 선물이 -1.5% 이상 급락하면 판단을 철회",
+   "p_beat": 0.55,
+   "exp_excess": 0.7,
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:11:07+09:00"
+    },
+    {
+     "url": "https://www.investing.com/news/company-news/trimble-sells-tl-segment-for-22b-in-two-separate-deals-93CH-5088269",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:11:07+09:00"
+    },
+    {
+     "url": "https://newsquawk.com/headlines/trimble-trmb-to-sell-its-transportation--logistics-segment-for-usd-22bln",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:11:07+09:00"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:11:07+09:00"
+    },
+    {
+     "url": "https://stockhub.kr/en/insights/macro-weekly-20261214",
+     "as_of": "2026-12-14",
+     "retrieved_at": "2026-12-16T07:11:07+09:00"
+    }
+   ],
+   "locked_at": "2026-12-16T07:20:22+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "burry",
+   "agent_version": 2,
+   "market": "KR",
+   "ticker": "WATCH",
+   "name": "관망",
+   "rationale": "비관 합의는 분명하다. 12/11 KOSPI는 5,064(-5.36%)로 사이드카가 발동됐고 외국인이 3.14조원 순매도했으며 KRX 반도체 지수는 7% 넘게 떨어졌다(KB증권 12/11). 원인은 AI 인프라 투자 의구심과 추가 긴축 우려다. 그러나 이 비관을 원자료로 반박하는 종목이 없다. 12/02~12/15 DART 공시 121건을 보면 KT의 12/15 자사주 취득은 주식보상 지급용 5,598주(2.57억원)로 사실상 0이다. 한미반도체의 12/11 자사주 신탁은 200억원을 6개월(~2027.06.11)에 걸쳐 사는 것으로, 시가총액 약 16조원(추정)의 0.1% 수준이다. KT&G·한화의 12/03 공시는 이미 끝난 매입의 결과보고서라 새 정보가 아니다. 내부자 매수나 순현금 대비 저평가를 공시로 확인한 종목도 없다. 가격 도구는 Yahoo 429로 막혀 기준 종가와 52주 고점 대비 위치를 확인하지 못했다. 다른 후보도 점검했다. 미래광의 LG이노텍 3조원 투자는 공시 미확인(snapshot에 011070 공시 0건)이고 계약 없는 설비투자여서 FCF 유출이다. 큰그림의 KT는 방어 팩터라는 가격 논리일 뿐이다. 근거 없는 반등 베팅은 내러티브이므로 관망한다. 피할 종목은 엘앤에프(CB), 젬백스·올릭스(유상증자), 서부T&D·젬백스·서진시스템(최대주주 변경을 수반하는 주식담보)이다.",
+   "risks": [
+    "12/11·12/15 급락 뒤 오늘 KOSPI가 기술적 반등하면 관망 점수(−지수 수익률)가 나빠진다",
+    "고변동 국면은 역발상 종목의 기대수익이 가장 큰 때이기도 해 기회비용이 생긴다",
+    "기준 종가·지수 수준을 확인하지 못해 하방이 이미 얼마나 반영됐는지 판단할 수 없다"
+   ],
+   "catalyst": "없음 (공시로 확인된 구간 안 이벤트 없음, 한국 거시 일정 확인 못함)",
+   "flip_condition": "08:30 KST 전, 반도체·AI 급락에 휩쓸린 종목에서 시가총액 1% 이상 자사주 취득·내부자 매수·대주주 매수가 공시로 확인되고 research.py로 기준 종가도 확인되는 경우",
+   "p_beat": 0.5,
+   "exp_excess": 0.0,
+   "sources": [
+    {
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:08:12+09:00"
+    },
+    {
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000130",
+     "as_of": "2026-12-11",
+     "retrieved_at": "2026-12-16T07:08:12+09:00"
+    },
+    {
+     "url": "https://kbthink.com/investment/today-pick/2612/261211-2.html",
+     "as_of": "2026-12-11",
+     "retrieved_at": "2026-12-16T07:08:12+09:00"
+    },
+    {
+     "url": "https://news.mtn.co.kr/article/2026120916032779155",
+     "as_of": "2026-12-09",
+     "retrieved_at": "2026-12-16T07:08:12+09:00"
+    }
+   ],
+   "locked_at": "2026-12-16T07:20:22+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "burry",
+   "agent_version": 2,
+   "market": "US",
+   "ticker": "WATCH",
+   "name": "관망",
+   "rationale": "평가 구간(12/15 종가 → 12/16 종가) 안에 확인된 개별 촉매가 없다. Oracle FQ2 FY27 실적은 12/14 장후에 나와(회사 보도자료 12/07) 반응이 이미 12/15 종가에 들어 있다. Micron FQ1 FY27 실적은 12/17 장후(회사 공지 11/19)라 구간 밖이다. KB 12/11 자료에 따르면 미국 증시는 Ensscale 자금 조달 차질로 AI 투자 의구심이 커지며 3% 안팎 하락했고, 선물은 1·3월 금리 인상 가능성을 반영하고 있다. 이렇게 베타가 지배하는 장에서는 종목 선택 우위가 없다. 팀 후보도 점검했다. AZO는 회사 고유 뉴스 없이 업종이 함께 떨어진 경우인데, '많이 빠졌다'는 것 외에 자사주·내부자 매수 같은 원자료 반박을 확인하지 못했다. TRMB의 17억달러 자사주는 2028년 말까지 집행하는 승인이고(8-K 12/15), 사업부 매각 검토도 2026년 중반부터 알려져 있어 비관 반박이 아니라 이미 알려진 일의 확정이다. KO·PG·AZO는 같은 방어 팩터에 몰려 있다. research.py 기준 종가 조회는 Yahoo 429로 실패해 기준 종가를 확인하지 못했다. 이번 주 US 실제 종목이 0건이므로 목·금에는 실제 종목을 낸다.",
+   "risks": [
+    "오늘 SPY가 반등하면 관망 점수(−지수 수익률)가 나빠진다",
+    "미국 11월 PPI·소매판매 발표일을 내가 확인하지 못했는데, 구간 안에 호조로 나오면 지수가 급반등할 수 있다",
+    "오늘 관망으로 목·금은 실제 종목이 강제되어 선택지가 줄어든다"
+   ],
+   "catalyst": "없음 (Oracle 반응은 12/15에 이미 반영, Micron은 12/17 장후로 구간 밖, 거시 일정은 내가 확인하지 못함)",
+   "flip_condition": "08:30 KST 전, AI 투자 의구심으로 급락한 종목에서 대규모 자사주 집행이나 내부자 집단 매수가 8-K·Form 4로 확인되고 research.py로 기준 종가도 확인되는 경우",
+   "p_beat": 0.5,
+   "exp_excess": 0.0,
+   "sources": [
+    {
+     "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+     "as_of": "확인 못함",
+     "retrieved_at": "2026-12-16T07:08:12+09:00"
+    },
+    {
+     "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
+     "as_of": "확인 못함",
+     "retrieved_at": "2026-12-16T07:08:12+09:00"
+    },
+    {
+     "url": "https://kbthink.com/investment/today-pick/2612/261211-2.html",
+     "as_of": "2026-12-11",
+     "retrieved_at": "2026-12-16T07:08:12+09:00"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:19:12+09:00"
+    }
+   ],
+   "locked_at": "2026-12-16T07:20:22+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "momentum",
+   "agent_version": 1,
+   "market": "KR",
+   "ticker": "086280",
+   "name": "현대글로비스",
+   "rationale": "기준 종가는 research.py 429로 확인 못함(07:10~07:19 KST 반복 시도). stock_data 계산(1m=21, 3m=63, 6m=126거래일, 수정주가)으로 본 12/15 기준 상대강도: 1m +4.3% vs KOSPI -3.0%(+7.3%p), 3m +3.6% vs -27.1%(+30.7%p), 6m +3.6% vs -33.9%(+37.5%p). KOSPI 비교값은 Yahoo 일봉이 12/14 행까지라 12/14 기준. 12/15 하루는 +0.7%로, KOSPI(12/15 기준 5010.04, -2.36%)보다 +3.1%p 높았음. 추세: MA50 대비 +9.3%, MA200 대비 +2.9%. 12/9에 +3.7% 오르며 MA200을 상향 돌파했고 거래량은 20일 평균의 약 2.1배. 이후 12/15까지 MA200 위를 유지했고 5일 평균 거래량은 1.43배. 52주 고점 대비 -23.9%라 과열 아님. 실적: 3Q26 영업이익 5,665억원(+8.1% YoY), 매출 9조 536억원(+23.1%) 모두 분기 최대(10/30 공시 보도). 컨센서스 대비 서프라이즈 여부는 확인 못함. 하락장 속 상대강도 선도주이며 거래량을 동반해 추세가 전환된 종목. 외국인 순매도가 이어지는 하락일에도 상대 우위를 보였음.",
+   "risks": [
+    "KOSPI가 MA200 아래 하락 추세이고 하루 -2%대 급락이 반복되어 동반 하락 가능",
+    "지수가 기술적으로 반등하거나 12/15 급락한 금융·바이오가 반등하는 날에는 저베타 종목이 상대적으로 뒤처짐",
+    "MA200과 거리가 2.9%뿐이라 이탈 시 돌파 실패",
+    "유통 부문 영업이익 -18.7%(원화 강세·비철금속 둔화)",
+    "기준 종가를 도구로 확인 못함"
+   ],
+   "catalyst": "없음",
+   "flip_condition": "장 초반 거래량 증가와 함께 MA200을 이탈하거나, 원화 급강세·자동차 운송 관련 악재가 나오면 철회",
+   "p_beat": 0.53,
+   "exp_excess": 0.2,
+   "sources": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/086280.KS?range=1y&interval=1d",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:15:42+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?range=3mo&interval=1d",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:14:19+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?range=1y&interval=1d",
+     "as_of": "2026-12-14",
+     "retrieved_at": "2026-12-16T07:15:42+09:00"
+    },
+    {
+     "url": "https://biz.sbs.co.kr/amp/article/20000343316",
+     "as_of": "2026-09-30",
+     "retrieved_at": "2026-12-16T07:15:42+09:00"
+    },
+    {
+     "url": "league/rounds/2026-12-16/snapshot.json",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:15:42+09:00"
+    }
+   ],
+   "locked_at": "2026-12-16T07:20:22+09:00",
+   "changed": false
+  },
+  {
+   "agent_id": "momentum",
+   "agent_version": 1,
+   "market": "US",
+   "ticker": "PG",
+   "name": "Procter & Gamble",
+   "rationale": "기준 종가는 research.py 429로 확인 못함(07:19 KST 재시도도 실패). stock_data 계산(같은 방식, 12/15 기준) 상대강도: 1m +1.2% vs SPY -8.7%(+9.9%p), 3m +17.7% vs -8.5%(+26.2%p), 6m +14.3% vs -7.8%(+22.1%p). 12/15 하루는 -0.5%로 SPY -1.3%보다 높았음. 추세: MA50 대비 +4.0%, MA200 대비 +14.8%, 52주 고점 대비 -3.0%. 12/8 고점 이후 4거래일 누적 -3.0%의 짧은 눌림. 12/15 거래량은 Yahoo 일봉 기준 20일 평균의 약 1.0배이며, 시간외 거래량은 분리 확인 못함. 확인된 범위에서 분할 없음. 실적: FY27 1Q(9/30 마감) EPS 2.00달러로 컨센서스 1.89달러 대비 +5.8% 서프라이즈, 유기적 성장 4.0%. 연간 코어 EPS 가이던스는 0~3%로 낮고 추정치 상향 여부는 확인 못함. SPY가 MA200 아래인 약세장에서 필수소비재가 상대강도 상위를 유지하는 중. 같은 방어 팩터인 KO(3m +15.3%p, 52주 고점 대비 -5.7%)보다 상대강도가 강함. 다음 실적은 2027년 1월이라 구간 안 실적 갭 왜곡 없음.",
+   "risks": [
+    "소매판매·PMI 호조나 기술주 숏커버링으로 위험선호가 반등하는 날에는 방어주가 상대적으로 뒤처짐",
+    "4거래일 연속 하락이 필수소비재 자금 이탈의 시작일 수 있음",
+    "낮은 가이던스(0~3%)와 선행 PER 약 24배의 밸류에이션 부담(기사 인용)"
+   ],
+   "catalyst": "없음(다음 실적은 2027년 1월로 날짜 확인 못함. FOMC는 12/8~9에 종료. 12/16 미국 경제지표 일정은 직접 확인 못함)",
+   "flip_condition": "SPY가 장 초반 +1% 이상 반등하는데 PG가 약세면 철회. MA50(165달러대)에 근접하면 추세 훼손으로 판단",
+   "p_beat": 0.52,
+   "exp_excess": 0.1,
+   "sources": [
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/PG?range=1y&interval=1d",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:15:42+09:00"
+    },
+    {
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=1y&interval=1d",
+     "as_of": "2026-12-15",
+     "retrieved_at": "2026-12-16T07:15:42+09:00"
+    },
+    {
+     "url": "https://247wallst.com/investing/2026/12/09/is-procter-gambles-2026-rally-built-on-hype-or-real-transformation/",
+     "as_of": "2026-09-30",
+     "retrieved_at": "2026-12-16T07:15:42+09:00"
+    },
+    {
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+     "as_of": "확인 못함",
+     "retrieved_at": "2026-12-16T07:15:42+09:00"
+    }
+   ],
+   "locked_at": "2026-12-16T07:20:22+09:00",
+   "changed": false
+  }
+ ]
+}
