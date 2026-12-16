@@ -36,8 +36,9 @@
     {
       "stage": "원본 공개",
       "start": "2026-12-17T08:30:23+09:00",
-      "end": null,
-      "note": "sha256 일치 확인 뒤 바로 push"
+      "end": "2026-12-17T08:30:37+09:00",
+      "note": "sha256 일치 확인 뒤 바로 push",
+      "receipt": "accepted"
     }
   ],
   "notes": [
@@ -53,5 +54,10 @@
     "캘린더 새 검색 안 함",
     "08:2x 무렵 컨테이너 재시작 — 08:30 대기 작업을 다시 걸었고 파일·지문 일치 확인"
   ],
-  "reveal_receipt": null
+  "reveal_receipt": {
+    "status": "accepted",
+    "pushed_at": "2026-12-17T08:30:37+09:00",
+    "commit": "6bfa5d9c01ccf0cd0aa25c260dac875098ff0bf4",
+    "checked_at": "2026-12-17T08:31:11+09:00"
+  }
 }
