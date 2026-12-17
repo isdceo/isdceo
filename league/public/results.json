@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T08:44:52+09:00",
+ "generated_at": "2026-12-18T08:51:35+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -16208,7 +16208,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "배당 결정은 긍정적이지만 보상용 자사주 매입의 실제 집행은 미확인.",
    "watch": false
   },
   {
@@ -16226,7 +16226,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "보상용 자사주와 증설 출자만으로는 오늘 지수 대비 우위 근거가 부족해 관망.",
    "watch": true
   },
   {
@@ -16244,7 +16244,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "보상용 자사주 실제 매수가 단기 수급을 도울 수 있지만 소각 효과는 없음.",
    "watch": false
   },
   {
@@ -16262,7 +16262,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "배당 충당과 영업 기반은 방어 근거지만 남는 현금은 전년보다 줄었다.",
    "watch": false
   },
   {
@@ -16280,7 +16280,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "보험 부문 개선과 현금 여력은 방어 근거지만 의료비와 분리 비용은 부담.",
    "watch": false
   },
   {
@@ -16298,7 +16298,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "장 마감 뒤 공개된 영업현금 증가가 재평가 계기지만 사전 기대는 미확인.",
    "watch": false
   },
   {
@@ -16316,7 +16316,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "투자 차감 후 현금은 남지만 전년보다 줄었고 이익률 목표는 전망치.",
    "watch": false
   },
   {
@@ -16334,7 +16334,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "매입채무 효과 일부를 빼도 배당은 충당하지만 당일 새 촉매는 미확인.",
    "watch": false
   },
   {
