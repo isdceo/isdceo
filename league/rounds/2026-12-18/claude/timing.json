@@ -36,8 +36,9 @@
     {
       "stage": "원본 공개",
       "start": "2026-12-18T08:30:35+09:00",
-      "end": null,
-      "note": "sha256 일치 확인 뒤 바로 push"
+      "end": "2026-12-18T08:30:37+09:00",
+      "note": "sha256 일치 확인 뒤 바로 push",
+      "receipt": "accepted"
     }
   ],
   "notes": [
@@ -52,5 +53,10 @@
     "겹친 종목: 키움증권(발굴왕·삐딱이)",
     "캘린더 새 검색 안 함"
   ],
-  "reveal_receipt": null
+  "reveal_receipt": {
+    "status": "accepted",
+    "pushed_at": "2026-12-18T08:30:37+09:00",
+    "commit": "14e5f2307c41f721972277b10385704019583e87",
+    "checked_at": "2026-12-18T08:31:11+09:00"
+  }
 }
