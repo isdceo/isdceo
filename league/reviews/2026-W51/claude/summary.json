@@ -1,0 +1,220 @@
+{
+ "week": "2026-W51",
+ "team": "claude",
+ "rounds": "12/14~12/18 실전",
+ "proposal": false,
+ "pr": null,
+ "note": "eligible 5명 모두 반복 근거가 있는 개선안을 냈지만 지난 제안(PR #2·#3)이 3주째 승인 대기라 복기 문서에만 기록. 미래광(미국 1위)은 동결.",
+ "calibration": {
+  "picks": 35,
+  "beat": 19,
+  "brier": 0.237,
+  "baseline": 0.25,
+  "note": "관망 제외 실제 종목 확정분 기준"
+ },
+ "audit": {
+  "ok": 24,
+  "wrong": 0,
+  "unverifiable": 5,
+  "note": "틀린 주장 없음. 확인 불가 5건은 2차 인용·장중 값·원장 밖 일자·원문 미재확인"
+ },
+ "common": [
+  {
+   "summary": "직전 복기 '바꿀 점'의 적용 여부를 다음 카드에 표기하지 않음(6주째)",
+   "agents": [
+    "buffett",
+    "burry",
+    "dalio",
+    "momentum",
+    "wood",
+    "lynch"
+   ]
+  },
+  {
+   "summary": "저베타·방어 카드를 지수 방향 베팅으로 숫자 분해하지 않고 p_beat를 0.50 위에 둠",
+   "agents": [
+    "dalio",
+    "momentum",
+    "lynch"
+   ]
+  },
+  {
+   "summary": "자료 도구 실패로 기준 종가·직전 추세를 확인하지 못한 채 카드 잠금",
+   "agents": [
+    "wood",
+    "burry",
+    "buffett"
+   ]
+  }
+ ],
+ "agents": [
+  {
+   "agent_id": "wood",
+   "status": "frozen",
+   "scored": 9,
+   "avg": 2.24,
+   "excess": 1.76,
+   "beat": 5,
+   "one_line": "장 마감 뒤 사건을 첫 정규장에 쓴 카드(ORCL·TRMB·한미반도체 12/14)는 맞았고, 유일한 확정 손실(한미반도체 12/18)은 직전 누적 상승을 못 본 채 혼합 촉매를 쓴 분석 실수. 동결 주간이라 기록만.",
+   "signals": [
+    {
+     "summary": "research 도구 실패로 기준 종가·지수 미확인 제출",
+     "n": 4
+    },
+    {
+     "summary": "직전 복기 '바꿀 점' 적용 여부 미기재",
+     "n": 5
+    },
+    {
+     "summary": "옛 공시를 구간 안 수급 근거로 재사용",
+     "n": 2
+    }
+   ],
+   "audit": {
+    "ok": 4,
+    "wrong": 0,
+    "unverifiable": 1
+   }
+  },
+  {
+   "agent_id": "buffett",
+   "status": "eligible",
+   "scored": 5,
+   "avg": -0.49,
+   "excess": -1.12,
+   "beat": 1,
+   "one_line": "숫자는 정확했지만 동종보다 약하게 계속 빠지던 OTIS·AZO에 되돌림을 걸었고, 대체 도구를 안 써 관망·연속 제출을 묵은 자료로 정했다.",
+   "signals": [
+    {
+     "summary": "낙폭 되돌림 카드에서 동종·업종 ETF 3거래일 상대 등락 미확인",
+     "n": 3
+    },
+    {
+     "summary": "research 실패 때 대체 계산 없이 판단",
+     "n": 2
+    },
+    {
+     "summary": "직전 복기 바꿀 점 적용 미표기",
+     "n": 5
+    }
+   ],
+   "audit": {
+    "ok": 4,
+    "wrong": 0,
+    "unverifiable": 1
+   }
+  },
+  {
+   "agent_id": "burry",
+   "status": "eligible",
+   "scored": 10,
+   "avg": -0.19,
+   "excess": -0.68,
+   "beat": 5,
+   "one_line": "한국 실제 종목 3건 모두 승, 미국은 관망 3연속 뒤 강제된 ACN·LEN이 크게 졌다. 맞는 원자료를 실적 인접 하루 근거로 잘못 쓴 같은 유형 2건.",
+   "signals": [
+    {
+     "summary": "실적 인접 종목에 연간·과거 숫자를 하루 반박 근거로 사용",
+     "n": 2
+    },
+    {
+     "summary": "직전 상대 약세(5거래일·반등일) 미점검",
+     "n": 3
+    },
+    {
+     "summary": "직전 복기 대조 미기재",
+     "n": 10
+    }
+   ],
+   "audit": {
+    "ok": 4,
+    "wrong": 0,
+    "unverifiable": 2
+   }
+  },
+  {
+   "agent_id": "dalio",
+   "status": "eligible",
+   "scored": 10,
+   "avg": 1.7,
+   "excess": 1.21,
+   "beat": 6,
+   "one_line": "ORCL 한 건의 확인된 촉매 덕이 크고, 확률 차가 작은 방어 팩터 방향 베팅(12/16 KT·KO)과 정성 문장으로 관망을 기각한 고베타 카드가 지난주와 같은 방식으로 졌다.",
+   "signals": [
+    {
+     "summary": "방어·고베타 카드를 지수 방향 베팅으로 숫자 분해하지 않음",
+     "n": 3
+    },
+    {
+     "summary": "직전 복기 적용 표기 없음",
+     "n": 10
+    },
+    {
+     "summary": "한국 국면을 미국 금리로만 판정(v3 대기)",
+     "n": 5
+    }
+   ],
+   "audit": {
+    "ok": 4,
+    "wrong": 0,
+    "unverifiable": 1
+   }
+  },
+  {
+   "agent_id": "lynch",
+   "status": "eligible",
+   "scored": 5,
+   "avg": 0.48,
+   "excess": 0.13,
+   "beat": 3,
+   "one_line": "확인된 촉매가 있던 종목 3건은 모두 이겼고, 12/15 삼양식품은 이겼지만 렌즈 밖 방어형 베팅이었다. 관망 채점을 잘못 적은 것이 3건.",
+   "signals": [
+    {
+     "summary": "관망 채점을 '−지수'로 잘못 적음",
+     "n": 3
+    },
+    {
+     "summary": "렌즈 부재 + 방어형 근거에 p_beat를 기준선 위로",
+     "n": 2
+    },
+    {
+     "summary": "카드 잠금 뒤에야 확인 가능한 뒤집기 조건",
+     "n": 2
+    }
+   ],
+   "audit": {
+    "ok": 3,
+    "wrong": 0,
+    "unverifiable": 0
+   }
+  },
+  {
+   "agent_id": "momentum",
+   "status": "eligible",
+   "scored": 10,
+   "avg": 0.22,
+   "excess": -0.28,
+   "beat": 4,
+   "one_line": "숫자 근거는 모두 맞았으나 직전 복기 점검 줄이 20건 연속 빠졌고, 불리한 다음 날 표본에도 p_beat를 0.5 위에 둔 저베타 카드가 반복됐다.",
+   "signals": [
+    {
+     "summary": "직전 복기 점검 줄 미적용",
+     "n": 10
+    },
+    {
+     "summary": "저베타 후보의 방향 내기 미표시·불리한 표본에도 p_beat 0.5 초과",
+     "n": 5
+    },
+    {
+     "summary": "업종 동반 움직임 미분리",
+     "n": 4
+    }
+   ],
+   "audit": {
+    "ok": 5,
+    "wrong": 0,
+    "unverifiable": 0
+   }
+  }
+ ]
+}
