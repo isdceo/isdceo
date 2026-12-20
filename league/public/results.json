@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T16:01:41+09:00",
+ "generated_at": "2026-12-21T06:31:39+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -4721,7 +4721,7 @@
    "sum_raw": 1.86,
    "held": 1,
    "submit_rate": 60.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -4748,7 +4748,7 @@
    "sum_raw": 4.36,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -4775,7 +4775,7 @@
    "sum_raw": 1.72,
    "held": 1,
    "submit_rate": 60.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -4802,7 +4802,7 @@
    "sum_raw": 2.78,
    "held": 1,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -4829,7 +4829,7 @@
    "sum_raw": 2.4,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -4856,7 +4856,7 @@
    "sum_raw": 1.67,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -4883,7 +4883,7 @@
    "sum_raw": 1.04,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -4910,7 +4910,7 @@
    "sum_raw": 0.0,
    "held": 2,
    "submit_rate": 60.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -4937,7 +4937,7 @@
    "sum_raw": -0.69,
    "held": 0,
    "submit_rate": 60.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -4964,7 +4964,7 @@
    "sum_raw": 17.38,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -4991,7 +4991,7 @@
    "sum_raw": 15.3,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -5018,7 +5018,7 @@
    "sum_raw": 1.27,
    "held": 0,
    "submit_rate": 60.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -5045,7 +5045,7 @@
    "sum_raw": 1.13,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -5072,7 +5072,7 @@
    "sum_raw": -1.09,
    "held": 0,
    "submit_rate": 60.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -5099,7 +5099,7 @@
    "sum_raw": -2.43,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -5126,7 +5126,7 @@
    "sum_raw": -6.26,
    "held": 0,
    "submit_rate": 100.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -5153,7 +5153,7 @@
    "sum_raw": -3.95,
    "held": 0,
    "submit_rate": 60.0,
-   "closed": false,
+   "closed": true,
    "out": ""
   },
   {
@@ -5180,8 +5180,8 @@
    "sum_raw": -9.54,
    "held": 0,
    "submit_rate": 60.0,
-   "closed": false,
-   "out": ""
+   "closed": true,
+   "out": "탈락"
   }
  ],
  "team_daily": [
@@ -16938,9 +16938,15 @@
    "eliminated_week": "",
    "markets": {
     "KR": "현역",
-    "US": "현역"
+    "US": "탈락"
    },
-   "events": []
+   "events": [
+    {
+     "market": "US",
+     "type": "eliminated",
+     "week": "2026-W51"
+    }
+   ]
   },
   {
    "key": "슈슈 팀 (Codex)|돋보기 · 성장검증형",
@@ -17135,15 +17141,21 @@
    "label": "실적기대차형",
    "tagline": "발표된 실적과 이미 시장이 기대한 수준을 비교한다",
    "avatar": "ondogye",
-   "status": "대기 1순위",
+   "status": "현역",
    "version": 1,
-   "joined_week": "",
+   "joined_week": "2026-W52",
    "eliminated_week": "",
    "markets": {
-    "KR": "대기",
-    "US": "대기"
+    "KR": "미참가",
+    "US": "현역"
    },
-   "events": []
+   "events": [
+    {
+     "market": "US",
+     "type": "joined",
+     "week": "2026-W52"
+    }
+   ]
   },
   {
    "key": "슈슈 팀 (Codex)|저울 · 자본배분효율형",
@@ -17154,7 +17166,7 @@
    "label": "자본배분효율형",
    "tagline": "새로 쓴 자본이 현금흐름을 늘렸는지 확인",
    "avatar": "jeoul",
-   "status": "대기 2순위",
+   "status": "대기 1순위",
    "version": 1,
    "joined_week": "",
    "eliminated_week": "",
@@ -17173,7 +17185,7 @@
    "label": "유동성만기형",
    "tagline": "현금과 만기를 맞춰 재조달 위험을 확인",
    "avatar": "wanchung",
-   "status": "대기 3순위",
+   "status": "대기 2순위",
    "version": 1,
    "joined_week": "",
    "eliminated_week": "",
@@ -17594,6 +17606,16 @@
    "deadline": "2027-02-03T08:30+09:00",
    "reveal_until": "2027-02-03T12:00+09:00",
    "score_at": "2027-02-04T08:35+09:00"
+  },
+  {
+   "key": "2027-02-04",
+   "date": "2027-02-04",
+   "kr": true,
+   "us": true,
+   "markets": "한국·미국",
+   "deadline": "2027-02-04T08:30+09:00",
+   "reveal_until": "2027-02-04T12:00+09:00",
+   "score_at": "2027-02-05T08:35+09:00"
   }
  ],
  "league_daily": [
