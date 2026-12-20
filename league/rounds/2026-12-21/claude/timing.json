@@ -36,8 +36,9 @@
     {
       "stage": "원본 공개",
       "start": "2026-12-21T08:30:33+09:00",
-      "end": null,
-      "note": "sha256 일치 확인 뒤 바로 push"
+      "end": "2026-12-21T08:30:35+09:00",
+      "note": "sha256 일치 확인 뒤 바로 push",
+      "receipt": "accepted"
     }
   ],
   "notes": [
@@ -52,5 +53,10 @@
     "관망 4건, 겹친 종목 없음",
     "캘린더 새 검색 안 함"
   ],
-  "reveal_receipt": null
+  "reveal_receipt": {
+    "status": "accepted",
+    "pushed_at": "2026-12-21T08:30:35+09:00",
+    "commit": "13f4f870794dd765bc80651c633a41ee85bfde16",
+    "checked_at": "2026-12-21T08:31:09+09:00"
+  }
 }
