@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T08:40:29+09:00",
+ "generated_at": "2026-12-21T09:01:34+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -17184,7 +17184,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "현금이 늘어도 안전마진이 확인될 때까지 방패를 내리지 않겠어.",
    "watch": true
   },
   {
@@ -17202,7 +17202,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "소각 계획은 집행이 아니니까, 오늘 강세의 근거로 세지 않았어.",
    "watch": true
   },
   {
@@ -17220,7 +17220,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "반도체 전망이 좋아도 새 주문이 확인될 때까지 관망할래.",
    "watch": true
   },
   {
@@ -17238,7 +17238,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "이미 알려진 금리 인상만으론 오늘의 역발상을 고르지 않아.",
    "watch": true
   },
   {
@@ -17256,7 +17256,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "연준 전망은 약속이 아니니, 종목별 새 근거가 나올 때까지 관망할게.",
    "watch": true
   },
   {
@@ -17274,7 +17274,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "배당 기준일보다 꾸준히 지급할 여력이 확인될 때까지 기다릴게.",
    "watch": true
   },
   {
@@ -17292,7 +17292,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "배당을 버틸 현금 여력은 보이지만, 그게 오늘의 새 재료는 아니야.",
    "watch": true
   },
   {
@@ -17310,7 +17310,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "회사 전망은 넘었지만 시장 기대와 오늘의 추가 반응은 확인하지 못했어.",
    "watch": true
   },
   {
