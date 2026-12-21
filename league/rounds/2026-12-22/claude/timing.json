@@ -36,8 +36,9 @@
     {
       "stage": "원본 공개",
       "start": "2026-12-22T08:30:36+09:00",
-      "end": null,
-      "note": "sha256 일치 확인 뒤 바로 push"
+      "end": "2026-12-22T08:30:52+09:00",
+      "note": "sha256 일치 확인 뒤 바로 push",
+      "receipt": "accepted"
     }
   ],
   "notes": [
@@ -52,5 +53,10 @@
     "관망 2건(KR 미래광, US 삐딱이) — 삐딱이 US는 이번 주 실제 종목 0건이라 수·목 모두 실제 종목 필요",
     "캘린더 새 검색 안 함"
   ],
-  "reveal_receipt": null
+  "reveal_receipt": {
+    "status": "accepted",
+    "pushed_at": "2026-12-22T08:30:52+09:00",
+    "commit": "283168621c008c0a28777609b1d888150d72a774",
+    "checked_at": "2026-12-22T08:31:27+09:00"
+  }
 }
