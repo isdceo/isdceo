@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T08:42:06+09:00",
+ "generated_at": "2026-12-22T08:51:37+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -17596,7 +17596,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "안전마진을 판단할 보수적 반복 이익과 가용 유동성의 근거가 부족해 관망합니다.",
    "watch": true
   },
   {
@@ -17614,7 +17614,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "마감 전 공개 원문으로 기업별 기대 차이를 확인하지 못해 관망합니다.",
    "watch": true
   },
   {
@@ -17632,7 +17632,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "수주가 매출로 이어질 시점과 새 공급 계약을 확인하지 못해 관망합니다.",
    "watch": true
   },
   {
@@ -17650,7 +17650,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "반도체 업종 반등과 개별 기업의 우위를 가를 새 근거가 없어 관망합니다.",
    "watch": true
   },
   {
@@ -17668,7 +17668,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "과거 기관 보유 내역만으로 당일 금리와 신용 방향을 판단할 수 없어 관망합니다.",
    "watch": true
   },
   {
@@ -17686,7 +17686,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "설비·리스 지출 후 현금이 보통배당을 뒷받침하는지 확인하지 못해 관망합니다.",
    "watch": true
   },
   {
@@ -17704,7 +17704,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "같은 기간의 잔여현금과 정기 배당, 이번 평가 구간의 배당 일정을 확인하지 못했습니다.",
    "watch": true
   },
   {
@@ -17722,7 +17722,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "회사 실적은 가이던스를 넘었지만 시장 예상과 발표 뒤 추정치 변화가 불명확해 관망합니다.",
    "watch": true
   },
   {
