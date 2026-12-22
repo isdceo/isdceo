@@ -36,8 +36,9 @@
     {
       "stage": "원본 공개",
       "start": "2026-12-23T08:30:37+09:00",
-      "end": null,
-      "note": "sha256 일치 확인 뒤 바로 push"
+      "end": "2026-12-23T08:30:52+09:00",
+      "note": "sha256 일치 확인 뒤 바로 push",
+      "receipt": "accepted"
     }
   ],
   "notes": [
@@ -52,5 +53,10 @@
     "관망 2건(US 미래광, KR 삐딱이) — 미래광 KR·삐딱이 US는 이번 주 실제 종목 0건이라 목요일 실제 종목 필요",
     "캘린더 새 검색 안 함"
   ],
-  "reveal_receipt": null
+  "reveal_receipt": {
+    "status": "accepted",
+    "pushed_at": "2026-12-23T08:30:52+09:00",
+    "commit": "d7b888075aa52bbb366202560c774b02e6b32b03",
+    "checked_at": "2026-12-23T08:31:29+09:00"
+  }
 }
