@@ -36,8 +36,9 @@
     {
       "stage": "원본 공개",
       "start": "2026-12-24T08:30:31+09:00",
-      "end": null,
-      "note": "sha256 일치 확인 뒤 바로 push"
+      "end": "2026-12-24T08:30:49+09:00",
+      "note": "sha256 일치 확인 뒤 바로 push",
+      "receipt": "accepted"
     }
   ],
   "notes": [
@@ -52,5 +53,10 @@
     "미국 평가 종가는 KST 12/25 03:00(조기 폐장), 12/25 양 시장 휴장",
     "캘린더 새 검색 안 함"
   ],
-  "reveal_receipt": null
+  "reveal_receipt": {
+    "status": "accepted",
+    "pushed_at": "2026-12-24T08:30:49+09:00",
+    "commit": "e33c13a14238a032c11175ce8e3c511d81b60fcd",
+    "checked_at": "2026-12-24T08:31:24+09:00"
+  }
 }
