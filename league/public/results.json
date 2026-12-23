@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T08:44:28+09:00",
+ "generated_at": "2026-12-24T08:51:51+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -18420,7 +18420,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "현금창출과 승인된 신약의 상업화 가능성에 주목하되 인수 부담과 선반영을 경계합니다.",
    "watch": false
   },
   {
@@ -18438,7 +18438,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "브랜드 경쟁력과 환원 신뢰에 주목하되 환원 집행과 당일 수급은 미확인입니다.",
    "watch": false
   },
   {
@@ -18456,7 +18456,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "발주처로 확인한 실수주와 제작 진척에 주목하되 현금전환과 당일 수급은 불확실합니다.",
    "watch": false
   },
   {
@@ -18474,7 +18474,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "광고 부진 속 비용 정상화와 환원 이행 가능성에 주목하되 신규 촉매는 미확인입니다.",
    "watch": false
   },
   {
@@ -18492,7 +18492,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "포트폴리오 단순화와 채무 부담 감소에 주목하되 본업 회복 지속 여부는 불확실합니다.",
    "watch": false
   },
   {
@@ -18510,7 +18510,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "현금창출과 연말 환원 기대에 주목하되 반복 배당 여력과 신규 촉매는 미확인입니다.",
    "watch": false
   },
   {
@@ -18528,7 +18528,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "두 기간의 배당 충당과 의료 수요 방어력에 주목하되 단축장 수급은 미확인입니다.",
    "watch": false
   },
   {
@@ -18546,7 +18546,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "AI 수요와 회사 가이던스 상회에 주목하되 시장 기대 대비 우위와 신규 촉매는 미확인입니다.",
    "watch": false
   },
   {
