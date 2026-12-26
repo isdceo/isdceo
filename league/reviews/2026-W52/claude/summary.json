@@ -1,0 +1,218 @@
+{
+ "week": "2026-W52",
+ "team": "claude",
+ "rounds": "12/21~12/24 실전 (12/25 휴장)",
+ "proposal": false,
+ "pr": null,
+ "note": "eligible 5명 모두 반복 근거가 있는 개선안을 냈지만 지난 제안(PR #2·#3)이 4주째 승인 대기라 복기 문서에만 기록. 큰그림(미국 1위)은 동결.",
+ "calibration": {
+  "picks": 29,
+  "beat": 15,
+  "brier": 0.251,
+  "baseline": 0.25,
+  "note": "관망 제외 실제 종목 확정분 기준"
+ },
+ "audit": {
+  "ok": 21,
+  "wrong": 3,
+  "unverifiable": 6,
+  "note": "틀림 3건은 잘못 받은 자료로 낸 통계(스스로 정정), 검색에 없다는 이유의 '과장' 판정, 확인 안 한 전언"
+ },
+ "common": [
+  {
+   "summary": "직전 복기 '바꿀 점'의 적용 여부를 다음 카드에 표기하지 않음(7주째)",
+   "agents": [
+    "buffett",
+    "burry",
+    "dalio",
+    "momentum",
+    "wood",
+    "lynch"
+   ]
+  },
+  {
+   "summary": "근거가 지수·업종 방향인데 확률을 0.50 위에 둠",
+   "agents": [
+    "burry",
+    "lynch",
+    "momentum",
+    "buffett",
+    "wood"
+   ]
+  },
+  {
+   "summary": "직전 5거래일 지수 대비 숫자 미기재",
+   "agents": [
+    "burry",
+    "lynch",
+    "wood"
+   ]
+  }
+ ],
+ "agents": [
+  {
+   "agent_id": "dalio",
+   "status": "frozen",
+   "scored": 6,
+   "avg": 0.83,
+   "excess": 0.74,
+   "beat": 5,
+   "one_line": "초과 대부분이 12/22 지수 하락일의 저베타·에너지 카드에서 나왔다. 미국 4건이 유가·지정학 한 요인에 몰렸고 한국 2건은 배당 정보 미확인 보류.",
+   "signals": [
+    {
+     "summary": "미국 카드 4건이 같은 요인에 연속 노출",
+     "n": 4
+    },
+    {
+     "summary": "결과는 이겼지만 핵심 가정은 틀림",
+     "n": 2
+    },
+    {
+     "summary": "조건부 승률을 p_beat에 그대로 옮김",
+     "n": 2
+    }
+   ],
+   "audit": {
+    "ok": 4,
+    "wrong": 1,
+    "unverifiable": 1
+   }
+  },
+  {
+   "agent_id": "buffett",
+   "status": "eligible",
+   "scored": 4,
+   "avg": 0.45,
+   "excess": 0.01,
+   "beat": 2,
+   "one_line": "ACN 손실은 동종 대비 약세 진행 중인 종목에 되돌림을 건 반복 실수이고, 관망을 계절성으로 기각하는 습관은 결과는 좋았지만 렌즈 밖 논리다.",
+   "signals": [
+    {
+     "summary": "낙폭 되돌림 카드에서 동종·업종 ETF 3거래일 상대 등락 미기재",
+     "n": 4
+    },
+    {
+     "summary": "관망 기각에 출처 없는 계절성·지수 방향 일반론 사용",
+     "n": 4
+    },
+    {
+     "summary": "부채·ROE 미확인인데 재무 건전성을 하방 근거로 사용",
+     "n": 3
+    }
+   ],
+   "audit": {
+    "ok": 5,
+    "wrong": 0,
+    "unverifiable": 1
+   }
+  },
+  {
+   "agent_id": "burry",
+   "status": "eligible",
+   "scored": 8,
+   "avg": 0.55,
+   "excess": 0.09,
+   "beat": 4,
+   "one_line": "실제 종목은 3승 2패였으나 전날 밤 해외 가격으로 한국 지수 방향을 추측한 관망·확률 판단이 초과를 깎았다.",
+   "signals": [
+    {
+     "summary": "전날 밤 해외 가격으로 오늘 한국 지수 방향을 추정해 판단에 사용",
+     "n": 3
+    },
+    {
+     "summary": "직전 5거래일·반등일 상대 약세 미점검",
+     "n": 3
+    }
+   ],
+   "audit": {
+    "ok": 5,
+    "wrong": 0,
+    "unverifiable": 2
+   }
+  },
+  {
+   "agent_id": "lynch",
+   "status": "eligible",
+   "scored": 4,
+   "avg": 0.45,
+   "excess": -0.03,
+   "beat": 2,
+   "one_line": "네 카드 모두 하루 근거가 지수·업종 방향이었고, 이긴 두 건도 카드 논리와 다른 이유로 이겼다.",
+   "signals": [
+    {
+     "summary": "근거가 지수·업종 방향인데 p_beat를 0.50 위에 둠",
+     "n": 3
+    },
+    {
+     "summary": "카드 잠금 뒤에야 확인 가능한 뒤집기 조건",
+     "n": 3
+    },
+    {
+     "summary": "직전 5거래일 지수 대비 숫자 미기재",
+     "n": 3
+    }
+   ],
+   "audit": {
+    "ok": 2,
+    "wrong": 1,
+    "unverifiable": 0
+   }
+  },
+  {
+   "agent_id": "momentum",
+   "status": "eligible",
+   "scored": 7,
+   "avg": 0.55,
+   "excess": -0.3,
+   "beat": 2,
+   "one_line": "지수 상승일 1승 5패, 하락일 전승으로 모두 표시하지 않은 저베타 '지수 하락 내기'였고, 확인하지 않은 방향 시나리오로 확률을 움직였다.",
+   "signals": [
+    {
+     "summary": "직전 복기 점검 줄 미적용",
+     "n": 8
+    },
+    {
+     "summary": "상승일 우위 30% 미만 후보에 '지수 방향 내기' 미표시",
+     "n": 5
+    },
+    {
+     "summary": "미확인 전언·약한 표본으로 p_beat 상향",
+     "n": 3
+    }
+   ],
+   "audit": {
+    "ok": 2,
+    "wrong": 1,
+    "unverifiable": 0
+   }
+  },
+  {
+   "agent_id": "wood",
+   "status": "eligible",
+   "scored": 8,
+   "avg": 0.23,
+   "excess": -0.24,
+   "beat": 2,
+   "one_line": "회사 고유 공시가 있던 대한전선만 이겼고, 간접 파급·예정 사건에 0.55~0.60을 준 세 카드가 모두 졌다.",
+   "signals": [
+    {
+     "summary": "간접 파급·예정 사건에 기준선 위 확률",
+     "n": 3
+    },
+    {
+     "summary": "직전 2~5거래일 누적 수익률 미기재",
+     "n": 2
+    },
+    {
+     "summary": "직전 복기 '바꿀 점' 적용 미기재",
+     "n": 4
+    }
+   ],
+   "audit": {
+    "ok": 3,
+    "wrong": 0,
+    "unverifiable": 2
+   }
+  }
+ ]
+}
