@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-28T08:37:17+09:00",
+ "generated_at": "2026-12-28T08:41:39+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -19396,7 +19396,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "현금창출과 부채 부담을 비교했지만 안전마진과 당일 촉매가 확인되지 않아 관망합니다.",
    "watch": true
   },
   {
@@ -19414,7 +19414,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "현금창출과 신규 자본효율의 차이를 확인할 근거가 부족해 관망합니다.",
    "watch": true
   },
   {
@@ -19432,7 +19432,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "확인된 실적 성장과 반복 고객 수주를 선호하되 단기 촉매는 미확인입니다.",
    "watch": false
   },
   {
@@ -19450,7 +19450,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "사업 방어와 수익성 개선 신호가 있지만 당일 우위 근거가 부족해 관망합니다.",
    "watch": true
   },
   {
@@ -19468,7 +19468,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "의료비와 특허 만료 위험을 비교했지만 악재 반영 여부가 불명확해 관망합니다.",
    "watch": true
   },
   {
@@ -19486,7 +19486,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "금융지주 배당 지속성과 자본 완충을 비교했지만 당일 촉매가 미확인이라 관망합니다.",
    "watch": true
   },
   {
@@ -19504,7 +19504,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "배당 여력의 단순 비교는 긍정적이나 지속성과 당일 우위가 미확인이라 관망합니다.",
    "watch": true
   },
   {
@@ -19522,7 +19522,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "실적 발표 전 기대치와 실제 기대차를 확인하지 못해 관망합니다.",
    "watch": true
   },
   {
