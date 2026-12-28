@@ -36,8 +36,9 @@
     {
       "stage": "원본 공개",
       "start": "2026-12-29T08:30:22+09:00",
-      "end": null,
-      "note": "sha256 일치 확인 뒤 바로 push"
+      "end": "2026-12-29T08:30:47+09:00",
+      "note": "sha256 일치 확인 뒤 바로 push",
+      "receipt": "accepted"
     }
   ],
   "notes": [
@@ -51,5 +52,10 @@
     "관망 2건(미래광 US, 삐딱이 US), 미래광 KR은 이번 주 실제 추천 0건+남은 개장일 1일이라 관망 불가",
     "캘린더 새 검색 안 함"
   ],
-  "reveal_receipt": null
+  "reveal_receipt": {
+    "status": "accepted",
+    "pushed_at": "2026-12-29T08:30:47+09:00",
+    "commit": "3076e6aeceacd800298752362ceef5bae5071267",
+    "checked_at": "2026-12-29T08:31:22+09:00"
+  }
 }
