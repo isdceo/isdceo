@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T08:39:31+09:00",
+ "generated_at": "2026-12-29T08:53:23+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -19808,7 +19808,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "현금흐름의 반복성과 안전마진을 확인하지 못해 관망합니다.",
    "watch": true
   },
   {
@@ -19826,7 +19826,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "증분자본 수익률과 보증 위험이 불명확해 관망합니다.",
    "watch": true
   },
   {
@@ -19844,7 +19844,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "성장 가능성은 있으나 새 촉매가 확인되지 않아 관망합니다.",
    "watch": true
   },
   {
@@ -19862,7 +19862,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "자사주 취득 집행 신뢰가 상대 강세로 이어질 가능성을 봅니다.",
    "watch": false
   },
   {
@@ -19880,7 +19880,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "수요와 수익성 회복 가능성을 보되 할인 마진 위험을 경계합니다.",
    "watch": false
   },
   {
@@ -19898,7 +19898,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "이익과 규제자본·배당 지속성을 비교해 방어 가능성을 봅니다.",
    "watch": false
   },
   {
@@ -19916,7 +19916,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "배당 여력은 보이나 기간 차이와 단기 촉매 부족으로 관망합니다.",
    "watch": true
   },
   {
@@ -19934,7 +19934,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "HBM4E 양산 진전은 긍정적이나 기대 상향은 미확인입니다.",
    "watch": false
   },
   {
