@@ -74,5 +74,21 @@
   "collar": "shirt",
   "team": "s",
   "nickname": "완충"
+ },
+ {
+  "name": "uigyeori",
+  "skin": "brown",
+  "hair": "curly",
+  "hairc": "#2e2528",
+  "hat": "beanie",
+  "hatc": "#694e77",
+  "brows": "up",
+  "nose": "long",
+  "mouth": "grin",
+  "glasses": "square",
+  "outfit": "#28595c",
+  "collar": "hood",
+  "team": "s",
+  "nickname": "의결이"
  }
 ]

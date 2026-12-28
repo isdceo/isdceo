@@ -142,6 +142,15 @@
       "nickname": "완충",
       "avatar": "wanchung",
       "tagline": "현금과 만기를 맞춰 재조달 위험을 확인"
+    },
+    {
+      "id": "s12",
+      "label": "주주권리검증형",
+      "style_ref": "공개된 기업행동 공시와 주주권리 분석 원칙 참고",
+      "version": 1,
+      "nickname": "의결이",
+      "avatar": "uigyeori",
+      "tagline": "공시에서 주주 권리와 조건을 확인"
     }
   ]
 }
