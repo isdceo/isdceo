@@ -36,8 +36,9 @@
     {
       "stage": "원본 공개",
       "start": "2026-12-30T08:30:30+09:00",
-      "end": null,
-      "note": "sha256 일치 확인 뒤 바로 push"
+      "end": "2026-12-30T08:30:50+09:00",
+      "note": "sha256 일치 확인 뒤 바로 push",
+      "receipt": "accepted"
     }
   ],
   "notes": [
@@ -51,5 +52,10 @@
     "관망 0건, 미래광은 KR·US 모두 관망 불가",
     "캘린더 새 검색 안 함, 한국 올해 마지막 거래일"
   ],
-  "reveal_receipt": null
+  "reveal_receipt": {
+    "status": "accepted",
+    "pushed_at": "2026-12-30T08:30:50+09:00",
+    "commit": "130c56ddf1b09a820a4be91b28f292c57ca74931",
+    "checked_at": "2026-12-30T08:31:41+09:00"
+  }
 }
