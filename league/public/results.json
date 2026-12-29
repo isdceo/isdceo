@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T08:43:33+09:00",
+ "generated_at": "2026-12-30T08:52:03+09:00",
  "rules": {
   "embargo": "각 라운드 마감(08:30 KST)이 지난 뒤, 지문을 낸 두 팀의 원본이 모두 접수됐거나 원본 공개 마감(12:00)이 지난 뒤에만 그 라운드 종목·점수를 싣는다(동시 공개)",
   "prices": "원 가격(종가·배당 금액)은 싣지 않고 점수(%)만 싣는다",
@@ -20220,7 +20220,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "현금창출과 단기부채 대응 여력을 상대 선호하되 당일 촉매는 미확인.",
    "watch": false
   },
   {
@@ -20238,7 +20238,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "현금흐름과 실제 순주식수 감소를 중시하되 증분 ROIC 우위는 미확인.",
    "watch": false
   },
   {
@@ -20256,7 +20256,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "신규 제품군 매출과 상업화 진행을 선호하되 허가·임상 신청은 매출과 구분.",
    "watch": false
   },
   {
@@ -20274,7 +20274,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "영업이익 유지와 자사주 취득 결정에 주목하되 실제 매입은 아직 예정.",
    "watch": false
   },
   {
@@ -20292,7 +20292,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "두 후보의 이익 감소와 당일 우위 근거 부족으로 관망.",
    "watch": true
   },
   {
@@ -20310,7 +20310,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "자본비율 개선 및 자사주 취득 결정의 환원 신호, 배당·매입 실현은 미확인.",
    "watch": false
   },
   {
@@ -20328,7 +20328,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "반복 영업현금 기반 배당 커버리지와 사업 방어력을 상대 선호.",
    "watch": false
   },
   {
@@ -20346,7 +20346,7 @@
    "score_price_only": null,
    "score_excess": null,
    "reason": "",
-   "line": "",
+   "line": "11월 매출 회복·수주 증가를 중시하되 시장 기대 초과 여부는 미확인.",
    "watch": false
   },
   {
