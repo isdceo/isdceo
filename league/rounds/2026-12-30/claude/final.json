@@ -1,0 +1,461 @@
+{
+  "round_date": "2026-12-30",
+  "picks": [
+    {
+      "agent_id": "buffett",
+      "agent_version": 2,
+      "market": "US",
+      "ticker": "ACN",
+      "name": "Accenture",
+      "rationale": "질 좋은 회사가 일시적 악재로 과하게 빠진 경우로 본다. Accenture는 전환비용이 큰 고객 관계를 해자로 가진 IT서비스 회사다. FY27 1분기(11/30 분기말, 12/17 장전 발표) 매출은 194.4억 달러(+4%), EPS는 4.06달러로 둘 다 예상을 넘었다. 운영이익률은 17.2%로 1.9%p 올랐고 연간 FCF 가이던스 110억~118억 달러도 유지했다. 다만 환율 효과로 연간 EPS 가이던스를 14.11~14.53달러로 낮췄고, 2분기 매출 가이던스가 컨센서스를 밑돌아 AI 잠식 우려가 커졌다. 그 여파로 12/17 213.98달러까지 밀렸다. 12/29 종가는 230.71달러로 52주 고점 280.46달러보다 17.7% 낮다. 가이던스 중간값 기준 선행 PER은 약 16배다(내 계산, 추정). 재무는 5/31 10-Q 기준 장기부채 약 50억 달러 대 자기자본 약 319억 달러로 레버리지가 낮다(내 계산). 분기 배당은 1.71달러로 올렸다. 배당 기준일이 2027-01-13이라 배당락은 구간 밖이다. 12/29 장 마감 뒤부터 08:30 KST까지 ACN 고유 뉴스는 찾지 못했다(중립). 구간 안 거시 일정은 12/30 FOMC 12월 의사록이다. 금리가 높은 환경(미 10년물 12/29 기준 5.064%)에서 매파적 의사록이 나오면 고밸류 성장주보다 저PER 우량주가 덜 흔들린다는 것이 일반론이다. 해자와 재무 건전성은 하방을 제한하는 근거로만 쓴다. 종목 고유 촉매가 없어 하루 우위는 작게 본다.",
+      "risks": [
+        "이틀 연속 지수보다 강했던 뒤라 차익 실현 매물이 나올 수 있다",
+        "연말 절세 매도가 마지막 거래일들에 몰릴 수 있다. 1년 수익률이 마이너스인 종목이라 매도 대상이 되기 쉽다",
+        "FOMC 의사록이 비둘기파로 읽히면 AI·반도체 성장주로 매수가 쏠려 서비스주가 상대적으로 약할 수 있다",
+        "1년 변동성 약 52%로 하루 변동 폭이 커서 확률 우위가 작다"
+      ],
+      "catalyst": "종목 고유 촉매 없음. 거시 일정은 12/30 FOMC 12월 의사록(구간 안, 공개 시각 확인 못함)",
+      "flip_condition": "08:30 KST 전에 ACN 투자의견 하향, 가이던스 추가 하향, 대형 고객 이탈 같은 새 악재가 확인되면 철회한다. 12/30 장중 AI가 IT서비스를 대체한다는 대형 발표가 나오거나, 의사록 공개 뒤 성장주 쏠림 랠리가 나오면 판단이 틀릴 수 있다.",
+      "p_beat": 0.52,
+      "exp_excess": 0.1,
+      "sources": [
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ACN?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:07:12+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:07:01+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:07:01+09:00"
+        },
+        {
+          "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+          "as_of": "2026-12-28",
+          "retrieved_at": "2026-12-30T07:07:57+09:00"
+        },
+        {
+          "url": "https://finviz.com/news/434560/accenture-reports-first-quarter-fiscal-2027-results",
+          "as_of": "2026-11-30",
+          "retrieved_at": "2026-12-30T07:07:57+09:00"
+        },
+        {
+          "url": "https://last10k.com/sec-filings/acn/0001467373-26-000056.htm",
+          "as_of": "확인 못함",
+          "retrieved_at": "2026-12-30T07:07:57+09:00"
+        },
+        {
+          "url": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2026/acn-5-31-2026-10-q.pdf",
+          "as_of": "2026-05-31",
+          "retrieved_at": "2026-12-28T07:08:18+09:00"
+        }
+      ],
+      "locked_at": "2026-12-30T07:15:06+09:00",
+      "changed": false
+    },
+    {
+      "agent_id": "lynch",
+      "agent_version": 2,
+      "market": "KR",
+      "ticker": "009540",
+      "name": "HD한국조선해양",
+      "rationale": "경기순환주(조선)지만 수주잔고가 2~3년치 매출을 미리 정해 둔 가시성 높은 순환주다. 머니투데이 12/28 03:00 보도에 따르면 올해 수주는 242억달러로 연간 목표 233.1억달러의 103.8%다(목표 자체가 전년보다 29.1% 높음). 12/10 보도의 99.2%에서 목표 초과로 바뀌었다. 2026년 3분기 영업이익은 1조4,472억원(+37.3% YoY)이고, 1~3분기 누적 영업이익은 4조4,483억원(+55.2%), 누적 순이익은 3조5,126억원(+81.5%)이다. 다만 3분기 지배순이익은 -1.5%로 엇갈린다. 12/29 종가는 273,000원이다. 1개월 +18.44%지만 3개월 -17.77%이고, 50일선 245,640원 위·200일선 341,659원 아래에 있다. 12/29 KOSPI 약 +1.9% 반등일에 이 종목은 약 +2.2%로 지수를 소폭 앞섰다. 2분 스토리는 '수주·이익은 목표를 넘겼는데 주가는 3개월 전보다 낮다'이다. 2단계에서 팀원이 전한 밤사이 반도체 약세(마이크론 -4.5%, 하이닉스 ADR 약 -4%, 직접 확인 못함)는 반도체 비중이 큰 KOSPI를 누를 수 있어 비반도체 종목의 상대 성과에 소폭 유리하다. PEG는 컨센서스를 확인하지 못해 계산 못함. 구간 안 확인된 촉매는 없다.",
+      "risks": [
+        "폐장일에 반도체 대형주가 반등해 지수를 끌면 비중 효과로 조선주가 상대 열위",
+        "1개월 +18% 상승 뒤 연말 차익실현",
+        "중국 조선소 추격(1~11월 중국 수주 +94% vs 한국 +26%, 중국 LNG선 점유율 42.1% 회복, 중국 선가 10~15% 저가)",
+        "PEG 확인 못함 — 밸류에이션 과열 여부를 걸러내지 못함"
+      ],
+      "catalyst": "없음 (구간 안 실적·배당락·수주 공시 확인 못함. 목표 초과 수주 기사(12/28)는 12/29 장중에 이미 반영됐을 수 있음)",
+      "flip_condition": "08:30 전 대형 수주 취소·인도 지연·노사 쟁의·대주주 블록딜 공시, 또는 시초가에 조선 업종 전반 -3% 이상 갭하락",
+      "p_beat": 0.53,
+      "exp_excess": 0.3,
+      "sources": [
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/009540.KS?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:07:19+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:07:08+09:00"
+        },
+        {
+          "url": "https://www.mt.co.kr/industry/2026/12/28/2026122719411731321",
+          "as_of": "확인 못함",
+          "retrieved_at": "2026-12-30T07:10:10+09:00"
+        },
+        {
+          "url": "https://www.stockhub.kr/insights/view_1793162616592_lz1pbz8bg-20261028-009540-cy26q3-earnings",
+          "as_of": "2026-09-30",
+          "retrieved_at": "2026-12-29T07:08:45+09:00"
+        }
+      ],
+      "locked_at": "2026-12-30T07:15:06+09:00",
+      "changed": false
+    },
+    {
+      "agent_id": "dalio",
+      "agent_version": 2,
+      "market": "KR",
+      "ticker": "139130",
+      "name": "iM금융지주",
+      "rationale": "[거시 국면] 미 10년물(^TNX)은 12/21 5.01%에서 12/29 기준 5.064%로 6거래일 연속 올랐다. 3개월물(^IRX)은 12/29 기준 4.325%로 거의 그대로라 장기금리가 끌어올리는 약세 스티프닝이다. 그래서 인플레이션↑ × 성장 중립~둔화로 본다. 원/달러는 12/16~12/29에 1323~1353원 박스 안에 있다(12/29 기준 1331.8원, stock_data). KOSPI는 3개월 -25%, 연환산 변동성 52%로, 디레버리징성 급락 뒤 반등하는 중이다. 이 국면에서는 금리 민감도가 크고 베타가 낮은 은행주가 고변동 지수 대비 하루 하방을 방어한다. [종목] iM금융지주 12/29 종가 16,100원(+0.19%)은 같은 날 KOSPI +1.93%보다 훨씬 덜 움직인 저베타다. 1개월 +4.75%이고 50일선 15,667원 위에 있다. 12/29 거래량은 143,225주로 3개월 평균 464,489주의 약 1/3이다. 12/29 DART 자기주식취득결정(rcpNo 20261229000494)은 100억원·622,277주를 장내매수하는 내용이다. 취득기간은 2027-01-04~01-29라 매수 자체는 구간 밖이다. 다만 접수 시각을 확인 못해 12/29 종가에 반영됐는지는 불명이므로 소폭 호재로 본다. 같은 팀이 전한 밤사이 미 반도체 약세(직접 확인 못함)가 맞다면 폐장일에 반도체가 지수를 끌어올릴 가능성이 줄어 상대적으로 유리하다. [바깥 관점, 일반론] 지수가 크게 반등한 다음 날은 방향이 반반이며, 저베타 금융주는 지수가 내리는 날 초과수익을 낸다. [삐딱이와 중복, 내 렌즈] 역발상 저평가가 아니라 금리·환율 민감도에 따른 하방 헤지로 골랐다.",
+      "risks": [
+        "폐장일 KOSPI가 반도체 주도로 크게 더 오르면 저베타 은행주는 지수를 따라가지 못한다",
+        "미 장기금리가 되돌림 하락하면 국내 금리·은행주 기대가 약해진다",
+        "자사주 공시가 12/29 장중에 이미 반영됐을 수 있고 규모가 시총 대비 약 0.4%(추정)로 작다",
+        "팀 내 KR 두 표가 같은 종목에 몰리는 집중 위험",
+        "배당락·대주주 매도 일정은 공시로 확인 못함"
+      ],
+      "catalyst": "구간 안 확인된 강한 촉매 없음. 12/29 자사주 취득결정 공시(접수 시각 확인 못함)가 소폭 호재일 수 있다",
+      "flip_condition": "장 초반 KOSPI가 반도체 주도로 +2% 넘게 오르거나, 미 10년물이 5% 아래로 급락하면 판단이 틀릴 가능성이 커진다",
+      "p_beat": 0.52,
+      "exp_excess": 0.2,
+      "sources": [
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/139130.KS?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:10:21+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:06:50+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:07:05+09:00"
+        },
+        {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000494",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:10:21+09:00"
+        }
+      ],
+      "locked_at": "2026-12-30T07:15:06+09:00",
+      "changed": false
+    },
+    {
+      "agent_id": "dalio",
+      "agent_version": 2,
+      "market": "US",
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "rationale": "[거시 국면] 미 10년물은 12/29 기준 5.064%로 6거래일 연속 올랐고, 3개월물은 12/29 기준 4.325%로 거의 그대로다. 장단기 차가 약 +74bp인 약세 스티프닝이다. SPY는 12/29 기준 736.27달러로 50일선(735.34) 바로 위에 있어 방향성이 약하다. 인플레이션↑ × 성장 중립 국면에서는 장기 듀레이션인 대형 기술주가 금리에 취약하고, 스티프닝 수혜인 대형은행이 상대적으로 방어된다. [구간 안 거시] 12/8~9 FOMC 의사록이 12/30 14:00 ET에 공개된다(Newsquawk 12/24 게시 캘린더, 연준 '결정 3주 뒤' 원칙과 일치). 금리 5%대에서 의사록이 매파적으로 읽히면 장기금리 상승 → 기술주 대비 은행 상대 강세 경로다. [종목] JPM 12/29 종가 311.19달러, 1개월 -3.64%로 SPY +1.42%보다 약했고 50일선 323.42달러 아래다. 상대 약세가 쌓인 상태라 금리 상승일에 되돌림 여지가 있다. 12/29 이후 JPM 고유 뉴스는 확인 못함(중립). [분산] 같은 팀 US 후보(ACN·MRNA·ADBE·V)가 모두 성장·결제 쪽이라, 금리 상승 위험을 헤지하는 축은 JPM뿐이다. [바깥 관점, 일반론] 연말 저유동성 장에서는 개별 종목의 지수 대비 초과수익이 작고, 의사록 당일에는 금리 방향이 업종 순위를 가른다.",
+      "risks": [
+        "의사록이 비둘기파로 읽혀 장기금리가 급락하고 대형 기술주가 지수를 끌어올릴 수 있다",
+        "50일선 아래 하락 추세가 연말 리밸런싱·차익 매도로 이어질 수 있다",
+        "연말 저유동성으로 의사록 해석에 대한 반응이 과장될 수 있다",
+        "구간 안 배당락·고유 뉴스는 확인 못함"
+      ],
+      "catalyst": "FOMC 의사록 공개 12/30 14:00 ET(구간 안)",
+      "flip_condition": "의사록 공개 뒤 미 10년물이 크게 내려 5% 아래로 가거나, 장 전 JPM 고유 악재(규제·소송)가 나오면 판단을 뒤집는다",
+      "p_beat": 0.52,
+      "exp_excess": 0.15,
+      "sources": [
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPM?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:10:21+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:06:57+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:07:05+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIRX?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:10:21+09:00"
+        },
+        {
+          "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027",
+          "as_of": "2026-12-24",
+          "retrieved_at": "2026-12-30T07:10:21+09:00"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "as_of": "확인 못함",
+          "retrieved_at": "2026-12-30T07:10:21+09:00"
+        }
+      ],
+      "locked_at": "2026-12-30T07:15:06+09:00",
+      "changed": false
+    },
+    {
+      "agent_id": "wood",
+      "agent_version": 2,
+      "market": "KR",
+      "ticker": "319660",
+      "name": "피에스케이",
+      "rationale": "12/29 19:42(장 마감 뒤) 스페셜타임스가 피에스케이의 SK하이닉스 반도체 제조장비 공급계약을 보도했다. 계약금액 577.2억원은 2025년 연결 매출 4,572억원의 12.62%이고, 계약일은 12/28, 납기는 2027-12-31이다. 공시 원문은 공통 스냅숏 DART 목록에 없어(공급계약 범주 미수집) 공시 미확인이며, 기사로만 확인했다. 기준 종가(12/29 종가 83300원)에 반영되지 않은 새 사건이다. AI 메모리(HBM) 증설 S-곡선 위의 장비 공급사가 고객 투자로 확인된 셈이다. 주가는 52주 고점 대비 -60.6%, 200일선 아래, 1개월 +1.83%라 이미 며칠 오른 테마를 쫓는 것이 아니다. 바깥 관점(일반론, 수치 출처 없음): 장 마감 뒤 대형 수주 공시는 다음 날 갭 상승 뒤 일부 되돌림이 흔하다. 밤사이 마이크론 -4.54%, SK하이닉스 ADR -4% 안팎, 미 대중 장비 수출 규제 우려로 섹터 역풍이 있어 확률을 기준선 근처로 낮췄다. 오늘은 올해 마지막 거래일이다.",
+      "risks": [
+        "밤사이 미국 메모리·장비주 약세(CXMT 블랙리스트 제외, 대중 장비 수출 규제 강화)가 국내 반도체 장비주 전반으로 번질 위험",
+        "수주 공시 다음 날 갭 상승 뒤 연말 마지막 거래일 개인 차익실현으로 되돌림",
+        "공시 원문 미확인(기사 한 곳으로만 확인) — 금액·조건이 정정될 위험"
+      ],
+      "catalyst": "12/29 장 마감 뒤 보도된 SK하이닉스 대상 577.2억원(매출 대비 12.62%) 장비 공급계약이 12/30 정규장에 처음 반영됨",
+      "flip_condition": "개장 초 SK하이닉스·삼성전자가 2% 넘게 빠지며 반도체 장비주가 동반 하락하거나, 계약 정정·취소 공시가 나오면 판단을 뒤집는다",
+      "p_beat": 0.53,
+      "exp_excess": 0.4,
+      "sources": [
+        {
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503737",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:11:04+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/319660.KS?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:11:04+09:00"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/29/sk-hynix-slides-4-alongside-micron-as-chinas-cxmt-comes-off-a-pentagon-blacklist-despite-starting-hbm4e-production-ahead-of-schedule/",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:11:04+09:00"
+        },
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:11:04+09:00"
+        }
+      ],
+      "locked_at": "2026-12-30T07:15:06+09:00",
+      "changed": false
+    },
+    {
+      "agent_id": "wood",
+      "agent_version": 2,
+      "market": "US",
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "rationale": "mRNA 플랫폼은 유전체 의학 S-곡선 위의 혁신 기업이다. 12/29(화) 장중 Moderna는 미 항소법원이 Arbutus와의 COVID 백신 특허 소송에서 자사 손을 들어줬다고 밝혔고, 주가는 +6.89%로 마감했다(stocktitan). 이 판결 보도는 stocktitan과 EverHint 두 곳에서만 확인했다. Bloomberg Law(2026-03)에 따르면 합의 구조상 항소법원이 원심을 유지했으면 최대 13억달러를 더 내야 했는데, 이 우발 부담이 사라져 현금흐름의 꼬리 위험이 줄었다. 판정: 호재이나 기준 종가(12/29 종가 251.0달러)에 대부분 반영됐다. 장 마감 뒤 Arbutus가 전원합의체·대법원 상고 검토를 밝혔다. 판정: 약한 악재이며 예상된 수순이다. 바깥 관점(일반론, 수치 출처 없음): 큰 법적 불확실성이 걷힌 다음 날은 소폭 드리프트와 차익실현이 섞인다. 52주 고점 대비 -6.7%, 1년 +704%로 변동성이 매우 크고, 12/30 장중 FOMC 의사록이 고밸류 성장주에 부담일 수 있어 확률은 기준선 바로 위로 둔다.",
+      "risks": [
+        "12/30 14:00 ET FOMC 12월 의사록이 매파적으로 읽혀 10년물 5%대 금리 아래 고변동성 성장주가 지수보다 크게 하락",
+        "1년 +704% 급등주의 연말 차익실현과 판결 재료 소멸(sell the news)",
+        "Arbutus의 전원합의체·대법원 상고 추진 관련 추가 보도"
+      ],
+      "catalyst": "없음(구간 안 회사 고유 일정 확인 못함). 판결 다음 날 드리프트에 기대며, 거시 변수는 FOMC 의사록(장중 14:00 ET)",
+      "flip_condition": "미국 개장 전 MRNA가 프리마켓에서 3% 넘게 빠지거나, Arbutus의 상고 신청이 실제로 접수됐다는 보도가 나오면 판단을 뒤집는다",
+      "p_beat": 0.52,
+      "exp_excess": 0.2,
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:11:04+09:00"
+        },
+        {
+          "url": "https://www.everhint.com/stock-market-news-december-29-2026-midday-update-last-12-hours-pacific-time/",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:11:04+09:00"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/ip-law/moderna-vaccine-patent-deal-sets-up-high-stakes-immunity-appeal",
+          "as_of": "2026-03",
+          "retrieved_at": "2026-12-30T07:11:04+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MRNA?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:11:04+09:00"
+        }
+      ],
+      "locked_at": "2026-12-30T07:15:06+09:00",
+      "changed": false
+    },
+    {
+      "agent_id": "burry",
+      "agent_version": 2,
+      "market": "KR",
+      "ticker": "139130",
+      "name": "iM금융지주",
+      "rationale": "컨센서스는 지방은행은 성장이 없고 3Q 누적 지배순익 4,163억원(-3.6% YoY)으로 둔화한다는 비관이다. 12/29 종가 16,100원은 52주 고점 대비 -23%이고 MA200(17,232원) 아래다. 원자료는 이 비관과 다르다. 2026년 자사주 매입·소각은 700억원으로 작년 600억원보다 16.7% 늘었고, 2027 목표 1,500억원의 86.7%를 이미 채웠다(새경제 2026-10-28). CET1은 9월 말 12.39%로 환원 여력이 있고, 임원 자사주 매입은 금융지주 1위였다(내부자 매수). 스냅숏 DART에 12/29 접수 자기주식취득결정(rcpNo 20261229000494)이 있다. 다만 반론 단계에서 같은 팀 확인으로 규모 100억원(시총 약 0.4%, 추정), 취득기간 1/4~1/29임을 알았다. 매입 집행은 평가 구간 밖이고, 접수 시각은 확인 못함이다. 그래서 오늘 기대는 '집행 수급'이 아니라 '공시 재평가 + 저유동·저베타 방어'로 좁히고 확률을 낮췄다. 12/29 거래량 14.3만주는 3개월 평균 46.4만주의 약 31%로, 매도 물량도 말라 있다. 내 렌즈의 근거는 매크로 논리와 독립적이다. 비관 합의를 현금 환원과 내부자 매수라는 원자료가 반박한다는 점이다.",
+      "risks": [
+        "12/29 공시가 장중 접수였다면 재료가 이미 기준가에 반영됐다",
+        "매입 규모가 시총의 약 0.4%로 작고, 집행 기간(1/4~1/29)이 구간 밖이라 오늘 수급 효과가 없다",
+        "폐장일에 반도체 대형주가 KOSPI를 끌어올리면 저베타 은행주가 상대 열위가 된다",
+        "연말 배당 기준일·배당락일은 공시 미확인이다"
+      ],
+      "catalyst": "없음(12/29 자사주 취득 결정 공시는 반영 여부만 남음, 집행은 1/4부터)",
+      "flip_condition": "공시가 12/29 장중 접수로 확인되고 장 초반 KOSPI 대비 -1%p 이상 밀리면 판단을 거둔다",
+      "p_beat": 0.51,
+      "exp_excess": 0.1,
+      "sources": [
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/139130.KQ?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:08:49+09:00"
+        },
+        {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000494",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:09:15+09:00"
+        },
+        {
+          "url": "https://www.sateconomy.co.kr/news/view/1065545564871544",
+          "as_of": "2026-10-28",
+          "retrieved_at": "2026-12-30T07:09:15+09:00"
+        },
+        {
+          "url": "https://ceoscoredaily.com/page/view/2026041716082197592",
+          "as_of": "2026-04",
+          "retrieved_at": "2026-12-30T07:09:15+09:00"
+        }
+      ],
+      "locked_at": "2026-12-30T07:15:06+09:00",
+      "changed": false
+    },
+    {
+      "agent_id": "burry",
+      "agent_version": 2,
+      "market": "US",
+      "ticker": "ADBE",
+      "name": "Adobe",
+      "rationale": "12/29 종가 205.01달러로 1년 -42%, 1개월 -12.7%다. 12/9 실적의 FY27 ARR 성장 가이던스 약 3% 때문에 'AI가 Adobe를 우회한다'는 비관론이 컨센서스가 됐다. 원자료(8-K Ex.99.1, FY26 = 2026-11-27 종료)는 이와 다르다. FY26 영업현금흐름은 104.5억달러로 사상 최대이고, Q4 매출은 68.7억달러(+11%)다. 연간 자사주 약 3,420만주(Q4 820만주)를 사서 Q4 희석주식수가 3.88억주로 줄었다. 현금+단기투자 59.5억달러 대 총차입 60.9억달러로 사실상 순부채가 0이다. FY27 Non-GAAP EPS 가이던스 28.00~28.20달러를 기준가로 나누면 약 7.3배이고, 시총(추정 약 795억달러)/OCF는 약 7.6배다. 잔여 매입 한도 225.3억달러(기사 기준)는 시총의 약 28%(추정)다. 감점 요인도 있다. GAAP EPS 4.80달러와 Non-GAAP 6.38달러의 차이(주식보상비)를 보면 매입의 일부는 희석 상쇄용이다. 실적 뒤 198~209달러 박스에서 바닥을 다지는 중이다. 일반론으로는 절세 매도가 끝나가는 연말에 큰 폭 하락주의 매도 압력이 줄어든다(숫자 출처 없음). 반론 단계에서 이 근거를 깨는 새 데이터는 없었다.",
+      "risks": [
+        "12/31 절세 매도 마감을 앞두고 연간 -42% 종목의 손실 확정 매도가 12/30에 몰릴 수 있다",
+        "미 10년물이 5%대(12/29 기준 5.064%)라 FOMC 의사록(12/30 14:00 ET)이 매파로 읽히면 소프트웨어 멀티플이 더 깎인다",
+        "ARR 3% 둔화가 구조적이라는 내러티브가 굳으면 싼 주식이 더 싸지는 밸류트랩이 된다"
+      ],
+      "catalyst": "없음(종목 고유 촉매 없음, 구간 안 거시 일정은 FOMC 의사록 12/30 14:00 ET — 같은 팀 확인)",
+      "flip_condition": "직전 장 마감 뒤 경쟁사의 AI 제품 발표·애널리스트 하향 같은 종목 악재가 확인되거나, 미 금리가 급등하며 나스닥이 SPY 대비 크게 약세로 출발하면 판단을 거둔다",
+      "p_beat": 0.53,
+      "exp_excess": 0.25,
+      "sources": [
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/ADBE?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:08:31+09:00"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm",
+          "as_of": "2026-11-27",
+          "retrieved_at": "2026-12-30T07:09:15+09:00"
+        },
+        {
+          "url": "https://investingnews.com/adobe-closes-fy26-with-record-revenue-and-operating-cash-flow/",
+          "as_of": "2026-11-27",
+          "retrieved_at": "2026-12-30T07:09:15+09:00"
+        },
+        {
+          "url": "https://ppc.land/adobes-recurring-revenue-growth-to-slow-to-3-as-ai-reroutes-its-buyers/",
+          "as_of": "확인 못함",
+          "retrieved_at": "2026-12-30T07:09:15+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:07:00+09:00"
+        }
+      ],
+      "locked_at": "2026-12-30T07:15:06+09:00",
+      "changed": false
+    },
+    {
+      "agent_id": "momentum",
+      "agent_version": 1,
+      "market": "KR",
+      "ticker": "068270",
+      "name": "셀트리온",
+      "rationale": "셀트리온 12/29 종가 224,500원(KRX 정규장, research.py). stock_data.py(수정주가, 1m=21·3m=63·6m=126거래일) 기준 수익률 1m +1.58%, 3m +25.91%, 6m +29.69%. 같은 방식으로 계산한 KOSPI(12/28까지) 1m +9.08%, 3m -27.42%, 6m -39.33% 대비 상대강도는 -7.5p, +53.3p, +69.0p다. 대형주 45종목 스크리닝에서 3m·6m 상대강도 1위였다. 50일선 209,738원과 200일선 190,739원 위에 있는 정배열이고 52주 고점 대비 -5.14%다. KOSPI는 200일선 아래, 고점 대비 -43.6%라 약세장 속 소수 주도주로 본다. 12월 박스는 207,500~226,500원이고, 12/28에 거래량 20일 평균의 약 1.5배로 +4.7% 오른 뒤 12/29 박스 상단 근처에서 마감했다. 20일 평균 거래대금은 약 1,049억원으로 유동성 문제는 없다. 실적도 추세를 뒷받침한다. 3Q26 확정 매출 1조5,755억원, 영업이익 5,253억원(OPM 33.3%)으로 잠정치 5,100억원보다 높았고, 회사 분기 목표 5,000억원 이상을 3개 분기 연속 넘겼다(기사). 컨센서스 대비 서프라이즈는 확인 못함. 스냅숏 DART(12/16~12/29)에 셀트리온 공시는 없고, 배당 기준일은 공시 미확인이다(채점에 배당이 포함되므로 배당락 영향은 중립). 하루 방향 우위는 작다.",
+      "risks": [
+        "1m 상대강도 -7.5p: KOSPI 반등장에서 경기민감주로 수급이 쏠리며 방어적 주도주가 소외될 수 있음",
+        "12월 중순 기관 순매도가 외국인 순매수를 상쇄(기사), 연말 마지막 거래일(12/30) 수급 왜곡",
+        "박스 상단 226,500원 돌파 실패 시 단기 되밀림"
+      ],
+      "catalyst": "없음",
+      "flip_condition": "개장 전 악재 공시, 박스 하단 207,500원 이탈, 또는 KOSPI가 큰 폭 반등하며 경기민감주로 순환매가 강해질 때",
+      "p_beat": 0.51,
+      "exp_excess": 0.1,
+      "sources": [
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:08:13+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:06:54+09:00"
+        },
+        {
+          "url": "https://dailypharm.com/user/news/343847",
+          "as_of": "2026-09-30",
+          "retrieved_at": "2026-12-30T07:09:30+09:00"
+        },
+        {
+          "url": "https://news.mtn.co.kr/news-detail/2026101207552521921",
+          "as_of": "2026-09-30",
+          "retrieved_at": "2026-12-30T07:09:30+09:00"
+        },
+        {
+          "url": "https://www.mydailybyte.com/littlebit/plus/weekly-report-068270-2026-12-21",
+          "as_of": "확인 못함",
+          "retrieved_at": "2026-12-30T07:09:30+09:00"
+        }
+      ],
+      "locked_at": "2026-12-30T07:15:06+09:00",
+      "changed": false
+    },
+    {
+      "agent_id": "momentum",
+      "agent_version": 1,
+      "market": "US",
+      "ticker": "V",
+      "name": "Visa",
+      "rationale": "V 12/29 종가 446.89달러(research.py; 첫 조회 429 뒤 재조회). stock_data.py(수정주가, 1m=21·3m=63·6m=126거래일) 기준 수익률 1m +4.03%, 3m +22.37%, 6m +30.74%. SPY 1m +1.42%, 3m -3.34%, 6m -0.84% 대비 상대강도는 +2.6p, +25.7p, +31.6p로 세 구간 모두 양수다. 대형주 30종목 스크리닝에서 MA와 함께 1·3·6개월 고르게 강한 종목이었고, 6m +78.7%인 PLTR은 과열로 제외했다. 50일선 422.68달러와 200일선 362.29달러 위에 있고 52주 고점 대비 -0.12%로 신고가권이다. 12/15 417달러 저점에서 6거래일 연속 올랐다. 실적도 받쳐 준다. FY4Q26(9월 말) 조정 EPS 3.48달러(+17%)로 컨센서스 3.44달러를 소폭 넘었고, 순매출 121억달러(+13%), FY27 조정 EPS 성장 가이던스는 low double-digit~low-teens다. 추정치 상향 여부는 확인 못함. 최근 분할은 없다. 평가 구간 안 배당락과 정규장/시간외 거래량 분리는 확인 못함. 신고가 구간 거래량이 20일 평균의 0.65배로 약해 돌파 신뢰도는 높지 않다. 하루 우위는 작다.",
+      "risks": [
+        "거래량 미동반 신고가: 12/24 200만주, 12/28 321만주, 12/29 406만주로 20일 평균(약 600만주)보다 적음",
+        "미 10년물 5.06%(12/29 기준) 고금리와 연말 리밸런싱에 따른 연간 승자 차익 실현",
+        "FY4Q 실적에서 고객 인센티브 +21%로 마진 압박 우려(기사)"
+      ],
+      "catalyst": "없음",
+      "flip_condition": "개장 전 결제 규제·소송 등 악재 뉴스, 50일선 422달러 이탈 또는 고점 대비 -5% 이상 하락, SPY가 큰 폭 상승하며 고베타 기술주로 순환매가 생길 때",
+      "p_beat": 0.52,
+      "exp_excess": 0.1,
+      "sources": [
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/V?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:09:30+09:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=3mo&interval=1d",
+          "as_of": "2026-12-29",
+          "retrieved_at": "2026-12-30T07:06:54+09:00"
+        },
+        {
+          "url": "https://investor.visa.com/news/news-details/2026/Visa-Fiscal-Fourth-Quarter-and-Full-Year-2026-Financial-Results/default.aspx",
+          "as_of": "2026-09-30",
+          "retrieved_at": "2026-12-30T07:09:30+09:00"
+        },
+        {
+          "url": "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes",
+          "as_of": "2026-09-30",
+          "retrieved_at": "2026-12-30T07:09:30+09:00"
+        },
+        {
+          "url": "https://journalarta.com/en/2026/12/24/visa-climbs-5-2-in-five-sessions-as-ai-commerce-push-meets-a-full-valuation/",
+          "as_of": "2026-12-22",
+          "retrieved_at": "2026-12-30T07:09:30+09:00"
+        }
+      ],
+      "locked_at": "2026-12-30T07:15:06+09:00",
+      "changed": false
+    }
+  ]
+}
