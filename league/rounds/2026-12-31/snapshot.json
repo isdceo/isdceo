@@ -1,0 +1,1674 @@
+{
+ "corporate_actions_sources": [
+  "fsc_disclosure"
+ ],
+ "corporate_actions_upcoming": [],
+ "deadline_kst": "2026-12-31T08:30:00+09:00",
+ "disclosures": {
+  "count": 87,
+  "from": "2026-12-17",
+  "items": [
+   {
+    "category": "주요사항",
+    "filer": "대한항공",
+    "name": "대한항공",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217000443",
+    "ticker": "003490",
+    "title": "증권발행실적보고서(합병등)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000443"
+   },
+   {
+    "category": "자사주",
+    "filer": "한샘",
+    "name": "한샘",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217000482",
+    "ticker": "009240",
+    "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000482"
+   },
+   {
+    "category": "자사주",
+    "filer": "SK",
+    "name": "SK",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217000411",
+    "ticker": "034730",
+    "title": "자기주식처분결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000411"
+   },
+   {
+    "category": "주요사항",
+    "filer": "NC",
+    "name": "NC",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217800566",
+    "ticker": "036570",
+    "title": "유상증자결정(종속회사의주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800566"
+   },
+   {
+    "category": "자사주",
+    "filer": "키움증권",
+    "name": "키움증권",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217000343",
+    "ticker": "039490",
+    "title": "주요사항보고서(자기주식취득결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000343"
+   },
+   {
+    "category": "배당",
+    "filer": "키움증권",
+    "name": "키움증권",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217800431",
+    "ticker": "039490",
+    "title": "현금ㆍ현물배당결정",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800431"
+   },
+   {
+    "category": "자사주",
+    "filer": "테크윙",
+    "name": "테크윙",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217000192",
+    "ticker": "089030",
+    "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000192"
+   },
+   {
+    "category": "주요사항",
+    "filer": "네오위즈",
+    "name": "네오위즈",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217000591",
+    "ticker": "095660",
+    "title": "[첨부정정]주요사항보고서(회사합병결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000591"
+   },
+   {
+    "category": "배당",
+    "filer": "BNK금융지주",
+    "name": "BNK금융지주",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217800401",
+    "ticker": "138930",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800401"
+   },
+   {
+    "category": "배당",
+    "filer": "BNK금융지주",
+    "name": "BNK금융지주",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217800413",
+    "ticker": "138930",
+    "title": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800413"
+   },
+   {
+    "category": "배당",
+    "filer": "JB금융지주",
+    "name": "JB금융지주",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217800512",
+    "ticker": "175330",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800512"
+   },
+   {
+    "category": "배당",
+    "filer": "JB금융지주",
+    "name": "JB금융지주",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217800517",
+    "ticker": "175330",
+    "title": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800517"
+   },
+   {
+    "category": "주요사항",
+    "filer": "효성티앤씨",
+    "name": "효성티앤씨",
+    "rcept_dt": "2026-12-17",
+    "rcept_no": "20261217800595",
+    "ticker": "298020",
+    "title": "유상증자결정(종속회사의주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800595"
+   },
+   {
+    "category": "주요사항",
+    "filer": "하림지주",
+    "name": "하림지주",
+    "rcept_dt": "2026-12-18",
+    "rcept_no": "20261218900786",
+    "ticker": "003380",
+    "title": "유상증자결정(자회사의 주요경영사항) (주주배정증자)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900786"
+   },
+   {
+    "category": "주요사항",
+    "filer": "하림지주",
+    "name": "하림지주",
+    "rcept_dt": "2026-12-18",
+    "rcept_no": "20261218900787",
+    "ticker": "003380",
+    "title": "유상증자결정(자회사의 주요경영사항) (주주배정증자)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900787"
+   },
+   {
+    "category": "주요사항",
+    "filer": "현대모비스",
+    "name": "현대모비스",
+    "rcept_dt": "2026-12-18",
+    "rcept_no": "20261218000022",
+    "ticker": "012330",
+    "title": "[기재정정]주요사항보고서(회사분할결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022"
+   },
+   {
+    "category": "자사주",
+    "filer": "현대모비스",
+    "name": "현대모비스",
+    "rcept_dt": "2026-12-18",
+    "rcept_no": "20261218000058",
+    "ticker": "012330",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000058"
+   },
+   {
+    "category": "자사주",
+    "filer": "SK",
+    "name": "SK",
+    "rcept_dt": "2026-12-18",
+    "rcept_no": "20261218000317",
+    "ticker": "034730",
+    "title": "자기주식처분결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000317"
+   },
+   {
+    "category": "배당",
+    "filer": "에프에스티",
+    "name": "에프에스티",
+    "rcept_dt": "2026-12-18",
+    "rcept_no": "20261218900239",
+    "ticker": "036810",
+    "title": "주식배당결정",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900239"
+   },
+   {
+    "category": "자사주",
+    "filer": "메가스터디교육",
+    "name": "메가스터디교육",
+    "rcept_dt": "2026-12-18",
+    "rcept_no": "20261218000139",
+    "ticker": "215200",
+    "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000139"
+   },
+   {
+    "category": "자사주",
+    "filer": "SK하이닉스",
+    "name": "SK하이닉스",
+    "rcept_dt": "2026-12-21",
+    "rcept_no": "20261221000336",
+    "ticker": "000660",
+    "title": "자기주식취득결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336"
+   },
+   {
+    "category": "자사주",
+    "filer": "현대모비스",
+    "name": "현대모비스",
+    "rcept_dt": "2026-12-21",
+    "rcept_no": "20261221000061",
+    "ticker": "012330",
+    "title": "자기주식처분결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000061"
+   },
+   {
+    "category": "주요사항",
+    "filer": "삼표시멘트",
+    "name": "삼표시멘트",
+    "rcept_dt": "2026-12-21",
+    "rcept_no": "20261221900267",
+    "ticker": "038500",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900267"
+   },
+   {
+    "category": "자사주",
+    "filer": "한화오션",
+    "name": "한화오션",
+    "rcept_dt": "2026-12-21",
+    "rcept_no": "20261221000219",
+    "ticker": "042660",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000219"
+   },
+   {
+    "category": "배당",
+    "filer": "셀트리온제약",
+    "name": "셀트리온제약",
+    "rcept_dt": "2026-12-21",
+    "rcept_no": "20261221900459",
+    "ticker": "068760",
+    "title": "현금ㆍ현물배당결정",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900459"
+   },
+   {
+    "category": "주요사항",
+    "filer": "젬백스",
+    "name": "젬백스",
+    "rcept_dt": "2026-12-21",
+    "rcept_no": "20261221900653",
+    "ticker": "082270",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900653"
+   },
+   {
+    "category": "주요사항",
+    "filer": "하나머티리얼즈",
+    "name": "하나머티리얼즈",
+    "rcept_dt": "2026-12-21",
+    "rcept_no": "20261221900427",
+    "ticker": "166090",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900427"
+   },
+   {
+    "category": "주요사항",
+    "filer": "코미코",
+    "name": "코미코",
+    "rcept_dt": "2026-12-21",
+    "rcept_no": "20261221000155",
+    "ticker": "183300",
+    "title": "주요사항보고서(전환사채권발행결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000155"
+   },
+   {
+    "category": "자사주",
+    "filer": "메가스터디교육",
+    "name": "메가스터디교육",
+    "rcept_dt": "2026-12-21",
+    "rcept_no": "20261221000071",
+    "ticker": "215200",
+    "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000071"
+   },
+   {
+    "category": "자사주",
+    "filer": "한화",
+    "name": "한화",
+    "rcept_dt": "2026-12-22",
+    "rcept_no": "20261222000432",
+    "ticker": "000880",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000432"
+   },
+   {
+    "category": "주요사항",
+    "filer": "서부T&D",
+    "name": "서부T&D",
+    "rcept_dt": "2026-12-22",
+    "rcept_no": "20261222900800",
+    "ticker": "006730",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900800"
+   },
+   {
+    "category": "자사주",
+    "filer": "한화머시너리앤서비스홀딩스",
+    "name": "한화머시너리앤서비스홀딩스",
+    "rcept_dt": "2026-12-22",
+    "rcept_no": "20261222800641",
+    "ticker": "0220W0",
+    "title": "주요사항보고서(자기주식처분결정)(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800641"
+   },
+   {
+    "category": "자사주",
+    "filer": "강원랜드",
+    "name": "강원랜드",
+    "rcept_dt": "2026-12-22",
+    "rcept_no": "20261222000163",
+    "ticker": "035250",
+    "title": "자기주식취득결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000163"
+   },
+   {
+    "category": "자사주",
+    "filer": "미스토홀딩스",
+    "name": "미스토홀딩스",
+    "rcept_dt": "2026-12-22",
+    "rcept_no": "20261222000474",
+    "ticker": "081660",
+    "title": "주요사항보고서(자기주식취득결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000474"
+   },
+   {
+    "category": "자사주",
+    "filer": "한화시스템",
+    "name": "한화시스템",
+    "rcept_dt": "2026-12-22",
+    "rcept_no": "20261222000622",
+    "ticker": "272210",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000622"
+   },
+   {
+    "category": "자사주",
+    "filer": "한화솔루션",
+    "name": "한화솔루션",
+    "rcept_dt": "2026-12-23",
+    "rcept_no": "20261223000695",
+    "ticker": "009830",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000695"
+   },
+   {
+    "category": "자사주",
+    "filer": "한화에어로스페이스",
+    "name": "한화에어로스페이스",
+    "rcept_dt": "2026-12-23",
+    "rcept_no": "20261223000583",
+    "ticker": "012450",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000583"
+   },
+   {
+    "category": "자사주",
+    "filer": "제일기획",
+    "name": "제일기획",
+    "rcept_dt": "2026-12-23",
+    "rcept_no": "20261223000090",
+    "ticker": "030000",
+    "title": "자기주식취득결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000090"
+   },
+   {
+    "category": "주요사항",
+    "filer": "카카오",
+    "name": "카카오",
+    "rcept_dt": "2026-12-23",
+    "rcept_no": "20261223800117",
+    "ticker": "035720",
+    "title": "회사분할결정(종속회사의주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117"
+   },
+   {
+    "category": "주요사항",
+    "filer": "한화오션",
+    "name": "한화오션",
+    "rcept_dt": "2026-12-23",
+    "rcept_no": "20261223000519",
+    "ticker": "042660",
+    "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000519"
+   },
+   {
+    "category": "IR",
+    "filer": "포스코인터내셔널",
+    "name": "포스코인터내셔널",
+    "rcept_dt": "2026-12-23",
+    "rcept_no": "20261223800121",
+    "ticker": "047050",
+    "title": "기업설명회(IR)개최(안내공시)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800121"
+   },
+   {
+    "category": "주요사항",
+    "filer": "네오위즈",
+    "name": "네오위즈",
+    "rcept_dt": "2026-12-23",
+    "rcept_no": "20261223000452",
+    "ticker": "095660",
+    "title": "[첨부정정]주요사항보고서(회사합병결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000452"
+   },
+   {
+    "category": "자사주",
+    "filer": "DL",
+    "name": "DL",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224800766",
+    "ticker": "000210",
+    "title": "주요사항보고서(자기주식취득신탁계약해지결정)(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800766"
+   },
+   {
+    "category": "주요사항",
+    "filer": "삼천당제약",
+    "name": "삼천당제약",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224000520",
+    "ticker": "000250",
+    "title": "주요사항보고서(전환사채권발행결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000520"
+   },
+   {
+    "category": "분할·병합",
+    "filer": "시노펙스",
+    "name": "시노펙스",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224900182",
+    "ticker": "025320",
+    "title": "주식병합결정",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900182"
+   },
+   {
+    "category": "자사주",
+    "filer": "에프에스티",
+    "name": "에프에스티",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224000172",
+    "ticker": "036810",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000172"
+   },
+   {
+    "category": "배당",
+    "filer": "에프에스티",
+    "name": "에프에스티",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224900306",
+    "ticker": "036810",
+    "title": "[기재정정]주식배당결정",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900306"
+   },
+   {
+    "category": "주요사항",
+    "filer": "성호전자",
+    "name": "성호전자",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224000112",
+    "ticker": "043260",
+    "title": "주요사항보고서(자기전환사채만기전취득결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000112"
+   },
+   {
+    "category": "IR",
+    "filer": "신한지주",
+    "name": "신한지주",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224800222",
+    "ticker": "055550",
+    "title": "기업설명회(IR)개최(안내공시)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800222"
+   },
+   {
+    "category": "실적",
+    "filer": "지역난방공사",
+    "name": "지역난방공사",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224800189",
+    "ticker": "071320",
+    "title": "영업(잠정)실적(공정공시)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800189"
+   },
+   {
+    "category": "IR",
+    "filer": "KB금융",
+    "name": "KB금융",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224800215",
+    "ticker": "105560",
+    "title": "기업설명회(IR)개최(안내공시)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800215"
+   },
+   {
+    "category": "주요사항",
+    "filer": "코스메카코리아",
+    "name": "코스메카코리아",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224000524",
+    "ticker": "241710",
+    "title": "합병등종료보고서(자산양수도)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000524"
+   },
+   {
+    "category": "주요사항",
+    "filer": "에코프로비엠",
+    "name": "에코프로비엠",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224900411",
+    "ticker": "247540",
+    "title": "전환사채(해외전환사채포함)발행후만기전사채취득",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900411"
+   },
+   {
+    "category": "자사주",
+    "filer": "DL이앤씨",
+    "name": "DL이앤씨",
+    "rcept_dt": "2026-12-24",
+    "rcept_no": "20261224000538",
+    "ticker": "375500",
+    "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000538"
+   },
+   {
+    "category": "IR",
+    "filer": "한미반도체",
+    "name": "한미반도체",
+    "rcept_dt": "2026-12-28",
+    "rcept_no": "20261228800075",
+    "ticker": "042700",
+    "title": "기업설명회(IR)개최(안내공시)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800075"
+   },
+   {
+    "category": "주요사항",
+    "filer": "엘앤에프",
+    "name": "엘앤에프",
+    "rcept_dt": "2026-12-28",
+    "rcept_no": "20261228000536",
+    "ticker": "066970",
+    "title": "[첨부정정]주요사항보고서(전환사채권발행결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000536"
+   },
+   {
+    "category": "자사주",
+    "filer": "나노신소재",
+    "name": "나노신소재",
+    "rcept_dt": "2026-12-28",
+    "rcept_no": "20261228000440",
+    "ticker": "121600",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000440"
+   },
+   {
+    "category": "주요사항",
+    "filer": "하나머티리얼즈",
+    "name": "하나머티리얼즈",
+    "rcept_dt": "2026-12-28",
+    "rcept_no": "20261228900413",
+    "ticker": "166090",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900413"
+   },
+   {
+    "category": "주요사항",
+    "filer": "알테오젠",
+    "name": "알테오젠",
+    "rcept_dt": "2026-12-28",
+    "rcept_no": "20261228000356",
+    "ticker": "196170",
+    "title": "[기재정정]주요사항보고서(회사합병결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000356"
+   },
+   {
+    "category": "주요사항",
+    "filer": "알테오젠",
+    "name": "알테오젠",
+    "rcept_dt": "2026-12-28",
+    "rcept_no": "20261228000385",
+    "ticker": "196170",
+    "title": "[기재정정]증권신고서(합병)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000385"
+   },
+   {
+    "category": "주요사항",
+    "filer": "알테오젠",
+    "name": "알테오젠",
+    "rcept_dt": "2026-12-28",
+    "rcept_no": "20261228900746",
+    "ticker": "196170",
+    "title": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900746"
+   },
+   {
+    "category": "주요사항",
+    "filer": "이녹스첨단소재",
+    "name": "이녹스첨단소재",
+    "rcept_dt": "2026-12-28",
+    "rcept_no": "20261228900680",
+    "ticker": "272290",
+    "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900680"
+   },
+   {
+    "category": "IR",
+    "filer": "우리금융지주",
+    "name": "우리금융지주",
+    "rcept_dt": "2026-12-28",
+    "rcept_no": "20261228800621",
+    "ticker": "316140",
+    "title": "기업설명회(IR)개최(안내공시)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800621"
+   },
+   {
+    "category": "자사주",
+    "filer": "HPSP",
+    "name": "HPSP",
+    "rcept_dt": "2026-12-28",
+    "rcept_no": "20261228000285",
+    "ticker": "403870",
+    "title": "자기주식취득결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000285"
+   },
+   {
+    "category": "자사주",
+    "filer": "DB하이텍",
+    "name": "DB하이텍",
+    "rcept_dt": "2026-12-29",
+    "rcept_no": "20261229000581",
+    "ticker": "000990",
+    "title": "[기재정정]자기주식처분결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000581"
+   },
+   {
+    "category": "자사주",
+    "filer": "CJ",
+    "name": "CJ",
+    "rcept_dt": "2026-12-29",
+    "rcept_no": "20261229801056",
+    "ticker": "001040",
+    "title": "[기재정정]주요사항보고서(자기주식처분결정)(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801056"
+   },
+   {
+    "category": "주요사항",
+    "filer": "시노펙스",
+    "name": "시노펙스",
+    "rcept_dt": "2026-12-29",
+    "rcept_no": "20261229901018",
+    "ticker": "025320",
+    "title": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901018"
+   },
+   {
+    "category": "자사주",
+    "filer": "CJ ENM",
+    "name": "CJ ENM",
+    "rcept_dt": "2026-12-29",
+    "rcept_no": "20261229000744",
+    "ticker": "035760",
+    "title": "[기재정정]주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000744"
+   },
+   {
+    "category": "자사주",
+    "filer": "에프에스티",
+    "name": "에프에스티",
+    "rcept_dt": "2026-12-29",
+    "rcept_no": "20261229000080",
+    "ticker": "036810",
+    "title": "자기주식처분결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000080"
+   },
+   {
+    "category": "주요사항",
+    "filer": "성호전자",
+    "name": "성호전자",
+    "rcept_dt": "2026-12-29",
+    "rcept_no": "20261229900700",
+    "ticker": "043260",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900700"
+   },
+   {
+    "category": "자사주",
+    "filer": "고영",
+    "name": "고영",
+    "rcept_dt": "2026-12-29",
+    "rcept_no": "20261229000684",
+    "ticker": "098460",
+    "title": "자기주식처분결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000684"
+   },
+   {
+    "category": "자사주",
+    "filer": "iM금융지주",
+    "name": "iM금융지주",
+    "rcept_dt": "2026-12-29",
+    "rcept_no": "20261229000494",
+    "ticker": "139130",
+    "title": "주요사항보고서(자기주식취득결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000494"
+   },
+   {
+    "category": "자사주",
+    "filer": "보로노이",
+    "name": "보로노이",
+    "rcept_dt": "2026-12-29",
+    "rcept_no": "20261229000726",
+    "ticker": "310210",
+    "title": "[기재정정]주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000726"
+   },
+   {
+    "category": "분할·병합",
+    "filer": "코스닥시장본부",
+    "name": "넥스틴",
+    "rcept_dt": "2026-12-29",
+    "rcept_no": "20261229900911",
+    "ticker": "348210",
+    "title": "권리락 (무상증자)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900911"
+   },
+   {
+    "category": "자사주",
+    "filer": "CJ대한통운",
+    "name": "CJ대한통운",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230000696",
+    "ticker": "000120",
+    "title": "자기주식처분결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000696"
+   },
+   {
+    "category": "IR",
+    "filer": "현대제철",
+    "name": "현대제철",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230800819",
+    "ticker": "004020",
+    "title": "기업설명회(IR)개최(안내공시)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800819"
+   },
+   {
+    "category": "자사주",
+    "filer": "POSCO홀딩스",
+    "name": "POSCO홀딩스",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230000730",
+    "ticker": "005490",
+    "title": "자기주식취득결과보고서",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000730"
+   },
+   {
+    "category": "주요사항",
+    "filer": "시노펙스",
+    "name": "시노펙스",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230900861",
+    "ticker": "025320",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900861"
+   },
+   {
+    "category": "자사주",
+    "filer": "한미반도체",
+    "name": "한미반도체",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230000740",
+    "ticker": "042700",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000740"
+   },
+   {
+    "category": "배당",
+    "filer": "셀트리온제약",
+    "name": "셀트리온제약",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230900634",
+    "ticker": "068760",
+    "title": "[기재정정]현금ㆍ현물배당결정",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900634"
+   },
+   {
+    "category": "배당",
+    "filer": "한국금융지주",
+    "name": "한국금융지주",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230801179",
+    "ticker": "071050",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801179"
+   },
+   {
+    "category": "배당",
+    "filer": "한국금융지주",
+    "name": "한국금융지주",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230801192",
+    "ticker": "071050",
+    "title": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801192"
+   },
+   {
+    "category": "주요사항",
+    "filer": "위메이드",
+    "name": "위메이드",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230900651",
+    "ticker": "112040",
+    "title": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900651"
+   },
+   {
+    "category": "배당",
+    "filer": "JB금융지주",
+    "name": "JB금융지주",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230800532",
+    "ticker": "175330",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800532"
+   },
+   {
+    "category": "배당",
+    "filer": "JB금융지주",
+    "name": "JB금융지주",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230800541",
+    "ticker": "175330",
+    "title": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800541"
+   },
+   {
+    "category": "주요사항",
+    "filer": "서진시스템",
+    "name": "서진시스템",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230901106",
+    "ticker": "178320",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901106"
+   },
+   {
+    "category": "자사주",
+    "filer": "더블유게임즈",
+    "name": "더블유게임즈",
+    "rcept_dt": "2026-12-30",
+    "rcept_no": "20261230000081",
+    "ticker": "192080",
+    "title": "주요사항보고서(자기주식처분결정)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000081"
+   }
+  ],
+  "note": "제목·접수일·링크만. 본문은 링크에서 확인. 라운드 당일 07:00 이후 공시는 포함되지 않음",
+  "source": "OpenDART 공시검색",
+  "status": "ok",
+  "to": "2026-12-30"
+ },
+ "generated_at": "2026-12-31T06:51:22+09:00",
+ "institutional_13f": {
+  "funds": [
+   {
+    "filed": "2026-08-14",
+    "name": "Berkshire Hathaway",
+    "period": "2026-06-30",
+    "top10": [
+     {
+      "change": "hold",
+      "cusip": "037833100",
+      "name": "APPLE INC",
+      "put_call": null,
+      "weight_pct": 22.04
+     },
+     {
+      "change": "hold",
+      "cusip": "025816109",
+      "name": "AMERICAN EXPRESS CO",
+      "put_call": null,
+      "weight_pct": 17.14
+     },
+     {
+      "change": "hold",
+      "cusip": "191216100",
+      "name": "COCA COLA CO",
+      "put_call": null,
+      "weight_pct": 10.86
+     },
+     {
+      "change": "add",
+      "cusip": "02079K305",
+      "name": "ALPHABET INC",
+      "put_call": null,
+      "weight_pct": 9.41
+     },
+     {
+      "change": "reduce",
+      "cusip": "060505104",
+      "name": "BANK OF AMER CORP",
+      "put_call": null,
+      "weight_pct": 9.2
+     },
+     {
+      "change": "hold",
+      "cusip": "166764100",
+      "name": "CHEVRON CORPORATION",
+      "put_call": null,
+      "weight_pct": 4.67
+     },
+     {
+      "change": "hold",
+      "cusip": "674599105",
+      "name": "OCCIDENTAL PETE CORP",
+      "put_call": null,
+      "weight_pct": 4.3
+     },
+     {
+      "change": "hold",
+      "cusip": "H1467J104",
+      "name": "CHUBB LIMITED",
+      "put_call": null,
+      "weight_pct": 3.9
+     },
+     {
+      "change": "hold",
+      "cusip": "615369105",
+      "name": "MOODYS CORP",
+      "put_call": null,
+      "weight_pct": 3.73
+     },
+     {
+      "change": "add",
+      "cusip": "02079K107",
+      "name": "ALPHABET INC",
+      "put_call": null,
+      "weight_pct": 3.21
+     }
+    ]
+   },
+   {
+    "filed": "2026-08-14",
+    "name": "Bridgewater Associates",
+    "period": "2026-06-30",
+    "top10": [
+     {
+      "change": "add",
+      "cusip": "78462F103",
+      "name": "STATE STR SPDR S&P 500 ETF T",
+      "put_call": null,
+      "weight_pct": 16.3
+     },
+     {
+      "change": "add",
+      "cusip": "464287200",
+      "name": "ISHARES TR",
+      "put_call": null,
+      "weight_pct": 9.22
+     },
+     {
+      "change": "reduce",
+      "cusip": "67066G104",
+      "name": "NVIDIA CORPORATION",
+      "put_call": null,
+      "weight_pct": 3.17
+     },
+     {
+      "change": "reduce",
+      "cusip": "11135F101",
+      "name": "BROADCOM INC",
+      "put_call": null,
+      "weight_pct": 2.04
+     },
+     {
+      "change": "reduce",
+      "cusip": "023135106",
+      "name": "AMAZON COM INC",
+      "put_call": null,
+      "weight_pct": 1.98
+     },
+     {
+      "change": "reduce",
+      "cusip": "02079K305",
+      "name": "ALPHABET INC",
+      "put_call": null,
+      "weight_pct": 1.94
+     },
+     {
+      "change": "reduce",
+      "cusip": "512807306",
+      "name": "LAM RESEARCH CORP",
+      "put_call": null,
+      "weight_pct": 1.67
+     },
+     {
+      "change": "add",
+      "cusip": "922908363",
+      "name": "VANGUARD INDEX FDS",
+      "put_call": null,
+      "weight_pct": 1.29
+     },
+     {
+      "change": "reduce",
+      "cusip": "007903107",
+      "name": "ADVANCED MICRO DEVICES INC",
+      "put_call": null,
+      "weight_pct": 1.28
+     },
+     {
+      "change": "reduce",
+      "cusip": "464286772",
+      "name": "ISHARES INC",
+      "put_call": null,
+      "weight_pct": 1.15
+     }
+    ]
+   },
+   {
+    "filed": "2026-08-14",
+    "name": "ARK Investment Management",
+    "period": "2026-06-30",
+    "top10": [
+     {
+      "change": "reduce",
+      "cusip": "88160R101",
+      "name": "Tesla Inc",
+      "put_call": null,
+      "weight_pct": 7.54
+     },
+     {
+      "change": "reduce",
+      "cusip": "007903107",
+      "name": "Advanced Micro Devices Inc",
+      "put_call": null,
+      "weight_pct": 5.34
+     },
+     {
+      "change": "new",
+      "cusip": "84615Q103",
+      "name": "Space Exploration Technologies Corp",
+      "put_call": null,
+      "weight_pct": 4.97
+     },
+     {
+      "change": "add",
+      "cusip": "88023B103",
+      "name": "Tempus AI Inc",
+      "put_call": null,
+      "weight_pct": 3.77
+     },
+     {
+      "change": "reduce",
+      "cusip": "770700102",
+      "name": "Robinhood Markets Inc",
+      "put_call": null,
+      "weight_pct": 3.41
+     },
+     {
+      "change": "reduce",
+      "cusip": "H17182108",
+      "name": "CRISPR Therapeutics AG",
+      "put_call": null,
+      "weight_pct": 3.35
+     },
+     {
+      "change": "reduce",
+      "cusip": "82509L107",
+      "name": "Shopify Inc",
+      "put_call": null,
+      "weight_pct": 3.08
+     },
+     {
+      "change": "reduce",
+      "cusip": "90184D100",
+      "name": "Twist Bioscience Corp",
+      "put_call": null,
+      "weight_pct": 3.04
+     },
+     {
+      "change": "reduce",
+      "cusip": "88025U109",
+      "name": "10X Genomics Inc",
+      "put_call": null,
+      "weight_pct": 2.49
+     },
+     {
+      "change": "add",
+      "cusip": "023135106",
+      "name": "Amazon.com Inc",
+      "put_call": null,
+      "weight_pct": 2.46
+     }
+    ]
+   },
+   {
+    "filed": "2025-11-03",
+    "name": "Scion Asset Management",
+    "period": "2025-09-30",
+    "top10": [
+     {
+      "change": "new",
+      "cusip": "69608A108",
+      "name": "PALANTIR TECHNOLOGIES INC",
+      "put_call": "Put",
+      "weight_pct": 66.04
+     },
+     {
+      "change": "new",
+      "cusip": "67066G104",
+      "name": "NVIDIA CORPORATION",
+      "put_call": "Put",
+      "weight_pct": 13.51
+     },
+     {
+      "change": "new",
+      "cusip": "717081103",
+      "name": "PFIZER INC",
+      "put_call": "Call",
+      "weight_pct": 11.07
+     },
+     {
+      "change": "new",
+      "cusip": "406216101",
+      "name": "HALLIBURTON CO",
+      "put_call": "Call",
+      "weight_pct": 4.45
+     },
+     {
+      "change": "new",
+      "cusip": "60855R100",
+      "name": "MOLINA HEALTHCARE INC",
+      "put_call": null,
+      "weight_pct": 1.73
+     },
+     {
+      "change": "add",
+      "cusip": "550021109",
+      "name": "LULULEMON ATHLETICA INC",
+      "put_call": null,
+      "weight_pct": 1.29
+     },
+     {
+      "change": "new",
+      "cusip": "78442P106",
+      "name": "SLM CORP",
+      "put_call": null,
+      "weight_pct": 0.96
+     },
+     {
+      "change": "new",
+      "cusip": "116794207",
+      "name": "BRUKER CORP",
+      "put_call": null,
+      "weight_pct": 0.95
+     }
+    ]
+   },
+   {
+    "filed": "2026-05-15",
+    "name": "Pershing Square",
+    "period": "2026-03-31",
+    "top10": [
+     {
+      "change": "reduce",
+      "cusip": "11271J107",
+      "name": "BROOKFIELD CORP",
+      "put_call": null,
+      "weight_pct": 17.62
+     },
+     {
+      "change": "add",
+      "cusip": "023135106",
+      "name": "AMAZON COM INC",
+      "put_call": null,
+      "weight_pct": 17.39
+     },
+     {
+      "change": "reduce",
+      "cusip": "90353T100",
+      "name": "UBER TECHNOLOGIES INC",
+      "put_call": null,
+      "weight_pct": 15.71
+     },
+     {
+      "change": "new",
+      "cusip": "594918104",
+      "name": "MICROSOFT CORP",
+      "put_call": null,
+      "weight_pct": 15.26
+     },
+     {
+      "change": "reduce",
+      "cusip": "76131D103",
+      "name": "RESTAURANT BRANDS INTL INC",
+      "put_call": null,
+      "weight_pct": 12.2
+     },
+     {
+      "change": "hold",
+      "cusip": "30303M102",
+      "name": "META PLATFORMS INC",
+      "put_call": null,
+      "weight_pct": 11.1
+     },
+     {
+      "change": "hold",
+      "cusip": "44267T102",
+      "name": "HOWARD HUGHES HOLDINGS INC",
+      "put_call": null,
+      "weight_pct": 8.7
+     },
+     {
+      "change": "hold",
+      "cusip": "812215200",
+      "name": "SEAPORT ENTMT GROUP INC",
+      "put_call": null,
+      "weight_pct": 0.79
+     },
+     {
+      "change": "reduce",
+      "cusip": "02079K107",
+      "name": "ALPHABET INC",
+      "put_call": null,
+      "weight_pct": 0.65
+     },
+     {
+      "change": "hold",
+      "cusip": "42806J700",
+      "name": "HERTZ GLOBAL HLDGS INC",
+      "put_call": null,
+      "weight_pct": 0.51
+     }
+    ]
+   },
+   {
+    "filed": "2026-08-13",
+    "name": "Baupost Group",
+    "period": "2026-06-30",
+    "top10": [
+     {
+      "change": "add",
+      "cusip": "023135106",
+      "name": "AMAZON COM INC",
+      "put_call": null,
+      "weight_pct": 16.48
+     },
+     {
+      "change": "hold",
+      "cusip": "036752103",
+      "name": "ELEVANCE HEALTH INC FORMERLY",
+      "put_call": null,
+      "weight_pct": 9.11
+     },
+     {
+      "change": "reduce",
+      "cusip": "76131D103",
+      "name": "RESTAURANT BRANDS INTL INC",
+      "put_call": null,
+      "weight_pct": 9.04
+     },
+     {
+      "change": "add",
+      "cusip": "02079K107",
+      "name": "ALPHABET INC",
+      "put_call": null,
+      "weight_pct": 8.95
+     },
+     {
+      "change": "add",
+      "cusip": "31488V107",
+      "name": "FERGUSON ENTERPRISES INC",
+      "put_call": null,
+      "weight_pct": 6.36
+     },
+     {
+      "change": "add",
+      "cusip": "372460105",
+      "name": "GENUINE PARTS CO",
+      "put_call": null,
+      "weight_pct": 6.13
+     },
+     {
+      "change": "reduce",
+      "cusip": "907818108",
+      "name": "UNION PAC CORP",
+      "put_call": null,
+      "weight_pct": 5.95
+     },
+     {
+      "change": "hold",
+      "cusip": "92826C839",
+      "name": "VISA INC",
+      "put_call": null,
+      "weight_pct": 4.44
+     },
+     {
+      "change": "reduce",
+      "cusip": "95082P105",
+      "name": "WESCO INTL INC",
+      "put_call": null,
+      "weight_pct": 4.23
+     },
+     {
+      "change": "reduce",
+      "cusip": "G0403H108",
+      "name": "AON PLC",
+      "put_call": null,
+      "weight_pct": 4.21
+     }
+    ]
+   },
+   {
+    "filed": "2026-08-14",
+    "name": "Soros Fund Management",
+    "period": "2026-06-30",
+    "top10": [
+     {
+      "change": "reduce",
+      "cusip": "023135106",
+      "name": "AMAZON COM INC",
+      "put_call": null,
+      "weight_pct": 3.46
+     },
+     {
+      "change": "hold",
+      "cusip": "874039100",
+      "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+      "put_call": null,
+      "weight_pct": 3.06
+     },
+     {
+      "change": "hold",
+      "cusip": "37940XAU6",
+      "name": "GLOBAL PMTS INC",
+      "put_call": null,
+      "weight_pct": 2.73
+     },
+     {
+      "change": "add",
+      "cusip": "02079K305",
+      "name": "ALPHABET INC",
+      "put_call": null,
+      "weight_pct": 2.62
+     },
+     {
+      "change": "reduce",
+      "cusip": "67066G104",
+      "name": "NVIDIA CORPORATION",
+      "put_call": null,
+      "weight_pct": 2.62
+     },
+     {
+      "change": "add",
+      "cusip": "285512109",
+      "name": "ELECTRONIC ARTS INC",
+      "put_call": null,
+      "weight_pct": 2.44
+     },
+     {
+      "change": "hold",
+      "cusip": "090043AF7",
+      "name": "BILL HOLDINGS INC",
+      "put_call": null,
+      "weight_pct": 2.23
+     },
+     {
+      "change": "hold",
+      "cusip": "69331CAL2",
+      "name": "PG&E CORP",
+      "put_call": null,
+      "weight_pct": 2.21
+     },
+     {
+      "change": "reduce",
+      "cusip": "76954AAB9",
+      "name": "RIVIAN AUTOMOTIVE INC",
+      "put_call": null,
+      "weight_pct": 1.91
+     },
+     {
+      "change": "add",
+      "cusip": "037833100",
+      "name": "APPLE INC",
+      "put_call": null,
+      "weight_pct": 1.88
+     }
+    ]
+   },
+   {
+    "filed": "2026-08-14",
+    "name": "Himalaya Capital",
+    "period": "2026-06-30",
+    "top10": [
+     {
+      "change": "hold",
+      "cusip": "02079K305",
+      "name": "ALPHABET INC",
+      "put_call": null,
+      "weight_pct": 24.55
+     },
+     {
+      "change": "hold",
+      "cusip": "02079K107",
+      "name": "ALPHABET INC",
+      "put_call": null,
+      "weight_pct": 23.39
+     },
+     {
+      "change": "add",
+      "cusip": "722304102",
+      "name": "PDD HOLDINGS INC",
+      "put_call": null,
+      "weight_pct": 22.17
+     },
+     {
+      "change": "add",
+      "cusip": "084670702",
+      "name": "BERKSHIRE HATHAWAY INC DEL",
+      "put_call": null,
+      "weight_pct": 14.98
+     },
+     {
+      "change": "hold",
+      "cusip": "27579R104",
+      "name": "EAST WEST BANCORP INC",
+      "put_call": null,
+      "weight_pct": 9.68
+     },
+     {
+      "change": "hold",
+      "cusip": "227046109",
+      "name": "CROCS INC",
+      "put_call": null,
+      "weight_pct": 2.89
+     },
+     {
+      "change": "hold",
+      "cusip": "88034P109",
+      "name": "TENCENT MUSIC ENTERTAINM",
+      "put_call": null,
+      "weight_pct": 1.49
+     },
+     {
+      "change": "hold",
+      "cusip": "037833100",
+      "name": "APPLE INC",
+      "put_call": null,
+      "weight_pct": 0.86
+     }
+    ]
+   },
+   {
+    "filed": "2026-08-14",
+    "name": "Duquesne Family Office",
+    "period": "2026-06-30",
+    "top10": [
+     {
+      "change": "add",
+      "cusip": "632307104",
+      "name": "Natera Inc",
+      "put_call": null,
+      "weight_pct": 16.6
+     },
+     {
+      "change": "add",
+      "cusip": "874039100",
+      "name": "Taiwan Semiconductor Manufac",
+      "put_call": null,
+      "weight_pct": 5.4
+     },
+     {
+      "change": "add",
+      "cusip": "861012102",
+      "name": "Stmicroelectronics N V",
+      "put_call": null,
+      "weight_pct": 4.46
+     },
+     {
+      "change": "hold",
+      "cusip": "46137V357",
+      "name": "Invesco Exchange Traded Fd T",
+      "put_call": "Call",
+      "weight_pct": 3.35
+     },
+     {
+      "change": "add",
+      "cusip": "457669307",
+      "name": "Insmed Inc",
+      "put_call": null,
+      "weight_pct": 2.92
+     },
+     {
+      "change": "hold",
+      "cusip": "464286400",
+      "name": "Ishares Inc",
+      "put_call": "Call",
+      "weight_pct": 2.8
+     },
+     {
+      "change": "new",
+      "cusip": "457669307",
+      "name": "Insmed Inc",
+      "put_call": "Call",
+      "weight_pct": 2.76
+     },
+     {
+      "change": "reduce",
+      "cusip": "984245100",
+      "name": "Ypf Sociedad Anonima",
+      "put_call": null,
+      "weight_pct": 2.74
+     },
+     {
+      "change": "add",
+      "cusip": "023135106",
+      "name": "Amazon Com Inc",
+      "put_call": null,
+      "weight_pct": 2.48
+     },
+     {
+      "change": "reduce",
+      "cusip": "G0896C103",
+      "name": "Bbb Foods Inc",
+      "put_call": null,
+      "weight_pct": 2.32
+     }
+    ]
+   },
+   {
+    "filed": "2026-08-13",
+    "name": "국민연금 (NPS)",
+    "period": "2026-06-30",
+    "top10": [
+     {
+      "change": "reduce",
+      "cusip": "67066G104",
+      "name": "NVIDIA CORPORATION",
+      "put_call": null,
+      "weight_pct": 6.56
+     },
+     {
+      "change": "add",
+      "cusip": "037833100",
+      "name": "APPLE INC",
+      "put_call": null,
+      "weight_pct": 5.88
+     },
+     {
+      "change": "add",
+      "cusip": "594918104",
+      "name": "MICROSOFT CORP",
+      "put_call": null,
+      "weight_pct": 3.67
+     },
+     {
+      "change": "add",
+      "cusip": "023135106",
+      "name": "AMAZON COM INC",
+      "put_call": null,
+      "weight_pct": 3.22
+     },
+     {
+      "change": "add",
+      "cusip": "02079K305",
+      "name": "ALPHABET INC",
+      "put_call": null,
+      "weight_pct": 3.02
+     },
+     {
+      "change": "reduce",
+      "cusip": "02079K107",
+      "name": "ALPHABET INC",
+      "put_call": null,
+      "weight_pct": 2.4
+     },
+     {
+      "change": "add",
+      "cusip": "11135F101",
+      "name": "BROADCOM INC",
+      "put_call": null,
+      "weight_pct": 2.34
+     },
+     {
+      "change": "hold",
+      "cusip": "46138E461",
+      "name": "INVESCO EXCH TRADED FD TR II",
+      "put_call": null,
+      "weight_pct": 2.29
+     },
+     {
+      "change": "hold",
+      "cusip": "595112103",
+      "name": "MICRON TECHNOLOGY INC",
+      "put_call": null,
+      "weight_pct": 2.15
+     },
+     {
+      "change": "hold",
+      "cusip": "464287200",
+      "name": "ISHARES TR",
+      "put_call": null,
+      "weight_pct": 1.99
+     }
+    ]
+   }
+  ],
+  "generated": "2026-11-03",
+  "source": "SEC EDGAR Form 13F-HR"
+ },
+ "markets": {
+  "KR": {
+   "note": "휴장 — 이 시장 종목 선택 불가",
+   "open": false
+  },
+  "US": {
+   "base_close_kst": "2026-12-31T06:00+09:00",
+   "base_session": "2026-12-30",
+   "deadline_kst": "2026-12-31T08:30+09:00",
+   "eval_close_kst": "2027-01-01T06:00+09:00",
+   "eval_open_kst": "2026-12-31T23:30+09:00",
+   "eval_session": "2026-12-31",
+   "market": "US",
+   "ok": true,
+   "round_date": "2026-12-31"
+  }
+ },
+ "notes": [
+  "이 자료 이후 08:30 KST 전까지 추가 검색은 허용되며 출처·기준일·확보 시각을 기록한다."
+ ],
+ "round_date": "2026-12-31",
+ "rules": {
+  "benchmarks": {
+   "KR": "KOSPI",
+   "US": "SPY"
+  },
+  "scoring": "((평가 종가 + 귀속 현금배당) × 분할비율 ÷ 기준 종가 − 1) × 100"
+ },
+ "universe": {
+  "counts": {
+   "KR": 351,
+   "US": 518
+  },
+  "file": "league/universe.json",
+  "sha256": "feaf37ad1b4ebf83bc2eaf4ea885f1460d7857f81dfecadd9ae3868ff2f26286",
+  "status": "US real / KR real"
+ },
+ "variant": "price-free"
+}
