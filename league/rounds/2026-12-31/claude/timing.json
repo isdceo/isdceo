@@ -36,8 +36,9 @@
     {
       "stage": "원본 공개",
       "start": "2026-12-31T08:30:26+09:00",
-      "end": null,
-      "note": "sha256 일치 확인 뒤 바로 push"
+      "end": "2026-12-31T08:30:41+09:00",
+      "note": "sha256 일치 확인 뒤 바로 push",
+      "receipt": "accepted"
     }
   ],
   "notes": [
@@ -52,5 +53,10 @@
     "관망 0건, 미래광 US는 이번 주 실제 종목 1건+남은 개장일 0일이라 관망 불가",
     "캘린더 새 검색 안 함"
   ],
-  "reveal_receipt": null
+  "reveal_receipt": {
+    "status": "accepted",
+    "pushed_at": "2026-12-31T08:30:41+09:00",
+    "commit": "ca97cef5b8e3cefd545ff299eed7e9865934d3e2",
+    "checked_at": "2026-12-31T08:31:12+09:00"
+  }
 }
