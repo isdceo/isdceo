@@ -1,0 +1,197 @@
+{
+ "week": "2026-W53",
+ "team": "claude",
+ "rounds": "12/28~12/31 실전 (1/1 휴장, 한국은 12/31도 휴장)",
+ "proposal": false,
+ "pr": null,
+ "note": "eligible 5명 모두 반복 근거가 있는 개선안을 냈지만, 지난 제안(PR #2·#3)이 5주째 승인 대기라 복기 문서에만 기록했다. 뚝심이(미국 1위)는 동결.",
+ "calibration": {
+  "picks": 28,
+  "beat": 20,
+  "brier": 0.243,
+  "baseline": 0.25,
+  "note": "관망 제외 실제 종목 확정분 기준. 지수 하락 주의 저베타 효과로 적중률이 높았다"
+ },
+ "audit": {
+  "ok": 25,
+  "wrong": 1,
+  "unverifiable": 5,
+  "note": "틀림 1건은 판단에 쓰이지 않은 보조 수치(연초 대비 하락률 과대)"
+ },
+ "common": [
+  {
+   "summary": "직전 복기 '바꿀 점'의 적용 여부를 다음 카드에 표기하지 않음(8주째)",
+   "agents": [
+    "buffett",
+    "burry",
+    "dalio",
+    "lynch",
+    "momentum",
+    "wood"
+   ]
+  },
+  {
+   "summary": "지수 하락일의 저베타·업종 효과를 종목 근거처럼 적음",
+   "agents": [
+    "momentum",
+    "dalio",
+    "buffett",
+    "lynch"
+   ]
+  },
+  {
+   "summary": "같은 종목 연속 제출 때 가정을 다시 재지 않음",
+   "agents": [
+    "buffett",
+    "burry",
+    "lynch"
+   ]
+  }
+ ],
+ "agents": [
+  {
+   "agent_id": "buffett",
+   "status": "frozen",
+   "scored": 4,
+   "avg": 0.91,
+   "excess": 1.48,
+   "beat": 4,
+   "one_line": "ACN 4건 4승이지만 초과의 약 2/3는 기술주 약세 속 IT서비스 상대 강세라는 업종 흐름이었다. 동종 3거래일 점검 누락은 그대로다(동결, 개선안 없음).",
+   "signals": [
+    {
+     "summary": "낙폭 되돌림 근거에 동종·업종 ETF 3거래일 상대 등락 줄 누락",
+     "n": 4
+    },
+    {
+     "summary": "같은 종목 4연속 제출에서 전제와 확률을 다시 재지 않음",
+     "n": 4
+    }
+   ],
+   "audit": {
+    "ok": 7,
+    "wrong": 1,
+    "unverifiable": 2
+   }
+  },
+  {
+   "agent_id": "burry",
+   "status": "eligible",
+   "scored": 6,
+   "avg": -0.22,
+   "excess": 0.18,
+   "beat": 4,
+   "one_line": "한국 키움 2연승(배당락 구조 정확). 미국은 새 자료 없이 ADBE를 4연속 고르고 출처 없는 절세 매도 일반론을 근거로 써서 연속으로 졌다.",
+   "signals": [
+    {
+     "summary": "새 원자료 없이 같은 종목 연속 재선정",
+     "n": 3
+    },
+    {
+     "summary": "출처 없는 달력 효과 일반론을 근거나 관망 거부 이유로 사용",
+     "n": 2
+    }
+   ],
+   "audit": {
+    "ok": 4,
+    "wrong": 0,
+    "unverifiable": 1
+   }
+  },
+  {
+   "agent_id": "dalio",
+   "status": "eligible",
+   "scored": 6,
+   "avg": -0.08,
+   "excess": 0.32,
+   "beat": 4,
+   "one_line": "반영 전 1차 충격 카드는 이겼고, 급락 다음 날 같은 악재의 2차 전이 가정은 졌다. 7장 모두 '지수 약세' 한 요인에 몰렸다.",
+   "signals": [
+    {
+     "summary": "급락 직후 같은 악재의 2차 전이를 1차처럼 가정",
+     "n": 2
+    },
+    {
+     "summary": "카드 전부가 지수 약세면 이기는 저베타·방어·금융",
+     "n": 7
+    }
+   ],
+   "audit": {
+    "ok": 4,
+    "wrong": 0,
+    "unverifiable": 1
+   }
+  },
+  {
+   "agent_id": "lynch",
+   "status": "eligible",
+   "scored": 3,
+   "avg": 0.26,
+   "excess": 0.68,
+   "beat": 3,
+   "one_line": "HD한국조선해양을 3연속 내 3승. 이긴 이유는 업종·거시 효과와 낮은 변동성이었고, 이익 상향 렌즈와 PEG 거름망은 작동하지 않았다.",
+   "signals": [
+    {
+     "summary": "하루 근거가 지수·업종 방향인데 확률을 0.50 위에 둠",
+     "n": 3
+    },
+    {
+     "summary": "카드 잠금 뒤에야 확인할 수 있는 뒤집기 조건",
+     "n": 3
+    }
+   ],
+   "audit": {
+    "ok": 3,
+    "wrong": 0,
+    "unverifiable": 0
+   }
+  },
+  {
+   "agent_id": "momentum",
+   "status": "eligible",
+   "scored": 7,
+   "avg": 0.26,
+   "excess": 0.77,
+   "beat": 5,
+   "one_line": "7건 중 6건이 저베타 종목, 6건이 지수 하락일이었다. 2주 합계 상승일 1승 6패·하락일 6승 1패로, 카드가 저베타 방어를 추세로 적고 있다.",
+   "signals": [
+    {
+     "summary": "지수 하락 구간의 상대 강세를 추세 근거로 적고 '지수 방향 내기'를 표시하지 않음",
+     "n": 6
+    },
+    {
+     "summary": "사전 표본이 반대 방향인 지수 방향 시나리오로 후보 유지",
+     "n": 2
+    }
+   ],
+   "audit": {
+    "ok": 3,
+    "wrong": 0,
+    "unverifiable": 0
+   }
+  },
+  {
+   "agent_id": "wood",
+   "status": "eligible",
+   "scored": 6,
+   "avg": 0.13,
+   "excess": 1.05,
+   "beat": 4,
+   "one_line": "미국 2위지만 한국은 꼴등으로 교체 예정. 관망 3건의 확률이 모두 지수와 반대 방향이었고, 진 종목은 직전 5거래일 누적을 적지 않았다.",
+   "signals": [
+    {
+     "summary": "관망 카드 확률을 일반론·간접 신호로 0.50에서 떼어 두고 방향이 틀림",
+     "n": 5
+    },
+    {
+     "summary": "직전 5거래일 누적 미기재로 '이미 오른 테마' 점검 누락",
+     "n": 4
+    }
+   ],
+   "audit": {
+    "ok": 4,
+    "wrong": 0,
+    "unverifiable": 1
+   }
+  }
+ ]
+}
